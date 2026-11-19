@@ -1,0 +1,35 @@
+---
+sidebar_position: 6
+title: AI review
+---
+
+import AiReviewTable from '@site/src/components/AiReviewTable';
+import {aiPersonaPrompt, aiTool} from '@site/src/data/guide';
+
+# Annotated AI design process review
+
+:::warning[Sample only]
+The team has not run its AI persona review yet. The prompt, recommendations and decisions on this page are invented to show the layout.
+:::
+
+The team wrote the first draft of this guide without AI. We then created an AI persona to review the draft from our audience's point of view. This page records what it recommended and what we decided.
+
+:::info[A simulated view]
+An AI persona gives a simulated perspective. It does not represent the real experiences or needs of people in our audience. We tested each recommendation against the research, our context and our own judgement.
+:::
+
+## The AI tool
+
+<p>{aiTool}</p>
+
+## The persona prompt
+
+<blockquote>{aiPersonaPrompt}</blockquote>
+
+## Recommendations and our decisions
+
+<AiReviewTable />
+
+## What we learned
+
+<p className="placeholder">Sample only: the team writes this after the real AI persona review. It should say what the persona was useful for and where it fell short.</p>
