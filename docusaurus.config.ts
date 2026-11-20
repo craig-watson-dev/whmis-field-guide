@@ -7,7 +7,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   // WORKING TITLE: change these two lines once the team agrees on a name.
   title: 'Electrical Trades Field Guide',
-  tagline: 'Practical teaching guidance for electrical instructors',
+  tagline: 'Practical teaching advice for people who train apprentices',
   favicon: 'img/logo.png',
   future: {
     v4: true,

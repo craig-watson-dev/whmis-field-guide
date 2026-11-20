@@ -3,8 +3,7 @@ import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
-import {guide, sections} from '@site/src/data/guide';
-
+import {sections} from '@site/src/data/guide';
 import styles from './index.module.css';
 
 // Each page is linked ONCE on the home page. The top menu is the only repeat.
@@ -30,7 +29,6 @@ export default function Home(): ReactNode {
     <Layout description={siteConfig.tagline}>
       <header className={styles.hero}>
         <div className="container">
-          <p className={styles.kicker}>A field guide for {guide.audience}</p>
           <Heading as="h1" className={styles.title}>
             {siteConfig.title}
           </Heading>
