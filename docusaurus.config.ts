@@ -61,7 +61,6 @@ const config: Config = {
       },      
       // Same order as the sidebar, so the two never disagree.
       items: [
-        {label: 'The guide', to: '/docs/guide'},
         {to: '/docs/guide', label: 'The guide', position: 'left'},
         {to: '/docs/strategies', label: 'Strategies', position: 'left'},
         {to: '/docs/checklists', label: 'Checklists', position: 'left'},
@@ -75,7 +74,7 @@ const config: Config = {
         {
           title: 'The guide',
           items: [
-            {label: 'Start here', to: '/docs/intro'},
+            {label: 'The guide', to: '/docs/guide'},
             {label: 'Strategies', to: '/docs/strategies'},
             {label: 'Checklists', to: '/docs/checklists'},
           ],
