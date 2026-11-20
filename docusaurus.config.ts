@@ -8,8 +8,7 @@ const config: Config = {
   // WORKING TITLE: change these two lines once the team agrees on a name.
   title: 'Electrical Trades Field Guide',
   tagline: 'Practical teaching guidance for electrical instructors',
-  favicon: 'img/favicon.ico',
-
+  favicon: 'img/logo.png',
   future: {
     v4: true,
   },
@@ -62,8 +61,9 @@ const config: Config = {
       // Same order as the sidebar, so the two never disagree.
       items: [
         {to: '/docs/guide', label: 'The guide', position: 'left'},
-        {to: '/docs/strategies', label: 'Strategies', position: 'left'},
+        {to: '/docs/strategies', label: 'Teaching tips', position: 'left'},
         {to: '/docs/checklists', label: 'Checklists', position: 'left'},
+        {to: '/docs/references', label: 'References', position: 'left'},
         {to: '/docs/ai-review', label: 'AI review', position: 'left'},
         {to: '/docs/about', label: 'About', position: 'right'},
       ],
@@ -75,16 +75,16 @@ const config: Config = {
           title: 'The guide',
           items: [
             {label: 'The guide', to: '/docs/guide'},
-            {label: 'Strategies', to: '/docs/strategies'},
+            {label: 'Teaching tips', to: '/docs/strategies'},
             {label: 'Checklists', to: '/docs/checklists'},
+            {label: 'References', to: '/docs/references'},
           ],
         },
         {
           title: 'About this project',
           items: [
             {label: 'AI review', to: '/docs/ai-review'},
-            {label: 'References', to: '/docs/references'},
-            {label: 'Team and AI use', to: '/docs/about'},
+            {label: 'About and AI use', to: '/docs/about'},
           ],
         },
       ],

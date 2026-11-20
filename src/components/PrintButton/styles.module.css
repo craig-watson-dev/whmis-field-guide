@@ -1,0 +1,2 @@
+.wrap { margin: 0 0 1.25rem; }
+@media print { .wrap { display: none; } }

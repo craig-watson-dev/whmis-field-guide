@@ -52,3 +52,10 @@
   color: var(--ifm-color-emphasis-700);
   font-style: italic;
 }
+
+/* Printed pages and PDFs: leave out the breadcrumb trail */
+@media print {
+  .theme-doc-breadcrumbs {
+    display: none;
+  }
+}

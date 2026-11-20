@@ -15,9 +15,9 @@ export default function StrategyLibrary(): ReactNode {
   );
 
   return (
-    <section aria-label="Strategy library">
+    <section aria-label="Teaching tips">
       <label className={styles.search}>
-        <span>Search strategies</span>
+        <span>Search tips</span>
         <input
           type="search"
           value={query}
@@ -47,7 +47,7 @@ export default function StrategyLibrary(): ReactNode {
       </div>
 
       <p aria-live="polite" className={styles.count}>
-        Showing {shown.length} of {strategies.length} strategies
+        Showing {shown.length} of {strategies.length} tips
       </p>
 
       <div className={styles.grid}>

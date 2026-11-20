@@ -1,0 +1,4 @@
+/* APA-style hanging indent, no bullets */
+.list { list-style: none; padding-left: 2em; margin-left: 0; }
+.list li { text-indent: -2em; margin-bottom: 0.75rem; }
+.missing { color: var(--ifm-color-danger); font-weight: 700; }

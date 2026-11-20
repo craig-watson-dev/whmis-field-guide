@@ -11,8 +11,8 @@ import styles from './index.module.css';
 // The fuller "how the guide is organized" table is on the About page.
 const tools = [
   {
-    title: 'Strategies',
-    what: 'Short cards you can filter by topic.',
+    title: 'Teaching tips',
+    what: 'Short tips you can filter by topic.',
     when: 'You are looking for one idea to try.',
     to: '/docs/strategies',
   },
@@ -27,7 +27,7 @@ const tools = [
 export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
   return (
-    <Layout title="Home" description={siteConfig.tagline}>
+    <Layout description={siteConfig.tagline}>
       <header className={styles.hero}>
         <div className="container">
           <p className={styles.kicker}>A field guide for {guide.audience}</p>
