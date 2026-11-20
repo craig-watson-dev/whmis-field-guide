@@ -8,15 +8,18 @@ import {guide, sections} from '@site/src/data/guide';
 import styles from './index.module.css';
 
 // Each page is linked ONCE on the home page. The top menu is the only repeat.
+// The fuller "how the guide is organized" table is on the About page.
 const tools = [
   {
     title: 'Strategies',
-    text: 'Short cards you can filter by topic: what to do, why it works, and the source.',
+    what: 'Short cards you can filter by topic.',
+    when: 'You are looking for one idea to try.',
     to: '/docs/strategies',
   },
   {
     title: 'Checklists',
-    text: 'One-page lists for before, during and after a session.',
+    what: 'One-page lists to tick off or print.',
+    when: 'You are about to run a session.',
     to: '/docs/checklists',
   },
 ];
@@ -32,17 +35,22 @@ export default function Home(): ReactNode {
             {siteConfig.title}
           </Heading>
           <p className={styles.tagline}>{siteConfig.tagline}</p>
-          <Link className={`button button--lg ${styles.primaryCta}`} to="/docs/intro">
-            Start here
-          </Link>
         </div>
       </header>
 
       <main>
         <section className={styles.band}>
           <div className="container">
-            <Heading as="h2">Read the guide</Heading>
-            <p>Four short sections. Read them in order, or go to the one you need.</p>
+            <p className={styles.lead}>
+              This guide is for electricians who teach apprentices. It gives short,
+              practical advice on planning a session, teaching a hands-on skill, and
+              checking that an apprentice can do the job.
+            </p>
+
+            <Heading as="h2" className={styles.groupTitle}>
+              Read the guide
+            </Heading>
+            <p>Four short sections, in order.</p>
             <div className={styles.grid4}>
               {sections.map((s) => (
                 <Link key={s.title} to={s.to} className={styles.card}>
@@ -51,18 +59,18 @@ export default function Home(): ReactNode {
                 </Link>
               ))}
             </div>
-          </div>
-        </section>
 
-        <section className={`${styles.band} ${styles.alt}`}>
-          <div className="container">
-            <Heading as="h2">Or use a tool</Heading>
-            <p>Two quick ways to get what you need without reading the whole guide.</p>
+            <Heading as="h2" className={styles.groupTitle}>
+              Or use a tool
+            </Heading>
             <div className={styles.grid3}>
               {tools.map((t) => (
                 <Link key={t.title} to={t.to} className={`${styles.card} ${styles.tool}`}>
                   <span className={styles.cardTitle}>{t.title}</span>
-                  <span>{t.text}</span>
+                  <span>{t.what}</span>
+                  <span>
+                    <strong>Use it when:</strong> {t.when}
+                  </span>
                 </Link>
               ))}
             </div>

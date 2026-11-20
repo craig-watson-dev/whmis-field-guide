@@ -48,7 +48,7 @@ const config: Config = {
     announcementBar: {
       id: 'demo',
       content:
-        'Mock-up only. Sample text was generated with AI to show the layout. The citations are made up. None of this is the team\'s draft.',
+        'Mock-up only. Sample text was generated with AI to show the layout. The citations are made up.',
       backgroundColor: '#f2a900',
       textColor: '#1b1b1b',
       isCloseable: false,
@@ -61,7 +61,7 @@ const config: Config = {
       },      
       // Same order as the sidebar, so the two never disagree.
       items: [
-        {to: '/docs/intro', label: 'Start here', position: 'left'},
+        {label: 'The guide', to: '/docs/guide'},
         {to: '/docs/guide', label: 'The guide', position: 'left'},
         {to: '/docs/strategies', label: 'Strategies', position: 'left'},
         {to: '/docs/checklists', label: 'Checklists', position: 'left'},
