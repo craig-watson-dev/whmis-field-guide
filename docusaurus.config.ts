@@ -47,7 +47,7 @@ const config: Config = {
     announcementBar: {
       id: 'demo',
       content:
-        'Mock-up only. Sample text was generated with AI to show the layout. The citations are made up.',
+        'Mock-up only. Sample text was generated with AI to show the layout.',
       backgroundColor: '#f2a900',
       textColor: '#1b1b1b',
       isCloseable: false,
@@ -88,7 +88,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `LRNT 524 Assignment 2, Royal Roads University, ${new Date().getFullYear()}. Built with Docusaurus.`,
+      copyright: `By Ariel Castromayor, Craig Watson, Kelly Haylock, and Ron Goerzen.<br />LRNT 524 Assignment 2, Royal Roads University, ${new Date().getFullYear()}.`,
     },
     prism: {
       theme: prismThemes.github,

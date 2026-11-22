@@ -39,16 +39,21 @@ export default function Home(): ReactNode {
       <main>
         <section className={styles.band}>
           <div className="container">
+            <p className="placeholder">
+              Introduction goes here. Two or three sentences that say who the guide
+              is for, what design challenge it addresses, and what the reader will
+              find in it.
+            </p>
             <p className={styles.lead}>
-              This guide is for electricians who teach apprentices. It gives short,
+              Example: <br />
+              <i>This guide is for electricians who teach apprentices. It gives short,
               practical advice on planning a session, teaching a hands-on skill, and
-              checking that an apprentice can do the job.
+              checking that an apprentice can do the job.</i>
             </p>
 
             <Heading as="h2" className={styles.groupTitle}>
               Read the guide
             </Heading>
-            <p>Four short sections, in order.</p>
             <div className={styles.grid4}>
               {sections.map((s) => (
                 <Link key={s.title} to={s.to} className={styles.card}>
@@ -59,7 +64,7 @@ export default function Home(): ReactNode {
             </div>
 
             <Heading as="h2" className={styles.groupTitle}>
-              Or use a tool
+              Or use one of our tools
             </Heading>
             <div className={styles.grid3}>
               {tools.map((t) => (

@@ -15,9 +15,7 @@
   --ifm-font-size-base: 106%;
   --ifm-line-height-base: 1.7;
   --ifm-heading-font-weight: 700;
-  --ifm-code-font-size: 95%;
   --ifm-global-radius: 8px;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
 [data-theme='dark'] {
@@ -29,7 +27,6 @@
   --ifm-color-primary-lighter: #b9d5f4;
   --ifm-color-primary-lightest: #e3effb;
   --fg-accent: #ffc233;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
 
 /* Clear keyboard focus everywhere */
@@ -58,4 +55,13 @@
   .theme-doc-breadcrumbs {
     display: none;
   }
+}
+
+/* Footer: keep the link columns together on the left */
+.footer__links.row {
+  justify-content: flex-start;
+}
+.footer__col.col {
+  flex: 0 0 auto;
+  margin-right: 3rem;
 }
