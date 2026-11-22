@@ -14,7 +14,7 @@ const config: Config = {
   },
 
   // Change this to the real address once the site is hosted.
-  url: 'https://example.com',
+  url: 'https://lrnt524-field-guide.netlify.app',
   baseUrl: '/',
 
   onBrokenLinks: 'throw',
@@ -61,8 +61,8 @@ const config: Config = {
       // Same order as the sidebar, so the two never disagree.
       items: [
         {to: '/docs/guide', label: 'The guide', position: 'left'},
-        {to: '/docs/strategies', label: 'Teaching tips', position: 'left'},
-        {to: '/docs/checklists', label: 'Checklists', position: 'left'},
+      //  {to: '/docs/strategies', label: 'Teaching tips', position: 'left'},
+      //  {to: '/docs/checklists', label: 'Checklists', position: 'left'},
         {to: '/docs/references', label: 'References', position: 'left'},
         {to: '/docs/ai-review', label: 'AI review', position: 'left'},
         {to: '/docs/about', label: 'About', position: 'right'},
@@ -75,8 +75,8 @@ const config: Config = {
           title: 'The guide',
           items: [
             {label: 'The guide', to: '/docs/guide'},
-            {label: 'Teaching tips', to: '/docs/strategies'},
-            {label: 'Checklists', to: '/docs/checklists'},
+        //    {label: 'Teaching tips', to: '/docs/strategies'},
+        //    {label: 'Checklists', to: '/docs/checklists'},
             {label: 'References', to: '/docs/references'},
           ],
         },

@@ -63,6 +63,7 @@ export default function Home(): ReactNode {
               ))}
             </div>
 
+{/* Hidden until the team agrees to the tools
             <Heading as="h2" className={styles.groupTitle}>
               Or use one of our tools
             </Heading>
@@ -77,6 +78,7 @@ export default function Home(): ReactNode {
                 </Link>
               ))}
             </div>
+  */}             
           </div>
         </section>
       </main>

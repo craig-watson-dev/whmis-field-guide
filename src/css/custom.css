@@ -71,3 +71,8 @@
 .sample {
   font-style: italic;
 }
+
+/* Hide a page from the left sidebar without removing it */
+.sidebar-hidden {
+  display: none;
+}
