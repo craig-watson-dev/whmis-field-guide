@@ -36,8 +36,10 @@ Every guide page has the same four parts: what the research says, what to do, an
 ## The team
 
 <ul>
-  {guide.team.map((name) => (
-    <li key={name}>{name}</li>
+  {guide.team.map((m) => (
+    <li key={m.name}>
+      {m.blog ? <a href={m.blog}>{m.name}</a> : m.name}
+    </li>
   ))}
 </ul>
 

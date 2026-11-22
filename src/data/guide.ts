@@ -12,7 +12,12 @@ export const guide = {
   context: 'Trades (electrical)',
   challenge: 'Design challenge to be confirmed by the team',
   course: 'LRNT 524, Royal Roads University',
-  team: ['Ariel Castromayor', 'Craig Watson', 'Kelly Haylock', 'Ron Goerzen'],
+  team: [
+    {name: 'Ariel Castromayor', blog: ''},
+    {name: 'Craig Watson', blog: 'https://malat-webspace.royalroads.ca/rru322/'},
+    {name: 'Kelly Haylock', blog: ''},
+    {name: 'Ron Goerzen', blog: ''},
+  ],
 };
 
 /** Tags link everything together. Add, rename or remove freely. */
