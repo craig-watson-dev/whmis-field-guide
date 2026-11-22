@@ -63,5 +63,6 @@
 }
 .footer__col.col {
   flex: 0 0 auto;
+  width: auto;
   margin-right: 3rem;
 }
