@@ -1,7 +1,7 @@
 /**
  * Site-wide colours and type.
- * Primary: workshop blue. Accent: safety amber.
- * Both pass WCAG AA contrast where they are used for text.
+ * Primary: dark amber (light mode), amber (dark mode). Accent: safety amber.
+ * Banner: charcoal with a hazard stripe.
  */
 :root {
   --ifm-color-primary: #8a5a00;
@@ -78,21 +78,26 @@
   display: none;
 }
 
-/* Page banner on every docs page, matching the home page banner */
+/* Page banner: same size and position on every page, home included */
 .theme-doc-markdown > header,
 [class*='generatedIndexPage'] > header {
   position: relative;
   overflow: hidden;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 10.5rem;
   background: linear-gradient(135deg, #1b1b1d 0%, #3a3c40 100%);
   color: #fff;
-  padding: 1.75rem 1.5rem calc(1.75rem + 10px);
+  padding: 1rem 1.5rem calc(1rem + 10px);
   margin-bottom: 1.5rem;
   border-radius: 8px;
 }
 .theme-doc-markdown > header h1,
-[class*='generatedIndexPage'] > header h1 {
+main [class*='generatedIndexPage'] > header h1 {
   color: #fff;
-  margin-bottom: 0;
+  margin: 0;
 }
 [class*='generatedIndexPage'] > header p {
   margin: 0.5rem 0 0;
@@ -108,10 +113,28 @@
   background: repeating-linear-gradient(-45deg, #f2a900 0 16px, #242526 16px 32px);
 }
 
+/* Give every docs page the same content column, so the banner never shifts */
+[class*='docItemContainer'] {
+  padding-left: 0;
+  padding-right: 0;
+}
+@media (min-width: 997px) {
+  [class*='generatedIndexPage'] > header {
+    max-width: calc(100% - 0.5rem);
+  }
+}
+
+/* Narrow screens: leave out the "On this page" button so the banner stays put */
+.theme-doc-toc-mobile {
+  display: none;
+}
+
 /* Printed pages and PDFs: plain title, no banner */
 @media print {
   .theme-doc-markdown > header,
   [class*='generatedIndexPage'] > header {
+    display: block;
+    min-height: 0;
     background: none;
     color: inherit;
     padding: 0;
@@ -123,5 +146,41 @@
   .theme-doc-markdown > header::after,
   [class*='generatedIndexPage'] > header::after {
     display: none;
+  }
+}
+
+/* Guide index cards: custom icons and descriptions that wrap */
+.theme-doc-card-icon {
+  flex: 0 0 2.25rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin-right: 0.75rem;
+  font-size: 0;
+  background: center / contain no-repeat;
+}
+.theme-doc-card-container[href$='/know-your-learners'] .theme-doc-card-icon {
+  background-image: url('/img/icons/learners.svg');
+}
+.theme-doc-card-container[href$='/plan-the-learning'] .theme-doc-card-icon {
+  background-image: url('/img/icons/plan.svg');
+}
+.theme-doc-card-container[href$='/teach-and-practise'] .theme-doc-card-icon {
+  background-image: url('/img/icons/practise.svg');
+}
+.theme-doc-card-container[href$='/check-the-learning'] .theme-doc-card-icon {
+  background-image: url('/img/icons/check.svg');
+}
+.theme-doc-card-container[href$='/references'] .theme-doc-card-icon {
+  background-image: url('/img/icons/references.svg');
+}
+.theme-doc-card-description {
+  white-space: normal;
+}
+
+/* Left menu: keep it in view when the footer scrolls in */
+@media (min-width: 997px) {
+  .theme-doc-sidebar-container [class*='sidebarViewport'] {
+    height: auto;
+    max-height: none;
   }
 }

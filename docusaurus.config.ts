@@ -7,7 +7,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'WHMIS Field Guide',
   tagline: 'Authentic assessment for construction safety officers',
-  favicon: 'img/logo.png?v=3',
+  favicon: 'img/logo.png?v=4',
   future: {
     v4: true,
   },
@@ -54,6 +54,7 @@ const config: Config = {
       //  {to: '/docs/checklists', label: 'Checklists', position: 'left'},
         {to: '/docs/references', label: 'References', position: 'left'},
         {to: '/docs/ai-review', label: 'AI review', position: 'left'},
+        {to: '/docs/ai-use', label: 'AI use', position: 'left'},
         {to: '/docs/about', label: 'About', position: 'right'},
       ],
     },
@@ -73,7 +74,8 @@ const config: Config = {
           title: 'About this project',
           items: [
             {label: 'AI review', to: '/docs/ai-review'},
-            {label: 'About and AI use', to: '/docs/about'},
+            {label: 'AI use', to: '/docs/ai-use'},
+            {label: 'About', to: '/docs/about'},
           ],
         },
       ],

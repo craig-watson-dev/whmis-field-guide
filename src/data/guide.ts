@@ -34,27 +34,31 @@ export const tags = {
 
 export type Tag = keyof typeof tags;
 
-/** The main sections of the guide. `to` is the page each card links to. */
-export const sections: {title: string; summary: string; to: string}[] = [
+/** The main sections of the guide. `to` is the page each card links to. `icon` is the card image. */
+export const sections: {title: string; summary: string; to: string; icon: string}[] = [
   {
     title: '1. Know your learners',
     summary: 'Mixed crews: subcontractors, new and veteran workers, many trades, and a range of language and literacy.',
     to: '/docs/guide/know-your-learners',
+    icon: '/img/icons/learners.svg',
   },
   {
     title: '2. Plan the learning',
     summary: 'Link each WHMIS task to a learning activity and an assessment.',
     to: '/docs/guide/plan-the-learning',
+    icon: '/img/icons/plan.svg',
   },
   {
     title: '3. Teach and practise',
     summary: 'Hands-on practice with real products and labels, feedback on the spot, and re-checks.',
     to: '/docs/guide/teach-and-practise',
+    icon: '/img/icons/practise.svg',
   },
   {
     title: '4. Check the learning',
     summary: 'Assess what workers can do on site, fairly, across mixed crews.',
     to: '/docs/guide/check-the-learning',
+    icon: '/img/icons/check.svg',
   },
 ];
 

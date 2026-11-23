@@ -27,61 +27,71 @@ export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
   return (
     <Layout description={siteConfig.tagline}>
-      <header className={styles.hero}>
-        <div className="container">
-          <Heading as="h1" className={styles.title}>
-            {siteConfig.title}
-          </Heading>
-          <p className={styles.tagline}>{siteConfig.tagline}</p>
-        </div>
-      </header>
+      <div className={styles.shell}>
+        <main className="container padding-top--md padding-bottom--lg">
+          <div className="row">
+            <div className="col col--9">
+              <nav aria-label="Breadcrumbs" className={styles.crumbs}>
+                <ul className="breadcrumbs">
+                  <li className="breadcrumbs__item breadcrumbs__item--active">
+                    <span className="breadcrumbs__link">Home</span>
+                  </li>
+                </ul>
+              </nav>
+              <header className={styles.hero}>
+                <Heading as="h1" className={styles.title}>
+                  {siteConfig.title}
+                </Heading>
+                <p className={styles.tagline}>{siteConfig.tagline}</p>
+              </header>
 
-      <main>
-        <section className={styles.band}>
-          <div className="container">
-            <p className="placeholder">
-              Introduction goes here. Two or three sentences that say who the guide
-              is for, what design challenge it addresses, and what the reader will
-              find in it.
-            </p>
-            <p className={styles.lead}>
-              Example: <br />
-              <i>This guide is for onsite safety officers in industrial construction.
-              It shows how to check that workers can apply WHMIS on an active site,
-              beyond passing a quiz.</i>
-            </p>
+              <p className="placeholder">
+                Introduction goes here. Two or three sentences that say who the guide
+                is for, what design challenge it addresses, and what the reader will
+                find in it.
+              </p>
+              <p className={styles.lead}>
+                Example: <br />
+                <i>This guide is for onsite safety officers in industrial construction.
+                It shows how to check that workers can apply WHMIS on an active site,
+                beyond passing a quiz.</i>
+              </p>
 
-            <Heading as="h2" className={styles.groupTitle}>
-              Read the guide
-            </Heading>
-            <div className={styles.grid4}>
-              {sections.map((s) => (
-                <Link key={s.title} to={s.to} className={styles.card}>
-                  <span className={styles.cardTitle}>{s.title}</span>
-                  <span>{s.summary}</span>
-                </Link>
-              ))}
+              <Heading as="h2" className={styles.groupTitle}>
+                Read the guide
+              </Heading>
+              <div className={styles.grid4}>
+                {sections.map((s) => (
+                  <Link key={s.title} to={s.to} className={styles.card}>
+                    <span className={styles.cardHead}>
+                      <img src={s.icon} alt="" width="36" height="36" className={styles.cardIcon} />
+                      <span className={styles.cardTitle}>{s.title}</span>
+                    </span>
+                    <span>{s.summary}</span>
+                  </Link>
+                ))}
+              </div>
+
+              {/* Hidden until the team agrees to the tools
+              <Heading as="h2" className={styles.groupTitle}>
+                Or use one of our tools
+              </Heading>
+              <div className={styles.grid3}>
+                {tools.map((t) => (
+                  <Link key={t.title} to={t.to} className={`${styles.card} ${styles.tool}`}>
+                    <span className={styles.cardTitle}>{t.title}</span>
+                    <span>{t.what}</span>
+                    <span>
+                      <strong>Use it when:</strong> {t.when}
+                    </span>
+                  </Link>
+                ))}
+              </div>
+              */}
             </div>
-
-{/* Hidden until the team agrees to the tools
-            <Heading as="h2" className={styles.groupTitle}>
-              Or use one of our tools
-            </Heading>
-            <div className={styles.grid3}>
-              {tools.map((t) => (
-                <Link key={t.title} to={t.to} className={`${styles.card} ${styles.tool}`}>
-                  <span className={styles.cardTitle}>{t.title}</span>
-                  <span>{t.what}</span>
-                  <span>
-                    <strong>Use it when:</strong> {t.when}
-                  </span>
-                </Link>
-              ))}
-            </div>
-  */}             
           </div>
-        </section>
-      </main>
+        </main>
+      </div>
     </Layout>
   );
 }
