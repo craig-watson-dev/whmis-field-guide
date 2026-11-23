@@ -4,13 +4,13 @@
  * Both pass WCAG AA contrast where they are used for text.
  */
 :root {
-  --ifm-color-primary: #1d4e89;
-  --ifm-color-primary-dark: #1a467b;
-  --ifm-color-primary-darker: #194274;
-  --ifm-color-primary-darkest: #143760;
-  --ifm-color-primary-light: #205697;
-  --ifm-color-primary-lighter: #215a9e;
-  --ifm-color-primary-lightest: #2666b3;
+  --ifm-color-primary: #8a5a00;
+  --ifm-color-primary-dark: #7c5100;
+  --ifm-color-primary-darker: #754c00;
+  --ifm-color-primary-darkest: #603f00;
+  --ifm-color-primary-light: #986300;
+  --ifm-color-primary-lighter: #9f6800;
+  --ifm-color-primary-lightest: #b97800;
   --fg-accent: #f2a900;
   --ifm-font-size-base: 106%;
   --ifm-line-height-base: 1.7;
@@ -19,13 +19,13 @@
 }
 
 [data-theme='dark'] {
-  --ifm-color-primary: #8fbcee;
-  --ifm-color-primary-dark: #73abea;
-  --ifm-color-primary-darker: #65a3e8;
-  --ifm-color-primary-darkest: #3b8ae1;
-  --ifm-color-primary-light: #abcdf2;
-  --ifm-color-primary-lighter: #b9d5f4;
-  --ifm-color-primary-lightest: #e3effb;
+  --ifm-color-primary: #f2a900;
+  --ifm-color-primary-dark: #da9800;
+  --ifm-color-primary-darker: #ce9000;
+  --ifm-color-primary-darkest: #a97600;
+  --ifm-color-primary-light: #ffb50f;
+  --ifm-color-primary-lighter: #ffb91c;
+  --ifm-color-primary-lightest: #ffc74a;
   --fg-accent: #ffc233;
 }
 
@@ -75,4 +75,52 @@
 /* Hide a page from the left sidebar without removing it */
 .sidebar-hidden {
   display: none;
+}
+
+/* Page banner on every docs page, matching the home page banner */
+.theme-doc-markdown > header,
+[class*='generatedIndexPage'] > header {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1b1b1d 0%, #3a3c40 100%);
+  color: #fff;
+  padding: 1.75rem 1.5rem calc(1.75rem + 10px);
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+}
+.theme-doc-markdown > header h1,
+[class*='generatedIndexPage'] > header h1 {
+  color: #fff;
+  margin-bottom: 0;
+}
+[class*='generatedIndexPage'] > header p {
+  margin: 0.5rem 0 0;
+}
+.theme-doc-markdown > header::after,
+[class*='generatedIndexPage'] > header::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 10px;
+  background: repeating-linear-gradient(-45deg, #f2a900 0 16px, #242526 16px 32px);
+}
+
+/* Printed pages and PDFs: plain title, no banner */
+@media print {
+  .theme-doc-markdown > header,
+  [class*='generatedIndexPage'] > header {
+    background: none;
+    color: inherit;
+    padding: 0;
+  }
+  .theme-doc-markdown > header h1,
+  [class*='generatedIndexPage'] > header h1 {
+    color: inherit;
+  }
+  .theme-doc-markdown > header::after,
+  [class*='generatedIndexPage'] > header::after {
+    display: none;
+  }
 }

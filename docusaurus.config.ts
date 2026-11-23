@@ -41,15 +41,6 @@ const config: Config = {
     colorMode: {
       respectPrefersColorScheme: true,
     },
-    // Remove this block when the real content is in.
-    announcementBar: {
-      id: 'demo',
-      content:
-        'Mock-up only. Sample text was generated with AI to show the layout.',
-      backgroundColor: '#f2a900',
-      textColor: '#1b1b1b',
-      isCloseable: false,
-    },
     navbar: {
       title: 'WHMIS Field Guide',
       logo: {
