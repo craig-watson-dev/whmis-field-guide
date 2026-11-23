@@ -11,12 +11,21 @@
   --ifm-color-primary-light: #986300;
   --ifm-color-primary-lighter: #9f6800;
   --ifm-color-primary-lightest: #b97800;
-  --fg-accent: #f2a900;
   --ifm-font-size-base: 106%;
   --ifm-line-height-base: 1.7;
   --ifm-heading-font-weight: 700;
   --ifm-global-radius: 8px;
   --ifm-navbar-sidebar-width: min(18rem, 83vw);
+
+  /* Field guide values, shared with src/pages/index.module.css */
+  --fg-accent: #f2a900;
+  --fg-page-bg: #fff;
+  --fg-crumb-height: 2.8rem;
+  --fg-banner-height: 10.5rem;
+  --fg-stripe-height: 10px;
+  --fg-banner-gradient: linear-gradient(135deg, #1b1b1d 0%, #3a3c40 100%);
+  --fg-stripe: repeating-linear-gradient(-45deg, #f2a900 0 16px, #242526 16px 32px);
+  --fg-tile-gradient: linear-gradient(135deg, #fff 0%, #eceef1 100%);
 }
 
 [data-theme='dark'] {
@@ -28,6 +37,8 @@
   --ifm-color-primary-lighter: #ffb91c;
   --ifm-color-primary-lightest: #ffc74a;
   --fg-accent: #ffc233;
+  --fg-page-bg: #1b1b1d;
+  --fg-tile-gradient: var(--fg-banner-gradient);
 }
 
 /* Clear keyboard focus everywhere */
@@ -37,9 +48,9 @@
 }
 
 /* Comfortable reading width on guide pages */
-.markdown > p,
-.markdown > ul,
-.markdown > ol {
+.markdown>p,
+.markdown>ul,
+.markdown>ol {
   max-width: 44rem;
 }
 
@@ -49,23 +60,6 @@
   padding: 0.25rem 0 0.25rem 1rem;
   color: var(--ifm-color-emphasis-700);
   font-style: italic;
-}
-
-/* Printed pages and PDFs: leave out the breadcrumb trail */
-@media print {
-  .theme-doc-breadcrumbs {
-    display: none;
-  }
-}
-
-/* Footer: keep the link columns together on the left */
-.footer__links.row {
-  justify-content: flex-start;
-}
-.footer__col.col {
-  flex: 0 0 auto;
-  width: auto;
-  margin-right: 3rem;
 }
 
 /* Sample text shown under a placeholder in the demo pages */
@@ -78,39 +72,77 @@
   display: none;
 }
 
-/* Page banner: same size and position on every page, home included */
-.theme-doc-markdown > header,
-[class*='generatedIndexPage'] > header {
-  position: relative;
+/* Footer: keep the link columns together on the left */
+.footer__links.row {
+  justify-content: flex-start;
+}
+
+.footer__col.col {
+  flex: 0 0 auto;
+  width: auto;
+  margin-right: 3rem;
+}
+
+/* Breadcrumb: stays under the navbar when the page scrolls */
+.theme-doc-breadcrumbs {
+  position: sticky;
+  top: var(--ifm-navbar-height);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  height: var(--fg-crumb-height);
+  margin: 0;
+  padding: 0;
+  background: var(--fg-page-bg);
+}
+
+/* Page banner: same size and position on every page, home included.
+   It scrolls up until only the hazard stripe is left under the breadcrumb.
+   The box-shadow is a clear band below the stripe. */
+.theme-doc-markdown>header,
+[class*='generatedIndexPage']>header {
+  position: sticky;
+  top: calc(var(--ifm-navbar-height) + var(--fg-crumb-height) - var(--fg-banner-height) + var(--fg-stripe-height));
+  z-index: 2;
   overflow: hidden;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  min-height: 10.5rem;
-  background: linear-gradient(135deg, #1b1b1d 0%, #3a3c40 100%);
+  min-height: var(--fg-banner-height);
+  background: var(--fg-banner-gradient);
   color: #fff;
-  padding: 1rem 1.5rem calc(1rem + 10px);
+  padding: 1rem 1.5rem calc(1rem + var(--fg-stripe-height));
   margin-bottom: 1.5rem;
   border-radius: 8px;
+  box-shadow: 0 0.75rem 0 var(--fg-page-bg);
 }
-.theme-doc-markdown > header h1,
-main [class*='generatedIndexPage'] > header h1 {
+
+.theme-doc-markdown>header h1,
+main [class*='generatedIndexPage']>header h1 {
   color: #fff;
   margin: 0;
 }
-[class*='generatedIndexPage'] > header p {
+
+[class*='generatedIndexPage']>header p {
   margin: 0.5rem 0 0;
 }
-.theme-doc-markdown > header::after,
-[class*='generatedIndexPage'] > header::after {
+
+.theme-doc-markdown>header::after,
+[class*='generatedIndexPage']>header::after {
   content: '';
   position: absolute;
   left: 0;
   right: 0;
   bottom: 0;
-  height: 10px;
-  background: repeating-linear-gradient(-45deg, #f2a900 0 16px, #242526 16px 32px);
+  height: var(--fg-stripe-height);
+  background: var(--fg-stripe);
+}
+
+/* Headings reached from "On this page" links stop below the sticky bar */
+.theme-doc-markdown :is(h2, h3, h4) {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + var(--fg-crumb-height) + var(--fg-stripe-height) + 1rem);
 }
 
 /* Give every docs page the same content column, so the banner never shifts */
@@ -118,35 +150,22 @@ main [class*='generatedIndexPage'] > header h1 {
   padding-left: 0;
   padding-right: 0;
 }
+
 @media (min-width: 997px) {
-  [class*='generatedIndexPage'] > header {
+  [class*='generatedIndexPage']>header {
     max-width: calc(100% - 0.5rem);
+  }
+
+  /* Left menu: keep it in view when the footer scrolls in */
+  .theme-doc-sidebar-container [class*='sidebarViewport'] {
+    height: auto;
+    max-height: none;
   }
 }
 
 /* Narrow screens: leave out the "On this page" button so the banner stays put */
 .theme-doc-toc-mobile {
   display: none;
-}
-
-/* Printed pages and PDFs: plain title, no banner */
-@media print {
-  .theme-doc-markdown > header,
-  [class*='generatedIndexPage'] > header {
-    display: block;
-    min-height: 0;
-    background: none;
-    color: inherit;
-    padding: 0;
-  }
-  .theme-doc-markdown > header h1,
-  [class*='generatedIndexPage'] > header h1 {
-    color: inherit;
-  }
-  .theme-doc-markdown > header::after,
-  [class*='generatedIndexPage'] > header::after {
-    display: none;
-  }
 }
 
 /* Guide index cards: custom icons and descriptions that wrap */
@@ -158,93 +177,60 @@ main [class*='generatedIndexPage'] > header h1 {
   font-size: 0;
   background: center / contain no-repeat;
 }
+
 .theme-doc-card-container[href$='/know-your-learners'] .theme-doc-card-icon {
   background-image: url('/img/icons/learners.svg');
 }
+
 .theme-doc-card-container[href$='/plan-the-learning'] .theme-doc-card-icon {
   background-image: url('/img/icons/plan.svg');
 }
+
 .theme-doc-card-container[href$='/teach-and-practise'] .theme-doc-card-icon {
   background-image: url('/img/icons/practise.svg');
 }
+
 .theme-doc-card-container[href$='/check-the-learning'] .theme-doc-card-icon {
   background-image: url('/img/icons/check.svg');
 }
+
 .theme-doc-card-container[href$='/references'] .theme-doc-card-icon {
   background-image: url('/img/icons/references.svg');
 }
+
 .theme-doc-card-description {
   white-space: normal;
 }
 
-/* Left menu: keep it in view when the footer scrolls in */
-@media (min-width: 997px) {
-  .theme-doc-sidebar-container [class*='sidebarViewport'] {
-    height: auto;
-    max-height: none;
-  }
+/* Tiles fade to the right: light grey in light mode, the banner charcoal in dark */
+.theme-doc-card-container {
+  background: var(--fg-tile-gradient);
 }
 
-/* Sticky page header: breadcrumb and hazard stripe stay under the navbar */
-:root {
-  --fg-crumb-height: 2.8rem;
-  --fg-banner-height: 10.5rem;
-  --fg-stripe-height: 10px;
-  --fg-page-bg: #fff;
-}
-[data-theme='dark'] {
-  --fg-page-bg: #1b1b1d;
-}
-.theme-doc-breadcrumbs {
-  display: flex;
-  align-items: center;  
-  position: sticky;
-  top: var(--ifm-navbar-height);
-  z-index: 3;
-  box-sizing: border-box;
-  height: var(--fg-crumb-height);
-  margin: 0;
-  padding: 0;
-  background: var(--fg-page-bg);
-}
-.theme-doc-markdown > header,
-[class*='generatedIndexPage'] > header {
-  position: sticky;
-  top: calc(
-    var(--ifm-navbar-height) + var(--fg-crumb-height) - var(--fg-banner-height) +
-      var(--fg-stripe-height)
-  );
-  z-index: 2;
-}
-.theme-doc-markdown :is(h2, h3, h4) {
-  scroll-margin-top: calc(
-    var(--ifm-navbar-height) + var(--fg-crumb-height) + var(--fg-stripe-height) + 1rem
-  );
-}
+/* Printed pages and PDFs: no breadcrumb, plain title, no banner */
 @media print {
-  .theme-doc-breadcrumbs,
-  .theme-doc-markdown > header,
-  [class*='generatedIndexPage'] > header {
+  .theme-doc-breadcrumbs {
+    display: none;
+  }
+
+  .theme-doc-markdown>header,
+  [class*='generatedIndexPage']>header {
     position: static;
-  }
-}
-
-/* Clear band under the sticky stripe */
-.theme-doc-markdown > header,
-[class*='generatedIndexPage'] > header {
-  box-shadow: 0 0.75rem 0 var(--fg-page-bg);
-}
-@media print {
-  .theme-doc-markdown > header,
-  [class*='generatedIndexPage'] > header {
+    display: block;
+    min-height: 0;
+    background: none;
+    color: inherit;
+    padding: 0;
     box-shadow: none;
   }
-}
 
-/* Dark mode: tiles share the banner's charcoal gradient */
-:root {
-  --fg-banner-gradient: linear-gradient(135deg, #1b1b1d 0%, #3a3c40 100%);
-}
-[data-theme='dark'] .theme-doc-card-container {
-  background: var(--fg-banner-gradient);
+  .theme-doc-markdown>header h1,
+  [class*='generatedIndexPage']>header h1 {
+    color: inherit;
+  }
+
+  .theme-doc-markdown>header::after,
+  [class*='generatedIndexPage']>header::after {
+    display: none;
+  }
 }
