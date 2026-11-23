@@ -5,6 +5,7 @@ import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import {sections} from '@site/src/data/guide';
 import styles from './index.module.css';
+import IconHome from '@theme/Icon/Home';
 
 // Each page is linked ONCE on the home page. The top menu is the only repeat.
 // The fuller "how the guide is organized" table is on the About page.
@@ -34,8 +35,10 @@ export default function Home(): ReactNode {
               <nav aria-label="Breadcrumbs" className={styles.crumbs}>
                 <ul className="breadcrumbs">
                   <li className="breadcrumbs__item breadcrumbs__item--active">
-                    <span className="breadcrumbs__link">Home</span>
-                  </li>
+                    <span className="breadcrumbs__link" aria-current="page">
+                      <IconHome className={styles.crumbIcon} />
+                      <span className={styles.srOnly}>Home</span>
+                    </span>                  </li>
                 </ul>
               </nav>
               <header className={styles.hero}>
