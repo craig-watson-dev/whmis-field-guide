@@ -56,3 +56,4 @@
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
 .crumbIcon { position: relative; top: 1px; vertical-align: top; width: 1.1rem; height: 1.1rem; }
 .srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[data-theme='dark'] .card { background: var(--fg-banner-gradient); }

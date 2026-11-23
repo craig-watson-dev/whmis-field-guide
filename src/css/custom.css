@@ -240,3 +240,11 @@ main [class*='generatedIndexPage'] > header h1 {
     box-shadow: none;
   }
 }
+
+/* Dark mode: tiles share the banner's charcoal gradient */
+:root {
+  --fg-banner-gradient: linear-gradient(135deg, #1b1b1d 0%, #3a3c40 100%);
+}
+[data-theme='dark'] .theme-doc-card-container {
+  background: var(--fg-banner-gradient);
+}
