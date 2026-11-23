@@ -5,15 +5,13 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  // WORKING TITLE: change these two lines once the team agrees on a name.
-  title: 'Electrical Trades Field Guide',
-  tagline: 'Practical teaching advice for people who train apprentices',
-  favicon: 'img/logo.png',
+  title: 'WHMIS Field Guide',
+  tagline: 'Authentic assessment for construction safety officers',
+  favicon: 'img/logo.png?v=3',
   future: {
     v4: true,
   },
 
-  // Change this to the real address once the site is hosted.
   url: 'https://lrnt524-field-guide.netlify.app',
   baseUrl: '/',
 
@@ -53,9 +51,9 @@ const config: Config = {
       isCloseable: false,
     },
     navbar: {
-      title: 'Electrical Field Guide',
+      title: 'WHMIS Field Guide',
       logo: {
-        alt: 'Electrical Trades Field Guide logo',
+        alt: 'WHMIS Field Guide logo',
         src: 'img/logo.png',
       },      
       // Same order as the sidebar, so the two never disagree.

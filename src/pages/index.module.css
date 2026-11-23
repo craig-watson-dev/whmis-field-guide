@@ -1,8 +1,17 @@
 .hero {
-  background: linear-gradient(135deg, #143760 0%, #1d4e89 70%);
+  position: relative;
+  background: linear-gradient(135deg, #1b1b1d 0%, #3a3c40 100%);
   color: #fff;
-  padding: 3rem 0 2.5rem;
-  border-bottom: 8px solid #f2a900;
+  padding: 3rem 0 calc(2.5rem + 12px);
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 12px;
+  background: repeating-linear-gradient(-45deg, #f2a900 0 16px, #242526 16px 32px);
 }
 .kicker { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.85rem; font-weight: 700; color: #ffd166; margin-bottom: 0.5rem; }
 .title { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.1; margin-bottom: 0.75rem; color: #fff; }

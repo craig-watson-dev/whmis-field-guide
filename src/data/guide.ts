@@ -8,9 +8,9 @@
  */
 
 export const guide = {
-  audience: 'electrical trades instructors',
-  context: 'Trades (electrical)',
-  challenge: 'Design challenge to be confirmed by the team',
+  audience: 'onsite safety officers',
+  context: 'Industrial construction safety (WHMIS)',
+  challenge: 'Authentic assessment: how can construction safety officers assess whether workers can apply WHMIS on an active site?',
   course: 'LRNT 524, Royal Roads University',
   team: [
     {name: 'Ariel Castromayor', blog: ''},
@@ -22,7 +22,7 @@ export const guide = {
 
 /** Tags link everything together. Add, rename or remove freely. */
 export const tags = {
-  'new-learners': 'New apprentices',
+  'new-learners': 'New workers',
   'mixed-levels': 'Mixed skill levels',
   language: 'Language and literacy',
   'hands-on': 'Hands-on practice',
@@ -38,22 +38,22 @@ export type Tag = keyof typeof tags;
 export const sections: {title: string; summary: string; to: string}[] = [
   {
     title: '1. Know your learners',
-    summary: 'Find out what each apprentice already knows before you plan.',
+    summary: 'Mixed crews: subcontractors, new and veteran workers, many trades, and a range of language and literacy.',
     to: '/docs/guide/know-your-learners',
   },
   {
     title: '2. Plan the learning',
-    summary: 'Start from the task they must be able to do on site.',
+    summary: 'Link each WHMIS task to a learning activity and an assessment.',
     to: '/docs/guide/plan-the-learning',
   },
   {
     title: '3. Teach and practise',
-    summary: 'Show it, let them do it, and give feedback while they work.',
+    summary: 'Hands-on practice with real products and labels, feedback on the spot, and re-checks.',
     to: '/docs/guide/teach-and-practise',
   },
   {
     title: '4. Check the learning',
-    summary: 'Watch them do the task. A written quiz is not enough.',
+    summary: 'Assess what workers can do on site, fairly, across mixed crews.',
     to: '/docs/guide/check-the-learning',
   },
 ];
@@ -194,37 +194,37 @@ export type AiReviewRow = {
 };
 
 export const aiPersonaPrompt =
-  'SAMPLE ONLY. Act as a journeyperson electrician who began teaching first-year apprentices at a college two years ago. You have no formal training in teaching, little preparation time, and classes with mixed experience and language levels. Review our draft field guide from this point of view. Tell us what would be hard to use, what is unclear, and what is missing, and explain your reasoning.';
+  'SAMPLE ONLY. Act as an onsite safety officer on an industrial construction project. You run orientations and toolbox talks for mixed crews of subcontractors, with new and veteran workers from many trades and a range of language and literacy levels. You have little time with each crew. Review our draft field guide from this point of view. Tell us what would be hard to use on site, what is unclear, and what is missing, and explain your reasoning.';
 
 export const aiTool = 'Sample only: the team has not chosen an AI tool yet';
 
 export const aiReview: AiReviewRow[] = [
   {
     id: 'r1',
-    recommendation: 'Add a one-page summary of each section for instructors who will not read the whole guide.',
+    recommendation: 'Add a one-page observation checklist a safety officer can print and carry on site.',
     decision: 'Adopted',
-    reason: 'It fits how busy instructors will use the guide. We added the checklists.',
+    reason: 'It fits how the guide will be used on an active site.',
     evidence: 'Sample (2005), made up',
   },
   {
     id: 'r2',
-    recommendation: 'Include a full lesson plan for every topic in the first-year curriculum.',
+    recommendation: 'Provide a full assessment for every hazardous product on site.',
     decision: 'Adapted',
-    reason: 'Too large for a field guide. We added one worked example per section.',
+    reason: 'Too large for a field guide. We give one worked scenario per section that can be adapted to any product.',
     evidence: 'Example (2001), made up',
   },
   {
     id: 'r3',
-    recommendation: 'Replace hands-on assessment with online quizzes to save workshop time.',
+    recommendation: 'Keep the multiple-choice quiz as the only check, because it is quick to mark.',
     decision: 'Rejected',
-    reason: 'A quiz cannot show that an apprentice can do the task safely.',
+    reason: 'A quiz shows recognition. It does not show that a worker can read a label and act on it.',
     evidence: 'Dummy (2020), made up',
   },
   {
     id: 'r4',
-    recommendation: 'Add a glossary of trade terms in plain language.',
+    recommendation: 'Add a glossary of WHMIS terms in plain language.',
     decision: 'Adapted',
-    reason: 'Useful for learners new to English. We put terms inside each section, not in a separate list.',
+    reason: 'Useful for workers new to English. We explain terms inside each section, not in a separate list.',
     evidence: 'Mock (2015), made up',
   },
 ];

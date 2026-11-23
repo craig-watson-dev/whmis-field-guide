@@ -46,9 +46,9 @@ export default function Home(): ReactNode {
             </p>
             <p className={styles.lead}>
               Example: <br />
-              <i>This guide is for electricians who teach apprentices. It gives short,
-              practical advice on planning a session, teaching a hands-on skill, and
-              checking that an apprentice can do the job.</i>
+              <i>This guide is for onsite safety officers in industrial construction.
+              It shows how to check that workers can apply WHMIS on an active site,
+              beyond passing a quiz.</i>
             </p>
 
             <Heading as="h2" className={styles.groupTitle}>
