@@ -16,6 +16,7 @@
   --ifm-line-height-base: 1.7;
   --ifm-heading-font-weight: 700;
   --ifm-global-radius: 8px;
+  --ifm-navbar-sidebar-width: min(18rem, 83vw);
 }
 
 [data-theme='dark'] {
