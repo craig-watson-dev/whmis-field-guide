@@ -90,7 +90,7 @@
   align-content: start;
   padding: 1.25rem;
   border-radius: 8px;
-  background: var(--ifm-background-surface-color);
+  background: var(--fg-tile-gradient);
   border: 1px solid var(--ifm-color-emphasis-300);
   color: var(--ifm-font-color-base);
   text-decoration: none;

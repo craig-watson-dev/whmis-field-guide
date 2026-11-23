@@ -25,7 +25,7 @@
   --fg-stripe-height: 10px;
   --fg-banner-gradient: linear-gradient(135deg, #1b1b1d 0%, #3a3c40 100%);
   --fg-stripe: repeating-linear-gradient(-45deg, #f2a900 0 16px, #242526 16px 32px);
-  --fg-tile-gradient: linear-gradient(135deg, #fff 0%, #eceef1 100%);
+  --fg-tile-gradient: linear-gradient(135deg, #fff 0%, #e3e6eb 100%);
 }
 
 [data-theme='dark'] {
