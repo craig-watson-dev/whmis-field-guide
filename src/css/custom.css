@@ -228,3 +228,15 @@ main [class*='generatedIndexPage'] > header h1 {
     position: static;
   }
 }
+
+/* Clear band under the sticky stripe */
+.theme-doc-markdown > header,
+[class*='generatedIndexPage'] > header {
+  box-shadow: 0 0.75rem 0 var(--fg-page-bg);
+}
+@media print {
+  .theme-doc-markdown > header,
+  [class*='generatedIndexPage'] > header {
+    box-shadow: none;
+  }
+}
