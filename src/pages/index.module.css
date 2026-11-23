@@ -33,7 +33,7 @@
   height: var(--fg-stripe-height);
   margin-bottom: 1.5rem;
   border-radius: 0 0 8px 8px;
-  box-shadow: 0 0.75rem 0 var(--fg-page-bg);
+  box-shadow: 0 var(--fg-stripe-height) 0 var(--fg-page-bg), 0 0.75rem 0 var(--fg-page-bg);
   background: repeating-linear-gradient(-45deg, #f2a900 0 16px, #242526 16px 32px);
 }
 
