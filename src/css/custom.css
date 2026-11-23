@@ -184,3 +184,45 @@ main [class*='generatedIndexPage'] > header h1 {
     max-height: none;
   }
 }
+
+/* Sticky page header: breadcrumb and hazard stripe stay under the navbar */
+:root {
+  --fg-crumb-height: 2.8rem;
+  --fg-banner-height: 10.5rem;
+  --fg-stripe-height: 10px;
+  --fg-page-bg: #fff;
+}
+[data-theme='dark'] {
+  --fg-page-bg: #1b1b1d;
+}
+.theme-doc-breadcrumbs {
+  position: sticky;
+  top: var(--ifm-navbar-height);
+  z-index: 3;
+  box-sizing: border-box;
+  height: var(--fg-crumb-height);
+  margin: 0;
+  padding: 0;
+  background: var(--fg-page-bg);
+}
+.theme-doc-markdown > header,
+[class*='generatedIndexPage'] > header {
+  position: sticky;
+  top: calc(
+    var(--ifm-navbar-height) + var(--fg-crumb-height) - var(--fg-banner-height) +
+      var(--fg-stripe-height)
+  );
+  z-index: 2;
+}
+.theme-doc-markdown :is(h2, h3, h4) {
+  scroll-margin-top: calc(
+    var(--ifm-navbar-height) + var(--fg-crumb-height) + var(--fg-stripe-height) + 1rem
+  );
+}
+@media print {
+  .theme-doc-breadcrumbs,
+  .theme-doc-markdown > header,
+  [class*='generatedIndexPage'] > header {
+    position: static;
+  }
+}

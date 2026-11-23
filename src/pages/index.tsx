@@ -44,6 +44,7 @@ export default function Home(): ReactNode {
                 </Heading>
                 <p className={styles.tagline}>{siteConfig.tagline}</p>
               </header>
+              <div className={styles.stripe} aria-hidden="true" />
 
               <p className="placeholder">
                 Introduction goes here. Two or three sentences that say who the guide
