@@ -27,6 +27,8 @@
   color: #fff;
   padding: 1rem 1.5rem;
   border-radius: 8px 8px 0 0;
+  position: relative;
+  padding-right: 8rem;
 }
 
 .stripe {
@@ -159,7 +161,7 @@
   align-items: flex-start;
 }
 
-.intro > :first-child {
+.intro> :first-child {
   flex: none;
   margin-bottom: 0.5rem;
 }
@@ -168,5 +170,52 @@
   .intro {
     flex-direction: column;
     gap: 0;
+  }
+}
+
+/* Whole-guide PDF download, on the banner */
+.pdf {
+  position: absolute;
+  top: 50%;
+  right: 1.5rem;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 1rem;
+  border: 2px solid #f2a900;
+  border-radius: 999px;
+  background: #f2a900;
+  color: #1b1b1d;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.pdf:hover {
+  background: transparent;
+  color: #f2a900;
+  text-decoration: none;
+}
+
+.pdf:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+@media (max-width: 996px) {
+  .pdf {
+    top: 0.75rem;
+    right: 0.75rem;
+    transform: none;
+    padding: 0.45rem 0.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pdf {
+    transition: none;
   }
 }

@@ -58,7 +58,7 @@ export default function AiReviewTable(): ReactNode {
           </button>
         ))}
       </div>
-      <table>
+      <table tabIndex={0}>
         <thead>
           <tr>
             <th scope="col">{translate({id: 'aiReview.col.recommendation', message: 'AI recommendation'})}</th>

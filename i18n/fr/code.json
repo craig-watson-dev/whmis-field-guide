@@ -262,5 +262,11 @@
   },
   "pictograms.close": {
     "message": "Fermer"
-  }
+  },
+  "home.pdf.file": {
+    "message": "/guide-fr.pdf"
+  },
+  "home.pdf.label": {
+    "message": "Télécharger le guide complet (PDF)"
+  }  
 }

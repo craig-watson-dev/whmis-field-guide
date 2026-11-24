@@ -21,7 +21,7 @@ export default function Acronym(): ReactNode {
   }).split('|');
 
   return (
-    <p className={styles.box} aria-label={full}>
+    <p className={styles.box} role="img" aria-label={full}>
       {lines.map((line) => {
         const i = line.search(/[A-ZÀ-Ý]/);
         return (

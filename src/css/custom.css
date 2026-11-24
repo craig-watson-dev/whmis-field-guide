@@ -154,6 +154,16 @@ main [class*='generatedIndexPage']>header h1 {
   background: var(--fg-stripe);
 }
 
+/* The print button sits over the banner, measured from the page column.
+   The title keeps clear of it. */
+.theme-doc-markdown {
+  position: relative;
+}
+
+.theme-doc-markdown>header {
+  padding-right: 5rem;
+}
+
 /* Headings reached from "On this page" links stop below the sticky bar */
 .theme-doc-markdown :is(h2, h3, h4) {
   scroll-margin-top: calc(var(--ifm-navbar-height) + var(--fg-crumb-height) + var(--fg-stripe-height) + 1rem);
@@ -236,6 +246,16 @@ main [class*='generatedIndexPage']>header h1 {
   .print-hide {
     display: none;
   }
+  
+  /* Keep note boxes and headings from splitting across pages */
+  .theme-admonition {
+    break-inside: avoid;
+  }
+
+  h2,
+  h3 {
+    break-after: avoid;
+  }
 
   .theme-doc-markdown>header,
   [class*='generatedIndexPage']>header {
@@ -292,4 +312,37 @@ main [class*='generatedIndexPage']>header h1 {
   flex: none;
   width: 1.5rem;
   height: 1.5rem;
+}
+
+/* Accessibility: links in text are underlined, so colour is not the only cue */
+.theme-doc-markdown p a,
+.theme-doc-markdown li a,
+.theme-admonition a {
+  text-decoration: underline;
+}
+
+/* Accessibility: decision badges meet AA contrast */
+.badge--success {
+  background-color: #1a6b2a;
+  border-color: #1a6b2a;
+}
+
+.badge--warning {
+  background-color: #f2a900;
+  border-color: #f2a900;
+  color: #1b1b1d;
+}
+
+.badge--danger {
+  background-color: #b3261e;
+  border-color: #b3261e;
+}
+
+/* Accessibility: the search shortcut hint, if the search plugin is installed */
+.navbar kbd {
+  color: #44474c;
+}
+
+[data-theme='dark'] .navbar kbd {
+  color: #f0f0f0;
 }

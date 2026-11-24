@@ -1,5 +1,6 @@
 import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
@@ -28,6 +29,8 @@ const tools = [
 
 export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
+  // The whole guide as one PDF. Made with "npm run pdf:en" and "npm run pdf:fr".
+  const pdf = useBaseUrl(translate({id: 'home.pdf.file', message: '/guide-en.pdf'}));
   return (
     <Layout description={siteConfig.tagline}>
       <div className={styles.shell}>
@@ -49,8 +52,20 @@ export default function Home(): ReactNode {
                   {siteConfig.title}
                 </Heading>
                 <p className={styles.tagline}>{siteConfig.tagline}</p>
+                <a
+                  className={styles.pdf}
+                  href={pdf}
+                  download
+                  title={translate({id: 'home.pdf.label', message: 'Download the whole guide (PDF)'})}
+                  aria-label={translate({id: 'home.pdf.label', message: 'Download the whole guide (PDF)'})}>
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+                    <path fill="currentColor" d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z" />
+                  </svg>
+                  PDF
+                </a>
               </header>
               <div className={styles.stripe} aria-hidden="true" />
+
               <div className={styles.intro}>
                 <Acronym />
                 <div>
@@ -69,7 +84,7 @@ export default function Home(): ReactNode {
                   </p>
                 </div>
               </div>
-                            
+
               <Heading as="h2" className={styles.groupTitle}>
                 <Translate id="home.readTheGuide">Read the guide</Translate>
               </Heading>
