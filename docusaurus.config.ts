@@ -11,7 +11,7 @@ const config: Config = {
   tagline: isFrench
     ? 'Évaluation authentique pour les agents de sécurité en construction'
     : 'Authentic assessment for construction safety officers',
-  favicon: 'img/logo.png?v=5',
+  favicon: 'img/logo.png?v=6',
   future: {
     v4: true,
   },
