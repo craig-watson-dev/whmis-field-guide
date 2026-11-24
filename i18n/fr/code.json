@@ -268,5 +268,26 @@
   },
   "home.pdf.label": {
     "message": "Télécharger le guide complet (PDF)"
-  }
+  },
+  "theme.SearchBar.label": {
+    "message": "Rechercher"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Voir tous les résultats"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Aucun résultat"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Résultats de recherche pour « {query} »"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Rechercher dans le guide"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 page trouvée|{count} pages trouvées"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Aucune page trouvée"
+  }  
 }

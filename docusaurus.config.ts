@@ -1,4 +1,3 @@
-import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
@@ -14,6 +13,13 @@ const config: Config = {
   favicon: 'img/logo.png?v=6',
   future: {
     v4: true,
+  },
+
+  // One saved colour mode for both languages. Without this, each language
+  // remembers its own light or dark setting.
+  storage: {
+    type: 'localStorage',
+    namespace: false,
   },
 
   url: 'https://lrnt524-field-guide.netlify.app',
@@ -44,6 +50,21 @@ const config: Config = {
     ],
   ],
 
+  themes: [
+    [
+      '@easyops-cn/docusaurus-search-local',
+      {
+        hashed: true,
+        language: ['en', 'fr'],
+        indexBlog: false,
+        docsRouteBasePath: '/docs',
+        highlightSearchTermsOnTargetPage: true,
+        searchBarPosition: 'right',
+        searchBarShortcutHint: false,
+      },
+    ],
+  ],
+
   themeConfig: {
     colorMode: {
       defaultMode: 'light',
@@ -59,8 +80,15 @@ const config: Config = {
       items: [
         {to: '/docs/guide', label: 'The guide', position: 'left'},
         {to: '/docs/resources', label: 'Resources', position: 'left'},
-        {to: '/docs/ai-review', label: 'AI review', position: 'left'},
-        {to: '/docs/ai-use', label: 'AI use', position: 'left'},
+        {
+          type: 'dropdown',
+          label: 'AI',
+          position: 'left',
+          items: [
+            {to: '/docs/ai-review', label: 'AI review'},
+            {to: '/docs/ai-use', label: 'AI use'},
+          ],
+        },
         {to: '/docs/about', label: 'About', position: 'right'},
         {type: 'localeDropdown', position: 'right'},
       ],
@@ -85,10 +113,6 @@ const config: Config = {
         },
       ],
       copyright: `By Ariel Castromayor, Craig Watson, Kelly Haylock, and Ron Goerzen.<br />LRNT 524 Assignment 2, Royal Roads University, ${new Date().getFullYear()}.`,
-    },
-    prism: {
-      theme: prismThemes.github,
-      darkTheme: prismThemes.dracula,
     },
   } satisfies Preset.ThemeConfig,
 };

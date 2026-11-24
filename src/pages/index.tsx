@@ -76,12 +76,6 @@ export default function Home(): ReactNode {
                   <p className="placeholder">
                     <Translate id="home.intro.placeholder">Introduction goes here. Two or three sentences that say who the guide is for, what design challenge it addresses, and what the reader will find in it.</Translate>
                   </p>
-                  <p className={styles.lead}>
-                    <Translate id="home.intro.exampleLabel">Example:</Translate> <br />
-                    <i>
-                      <Translate id="home.intro.example">This guide is for onsite safety officers in industrial construction. It shows how to check that workers can apply WHMIS on an active site, beyond passing a quiz.</Translate>
-                    </i>
-                  </p>
                 </div>
               </div>
 

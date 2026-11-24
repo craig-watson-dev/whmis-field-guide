@@ -15,6 +15,7 @@
   --ifm-line-height-base: 1.7;
   --ifm-heading-font-weight: 700;
   --ifm-global-radius: 8px;
+  --ifm-breadcrumb-item-background-active: #fef6e0;
   --ifm-navbar-sidebar-width: min(18rem, 83vw);
 
   /* Field guide values, shared with src/pages/index.module.css */
@@ -25,7 +26,9 @@
   --fg-stripe-height: 10px;
   --fg-banner-gradient: linear-gradient(135deg, #1b1b1d 0%, #3a3c40 100%);
   --fg-stripe: repeating-linear-gradient(-45deg, #f2a900 0 16px, #242526 16px 32px);
-  --fg-tile-gradient: linear-gradient(135deg, #fff 0%, #e3e6eb 100%);
+  --fg-tile-from: #fef6e0;
+  --fg-tile-to: #fff;
+  --fg-tile-gradient: linear-gradient(135deg, var(--fg-tile-from) 0%, var(--fg-tile-to) 100%);
 }
 
 [data-theme='dark'] {
@@ -36,15 +39,29 @@
   --ifm-color-primary-light: #ffb50f;
   --ifm-color-primary-lighter: #ffb91c;
   --ifm-color-primary-lightest: #ffc74a;
+  --ifm-breadcrumb-item-background-active: var(--ifm-hover-overlay);
   --fg-accent: #ffc233;
   --fg-page-bg: #1b1b1d;
-  --fg-tile-gradient: var(--fg-banner-gradient);
+  --fg-tile-from: #1b1b1d;
+  --fg-tile-to: #3a3c40;
+}
+
+/* Always reserve room for the scrollbar, so short and long pages line up */
+html {
+  overflow-y: scroll;
 }
 
 /* Clear keyboard focus everywhere */
 :focus-visible {
   outline: 3px solid var(--fg-accent);
   outline-offset: 2px;
+}
+
+/* "On this page" links start level with the top of the banner and stay there */
+.theme-doc-toc-desktop {
+  margin-top: var(--fg-crumb-height);
+  top: calc(var(--ifm-navbar-height) + var(--fg-crumb-height) + 1rem);
+  max-height: calc(100vh - var(--ifm-navbar-height) - var(--fg-crumb-height) - 3rem);
 }
 
 /* Placeholder text marker used in the demo pages */
@@ -97,15 +114,18 @@
   min-width: 0;
   white-space: nowrap;
 }
+
 .theme-doc-breadcrumbs .breadcrumbs__item {
   flex: none;
   display: flex;
   align-items: center;
 }
+
 .theme-doc-breadcrumbs .breadcrumbs__item:last-child {
   flex: 0 1 auto;
   min-width: 0;
 }
+
 .theme-doc-breadcrumbs .breadcrumbs__item:last-child .breadcrumbs__link {
   overflow: hidden;
   text-overflow: ellipsis;
@@ -235,18 +255,19 @@ main [class*='generatedIndexPage']>header h1 {
   white-space: normal;
 }
 
-/* Tiles fade to the right: light grey in light mode, the banner charcoal in dark */
+/* Tiles fade like the banner: darker at the top left, lighter at the bottom right */
 .theme-doc-card-container {
   background: var(--fg-tile-gradient);
 }
 
 /* Printed pages and PDFs: no breadcrumb, plain title, no banner */
 @media print {
+
   .theme-doc-breadcrumbs,
   .print-hide {
     display: none;
   }
-  
+
   /* Keep note boxes and headings from splitting across pages */
   .theme-admonition {
     break-inside: avoid;
@@ -284,15 +305,18 @@ main [class*='generatedIndexPage']>header h1 {
   size: letter landscape;
   margin: 0.5in;
 }
+
 @media print {
   #__docusaurus:has(.certificate-sheet) {
     page: certificate;
     min-height: 0;
   }
+
   #__docusaurus:has(.certificate-sheet) :is(.footer, .pagination-nav, .theme-doc-footer),
-  .theme-doc-markdown:has(.certificate-sheet) > :not(.certificate-sheet) {
+  .theme-doc-markdown:has(.certificate-sheet)> :not(.certificate-sheet) {
     display: none;
   }
+
   #__docusaurus:has(.certificate-sheet) :is(main, .container, article, [class*='docMainContainer']) {
     padding: 0 !important;
     margin: 0 !important;
@@ -308,6 +332,7 @@ main [class*='generatedIndexPage']>header h1 {
   margin: 0 0 1.25rem;
   font-weight: 600;
 }
+
 .canada-line img {
   flex: none;
   width: 1.5rem;
@@ -338,11 +363,54 @@ main [class*='generatedIndexPage']>header h1 {
   border-color: #b3261e;
 }
 
-/* Accessibility: the search shortcut hint, if the search plugin is installed */
-.navbar kbd {
-  color: #44474c;
+/* Previous and Next buttons use the tile fade. Next is the mirror image. */
+.pagination-nav__link {
+  background: linear-gradient(135deg, var(--fg-tile-from) 0%, var(--fg-tile-to) 100%);
 }
 
-[data-theme='dark'] .navbar kbd {
-  color: #f0f0f0;
+.pagination-nav__link--next {
+  background: linear-gradient(225deg, var(--fg-tile-from) 0%, var(--fg-tile-to) 100%);
+}
+
+/* Accessibility: the search box's clear button is big enough to tap */
+[class*='searchClearButton'] {
+  min-width: 24px;
+  min-height: 24px;
+}
+
+/* Accessibility: search results meet AA contrast */
+:root {
+  --search-local-muted-color: #5a6170;
+  --search-local-hit-active-color: #fff;
+}
+
+[data-theme='dark'] {
+  --search-local-muted-color: #b9bfca;
+  --search-local-hit-active-color: #1b1b1d;
+}
+
+/* The highlighted result: its path and matched word take the same colour as its text */
+[class*='hitWrapper'] [class*='hitPath'],
+[aria-selected='true'] [class*='hitTitle'] mark,
+[aria-selected='true'] [class*='hitPath'] mark {
+  color: inherit;
+}
+
+/* Navbar: labels never wrap, and the bar tightens up on narrower desktop screens */
+.navbar__link,
+.navbar__title {
+  white-space: nowrap;
+}
+
+@media (min-width: 997px) and (max-width: 1300px) {
+  .navbar__title {
+    display: none;
+  }
+  .navbar__item {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+  .navbar__search-input {
+    width: 9rem;
+  }
 }

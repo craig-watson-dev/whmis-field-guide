@@ -22,5 +22,8 @@
   },
   "item.label.Resources": {
     "message": "Ressources"
-  }
+  },
+  "item.label.AI": {
+    "message": "IA"
+  }  
 }
