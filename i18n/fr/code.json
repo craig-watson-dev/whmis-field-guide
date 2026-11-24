@@ -257,7 +257,7 @@
   "home.canada": {
     "message": "Conçu pour les chantiers canadiens. Offert en français et en anglais."
   },
-    "pictograms.hint": {
+  "pictograms.hint": {
     "message": "Sélectionnez un pictogramme pour voir ce qu'il signifie."
   },
   "pictograms.close": {
@@ -268,5 +268,5 @@
   },
   "home.pdf.label": {
     "message": "Télécharger le guide complet (PDF)"
-  }  
+  }
 }
