@@ -4,12 +4,20 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import {pictograms, type Pictogram} from '@site/src/data/pictograms';
 import styles from './styles.module.css';
 
-function Details({p, src}: {p: Pictogram; src: string}): ReactNode {
+// Only the printed list uses real h3 headings. On screen the name is marked as a
+// heading for screen readers, so the whole-guide PDF lists each pictogram once.
+function Details({p, src, printed}: {p: Pictogram; src: string; printed?: boolean}): ReactNode {
   return (
     <>
       <img src={src} alt="" width="120" height="120" className={styles.bigImage} />
       <div>
-        <h3 className={styles.name}>{p.name}</h3>
+        {printed ? (
+          <h3 className={styles.name}>{p.name}</h3>
+        ) : (
+          <p className={styles.name} role="heading" aria-level={3}>
+            {p.name}
+          </p>
+        )}
         <p className={styles.meaning}>{p.meaning}</p>
         <p className={styles.classes}>
           <strong>
@@ -120,7 +128,7 @@ export default function Pictograms(): ReactNode {
       <div className={styles.printList}>
         {pictograms.map((p) => (
           <div key={p.id} className={styles.printCard}>
-            <Details p={p} src={`${base}${p.id}.png`} />
+            <Details p={p} src={`${base}${p.id}.png`} printed />
           </div>
         ))}
       </div>
