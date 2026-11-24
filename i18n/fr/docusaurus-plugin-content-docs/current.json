@@ -1,5 +1,8 @@
 {
   "sidebar.guideSidebar.category.The guide": {
     "message": "Le guide"
+  },
+  "sidebar.guideSidebar.category.Resources": {
+    "message": "Ressources"
   }
 }

@@ -1,0 +1,54 @@
+.grid {
+  margin: 1rem 0 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.card {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1.25rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  background: var(--fg-tile-gradient);
+  break-inside: avoid;
+}
+
+.image {
+  flex: none;
+  width: 6rem;
+  height: 6rem;
+  /* The official pictograms need a white ground in dark mode. */
+  background: #fff;
+  border-radius: 6px;
+  padding: 0.25rem;
+}
+
+.name {
+  margin: 0 0 0.25rem;
+  font-size: 1.15rem;
+}
+
+.meaning {
+  margin: 0 0 0.5rem;
+}
+
+.classes {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ifm-color-emphasis-800);
+}
+
+@media (max-width: 800px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  .card {
+    background: none;
+  }
+}

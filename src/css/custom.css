@@ -97,6 +97,27 @@
   background: var(--fg-page-bg);
 }
 
+/* A long breadcrumb stays on one line and is cut off with "…" on small screens */
+.theme-doc-breadcrumbs .breadcrumbs {
+  display: flex;
+  flex-wrap: nowrap;
+  min-width: 0;
+  white-space: nowrap;
+}
+.theme-doc-breadcrumbs .breadcrumbs__item {
+  flex: none;
+  display: flex;
+  align-items: center;
+}
+.theme-doc-breadcrumbs .breadcrumbs__item:last-child {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+.theme-doc-breadcrumbs .breadcrumbs__item:last-child .breadcrumbs__link {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 /* Page banner: same size and position on every page, home included.
    It scrolls up until only the hazard stripe is left under the breadcrumb.
    The box-shadow is a clear band below the stripe. */
@@ -198,6 +219,14 @@ main [class*='generatedIndexPage']>header h1 {
   background-image: url('/img/icons/references.svg');
 }
 
+.theme-doc-card-container[href$='/pictograms'] .theme-doc-card-icon {
+  background-image: url('/img/icons/pictograms.svg');
+}
+
+.theme-doc-card-container[href$='/certificate'] .theme-doc-card-icon {
+  background-image: url('/img/icons/certificate.svg');
+}
+
 .theme-doc-card-description,
 .theme-doc-card-container .text--truncate {
   white-space: normal;
@@ -210,7 +239,8 @@ main [class*='generatedIndexPage']>header h1 {
 
 /* Printed pages and PDFs: no breadcrumb, plain title, no banner */
 @media print {
-  .theme-doc-breadcrumbs {
+  .theme-doc-breadcrumbs,
+  .print-hide {
     display: none;
   }
 
@@ -234,4 +264,39 @@ main [class*='generatedIndexPage']>header h1 {
   [class*='generatedIndexPage']>header::after {
     display: none;
   }
+}
+
+/* Certificate page: print the certificate alone, on one landscape page */
+@page certificate {
+  size: letter landscape;
+  margin: 0.5in;
+}
+@media print {
+  #__docusaurus:has(.certificate-sheet) {
+    page: certificate;
+    min-height: 0;
+  }
+  #__docusaurus:has(.certificate-sheet) :is(.footer, .pagination-nav, .theme-doc-footer),
+  .theme-doc-markdown:has(.certificate-sheet) > :not(.certificate-sheet) {
+    display: none;
+  }
+  #__docusaurus:has(.certificate-sheet) :is(main, .container, article, [class*='docMainContainer']) {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+  }
+}
+
+/* "Written for Canadian worksites" line */
+.canada-line {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 1.25rem;
+  font-weight: 600;
+}
+.canada-line img {
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
 }

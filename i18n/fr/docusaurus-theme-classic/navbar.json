@@ -12,12 +12,15 @@
     "message": "Références"
   },
   "item.label.AI review": {
-    "message": "Révision par l'IA"
+    "message": "Révision IA"
   },
   "item.label.AI use": {
-    "message": "Utilisation de l'IA"
+    "message": "Usage de l'IA"
   },
   "item.label.About": {
     "message": "À propos"
+  },
+  "item.label.Resources": {
+    "message": "Ressources"
   }
 }

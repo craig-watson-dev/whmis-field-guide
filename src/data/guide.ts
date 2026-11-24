@@ -7,7 +7,7 @@
  * evidence-informed draft and real, checked references.
  */
 
-import {translate} from '@docusaurus/Translate';
+import { translate } from '@docusaurus/Translate';
 
 export const guide = {
   audience: 'onsite safety officers',
@@ -15,10 +15,10 @@ export const guide = {
   challenge: 'Authentic assessment: how can construction safety officers assess whether workers can apply WHMIS on an active site?',
   course: 'LRNT 524, Royal Roads University',
   team: [
-    {name: 'Ariel Castromayor', blog: ''},
-    {name: 'Craig Watson', blog: 'https://malat-webspace.royalroads.ca/rru322/'},
-    {name: 'Kelly Haylock', blog: ''},
-    {name: 'Ron Goerzen', blog: ''},
+    { name: 'Ariel Castromayor', blog: 'https://malat-webspace.royalroads.ca/rru310/' },
+    { name: 'Craig Watson', blog: 'https://malat-webspace.royalroads.ca/rru322/' },
+    { name: 'Kelly Haylock', blog: 'https://malat-webspace.royalroads.ca/rru315/' },
+    { name: 'Ron Goerzen', blog: 'https://malat-webspace.royalroads.ca/rru313/' },
   ],
 };
 
@@ -37,9 +37,9 @@ export const tags = {
 export type Tag = keyof typeof tags;
 
 /** The main sections of the guide. `to` is the page each card links to. `icon` is the card image. */
-export const sections: {title: string; summary: string; to: string; icon: string}[] = [
+export const sections: { title: string; summary: string; to: string; icon: string }[] = [
   {
-    title: translate({id: 'sections.learners.title', message: '1. Know your learners'}),
+    title: translate({ id: 'sections.learners.title', message: '1. Know your learners' }),
     summary: translate({
       id: 'sections.learners.summary',
       message: 'Mixed crews: subcontractors, new and veteran workers, many trades, and a range of language and literacy.',
@@ -48,7 +48,7 @@ export const sections: {title: string; summary: string; to: string; icon: string
     icon: '/img/icons/learners.svg',
   },
   {
-    title: translate({id: 'sections.plan.title', message: '2. Plan the learning'}),
+    title: translate({ id: 'sections.plan.title', message: '2. Plan the learning' }),
     summary: translate({
       id: 'sections.plan.summary',
       message: 'Link each WHMIS task to a learning activity and an assessment.',
@@ -57,7 +57,7 @@ export const sections: {title: string; summary: string; to: string; icon: string
     icon: '/img/icons/plan.svg',
   },
   {
-    title: translate({id: 'sections.practise.title', message: '3. Teach and practise'}),
+    title: translate({ id: 'sections.practise.title', message: '3. Teach and practise' }),
     summary: translate({
       id: 'sections.practise.summary',
       message: 'Hands-on practice with real products and labels, feedback on the spot, and re-checks.',
@@ -66,7 +66,7 @@ export const sections: {title: string; summary: string; to: string; icon: string
     icon: '/img/icons/practise.svg',
   },
   {
-    title: translate({id: 'sections.check.title', message: '4. Check the learning'}),
+    title: translate({ id: 'sections.check.title', message: '4. Check the learning' }),
     summary: translate({
       id: 'sections.check.summary',
       message: 'Assess what workers can do on site, fairly, across mixed crews.',
@@ -161,7 +161,7 @@ export const strategies: Strategy[] = [
 ];
 
 /** Printable checklists. */
-export type ChecklistData = {id: string; title: string; intro: string; items: string[]};
+export type ChecklistData = { id: string; title: string; intro: string; items: string[] };
 
 export const checklists: ChecklistData[] = [
   {
@@ -234,7 +234,7 @@ export const aiReview: AiReviewRow[] = [
       id: 'aiReview.r1.reason',
       message: 'It fits how the guide will be used on an active site.',
     }),
-    evidence: translate({id: 'aiReview.r1.evidence', message: 'Sample (2005), made up'}),
+    evidence: translate({ id: 'aiReview.r1.evidence', message: 'Sample (2005), made up' }),
   },
   {
     id: 'r2',
@@ -247,7 +247,7 @@ export const aiReview: AiReviewRow[] = [
       id: 'aiReview.r2.reason',
       message: 'Too large for a field guide. We give one worked scenario per section that can be adapted to any product.',
     }),
-    evidence: translate({id: 'aiReview.r2.evidence', message: 'Example (2001), made up'}),
+    evidence: translate({ id: 'aiReview.r2.evidence', message: 'Example (2001), made up' }),
   },
   {
     id: 'r3',
@@ -260,7 +260,7 @@ export const aiReview: AiReviewRow[] = [
       id: 'aiReview.r3.reason',
       message: 'A quiz shows recognition. It does not show that a worker can read a label and act on it.',
     }),
-    evidence: translate({id: 'aiReview.r3.evidence', message: 'Dummy (2020), made up'}),
+    evidence: translate({ id: 'aiReview.r3.evidence', message: 'Dummy (2020), made up' }),
   },
   {
     id: 'r4',
@@ -273,6 +273,6 @@ export const aiReview: AiReviewRow[] = [
       id: 'aiReview.r4.reason',
       message: 'Useful for workers new to English. We explain terms inside each section, not in a separate list.',
     }),
-    evidence: translate({id: 'aiReview.r4.evidence', message: 'Mock (2015), made up'}),
+    evidence: translate({ id: 'aiReview.r4.evidence', message: 'Mock (2015), made up' }),
   },
 ];

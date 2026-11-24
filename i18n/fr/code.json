@@ -118,5 +118,143 @@
   },
   "aiReview.col.evidence": {
     "message": "Données probantes"
+  },
+  "acronym.full": {
+    "message": "Système d'information sur les matières dangereuses utilisées au travail"
+  },
+  "acronym.lines": {
+    "message": "Système d'|Information sur les|Matières|Dangereuses|Utilisées au|Travail"
+  },
+  "pictograms.usedFor": {
+    "message": "Utilisé pour :"
+  },
+  "pictograms.flame.name": {
+    "message": "Flamme"
+  },
+  "pictograms.flame.meaning": {
+    "message": "Danger d'incendie. Le produit peut s'enflammer ou brûler facilement."
+  },
+  "pictograms.flame.classes": {
+    "message": "Gaz, aérosols, liquides et matières solides inflammables; gaz, liquides et matières solides pyrophoriques; matières auto-échauffantes; matières qui dégagent des gaz inflammables au contact de l'eau; certaines matières autoréactives et certains peroxydes organiques; produits chimiques sous pression."
+  },
+  "pictograms.flameOverCircle.name": {
+    "message": "Flamme sur un cercle"
+  },
+  "pictograms.flameOverCircle.meaning": {
+    "message": "Danger comburant. Le produit peut provoquer un incendie ou l'aggraver."
+  },
+  "pictograms.flameOverCircle.classes": {
+    "message": "Gaz, liquides et matières solides comburants."
+  },
+  "pictograms.gasCylinder.name": {
+    "message": "Bouteille à gaz"
+  },
+  "pictograms.gasCylinder.meaning": {
+    "message": "Contenu sous pression. Le contenant peut éclater s'il est chauffé ou endommagé."
+  },
+  "pictograms.gasCylinder.classes": {
+    "message": "Gaz sous pression (gaz comprimé, gaz liquéfié, gaz liquéfié réfrigéré et gaz dissous); produits chimiques sous pression."
+  },
+  "pictograms.corrosion.name": {
+    "message": "Corrosion"
+  },
+  "pictograms.corrosion.meaning": {
+    "message": "Corrosif. Le produit peut brûler la peau et les yeux, ou attaquer les métaux."
+  },
+  "pictograms.corrosion.classes": {
+    "message": "Matières corrosives pour les métaux; corrosion cutanée; lésions oculaires graves."
+  },
+  "pictograms.explodingBomb.name": {
+    "message": "Bombe explosant"
+  },
+  "pictograms.explodingBomb.meaning": {
+    "message": "Danger d'explosion ou de réactivité."
+  },
+  "pictograms.explodingBomb.classes": {
+    "message": "Les matières autoréactives et les peroxydes organiques les plus réactifs (types A et B)."
+  },
+  "pictograms.skull.name": {
+    "message": "Tête de mort sur deux tibias"
+  },
+  "pictograms.skull.meaning": {
+    "message": "Peut causer la mort ou des effets graves après une courte exposition à une petite quantité."
+  },
+  "pictograms.skull.classes": {
+    "message": "Toxicité aiguë par voie orale, par voie cutanée ou par inhalation (catégories 1, 2 et 3)."
+  },
+  "pictograms.healthHazard.name": {
+    "message": "Danger pour la santé"
+  },
+  "pictograms.healthHazard.meaning": {
+    "message": "Peut causer, ou est soupçonné de causer, de graves effets sur la santé."
+  },
+  "pictograms.healthHazard.classes": {
+    "message": "Sensibilisation respiratoire; mutagénicité sur les cellules germinales; cancérogénicité; toxicité pour la reproduction; toxicité pour certains organes cibles à la suite d'une exposition unique ou d'expositions répétées (catégories 1 et 2); danger par aspiration."
+  },
+  "pictograms.exclamation.name": {
+    "message": "Point d'exclamation"
+  },
+  "pictograms.exclamation.meaning": {
+    "message": "Peut causer des effets moins graves sur la santé, comme une irritation."
+  },
+  "pictograms.exclamation.classes": {
+    "message": "Toxicité aiguë (catégorie 4); irritation cutanée; irritation oculaire; sensibilisation cutanée; toxicité pour certains organes cibles à la suite d'une exposition unique (catégorie 3)."
+  },
+  "pictograms.biohazardous.name": {
+    "message": "Matières infectieuses présentant un danger biologique"
+  },
+  "pictograms.biohazardous.meaning": {
+    "message": "Organismes ou toxines qui peuvent causer des maladies chez les personnes ou les animaux. C'est le seul pictogramme à bordure ronde."
+  },
+  "pictograms.biohazardous.classes": {
+    "message": "Matières infectieuses présentant un danger biologique."
+  },
+  "pictograms.environment.name": {
+    "message": "Environnement"
+  },
+  "pictograms.environment.meaning": {
+    "message": "Peut nuire à la vie aquatique. Le SIMDUT n'exige pas ce pictogramme, mais on peut le voir sur les étiquettes et les fiches de données de sécurité."
+  },
+  "pictograms.environment.classes": {
+    "message": "Toxicité pour le milieu aquatique. Ce n'est pas une classe de danger du SIMDUT."
+  },
+  "certificate.title": {
+    "message": "Certificat de formation"
+  },
+  "certificate.awarded": {
+    "message": "Ce certificat est décerné à"
+  },
+  "certificate.worker": {
+    "message": "Nom du travailleur"
+  },
+  "certificate.reason": {
+    "message": "pour avoir démontré sur le chantier sa capacité à appliquer le"
+  },
+  "certificate.course": {
+    "message": "Système d'information sur les matières dangereuses utilisées au travail (SIMDUT)"
+  },
+  "certificate.tasks": {
+    "message": "Tâches observées"
+  },
+  "certificate.tasksHint": {
+    "message": "Par exemple : a lu l'étiquette d'un fournisseur, a trouvé les premiers soins dans la fiche de données de sécurité, a choisi le bon équipement de protection individuelle."
+  },
+  "certificate.date": {
+    "message": "Date"
+  },
+  "certificate.company": {
+    "message": "Entreprise et chantier"
+  },
+  "certificate.assessor": {
+    "message": "Évalué par"
+  },
+  "certificate.signature": {
+    "message": "Signature"
+  },
+  "certificate.note": {
+    "message": "Délivré par l'employeur nommé ci-dessus à titre d'attestation de formation en milieu de travail. Il n'est ni délivré ni approuvé par un organisme gouvernemental."
+  },
+  "home.canada": {
+    "message": "Conçu pour les chantiers canadiens. Offert en français et en anglais."
   }
 }

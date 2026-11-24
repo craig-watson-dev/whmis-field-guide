@@ -38,7 +38,16 @@ Chaque page du guide comporte les quatre mêmes parties : ce que dit la recherch
 <ul>
   {guide.team.map((m) => (
     <li key={m.name}>
-      {m.blog ? <a href={m.blog}>{m.name}</a> : m.name}
+      {m.blog ? (
+        <a href={m.blog} 
+           target="_blank" 
+           rel="noopener noreferrer" 
+           title={`Blogue de ${m.name}`}>
+          {m.name}
+        </a>
+      ) : (
+        m.name
+      )}
     </li>
   ))}
 </ul>

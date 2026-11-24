@@ -2,8 +2,8 @@
   "link.title.The guide": {
     "message": "Le guide"
   },
-  "link.title.About this project": {
-    "message": "À propos du projet"
+  "link.title.The project": {
+    "message": "Le projet"
   },
   "link.item.label.The guide": {
     "message": "Le guide"
@@ -22,5 +22,8 @@
   },
   "copyright": {
     "message": "Par Ariel Castromayor, Craig Watson, Kelly Haylock et Ron Goerzen.<br />LRNT 524, travail 2, Royal Roads University, 2026."
+  },
+  "link.item.label.Resources": {
+    "message": "Ressources"
   }
 }

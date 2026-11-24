@@ -10,7 +10,8 @@ const config: Config = {
   title: isFrench ? 'Guide de terrain SIMDUT' : 'WHMIS Field Guide',
   tagline: isFrench
     ? 'Évaluation authentique pour les agents de sécurité en construction'
-    : 'Authentic assessment for construction safety officers',  favicon: 'img/logo.png?v=4',
+    : 'Authentic assessment for construction safety officers',
+  favicon: 'img/logo.png?v=5',
   future: {
     v4: true,
   },
@@ -57,9 +58,7 @@ const config: Config = {
       // Same order as the sidebar, so the two never disagree.
       items: [
         {to: '/docs/guide', label: 'The guide', position: 'left'},
-      //  {to: '/docs/strategies', label: 'Teaching tips', position: 'left'},
-      //  {to: '/docs/checklists', label: 'Checklists', position: 'left'},
-        {to: '/docs/references', label: 'References', position: 'left'},
+        {to: '/docs/resources', label: 'Resources', position: 'left'},
         {to: '/docs/ai-review', label: 'AI review', position: 'left'},
         {to: '/docs/ai-use', label: 'AI use', position: 'left'},
         {to: '/docs/about', label: 'About', position: 'right'},
@@ -73,13 +72,11 @@ const config: Config = {
           title: 'The guide',
           items: [
             {label: 'The guide', to: '/docs/guide'},
-        //    {label: 'Teaching tips', to: '/docs/strategies'},
-        //    {label: 'Checklists', to: '/docs/checklists'},
-            {label: 'References', to: '/docs/references'},
+            {label: 'Resources', to: '/docs/resources'},            
           ],
         },
         {
-          title: 'About this project',
+          title: 'The project',
           items: [
             {label: 'AI review', to: '/docs/ai-review'},
             {label: 'AI use', to: '/docs/ai-use'},

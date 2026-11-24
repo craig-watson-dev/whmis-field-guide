@@ -1,0 +1,131 @@
+/* The certificate is always black on white, in light and dark mode, so it prints the same. */
+.sheet {
+  box-sizing: border-box;
+  margin: 1rem 0 1.5rem;
+  padding: 0.75rem;
+  background: #fff;
+  color: #1b1b1d;
+  border: 3px solid #242526;
+  border-radius: 6px;
+  break-inside: avoid;
+}
+
+.inner {
+  position: relative;
+  padding: 2rem 2rem 1.25rem;
+  border: 1px solid #242526;
+  border-top: 12px solid #f2a900;
+  text-align: center;
+}
+
+.title {
+  margin: 0 0 1rem;
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.small {
+  margin: 0.5rem 0;
+  font-size: 0.95rem;
+}
+
+.course {
+  margin: 0.25rem 0 1.25rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.sheet input,
+.sheet textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 0;
+  border-bottom: 1px solid #242526;
+  border-radius: 0;
+  background: transparent;
+  color: #1b1b1d;
+  font: inherit;
+  text-align: center;
+  padding: 0.25rem;
+}
+
+.sheet textarea {
+  border: 1px solid #8a8d91;
+  border-radius: 4px;
+  text-align: left;
+  font-size: 0.95rem;
+  resize: vertical;
+}
+
+.sheet ::placeholder {
+  color: #6b6f76;
+  opacity: 1;
+}
+
+input.name {
+  max-width: 28rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.tasks {
+  display: block;
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin: 0.25rem 0;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  align-items: end;
+}
+
+.line {
+  display: block;
+  height: 2.1rem;
+  border-bottom: 1px solid #242526;
+}
+
+.note {
+  margin: 1.25rem 0 0;
+  font-size: 0.75rem;
+  color: #4a4d52;
+}
+
+@media (max-width: 700px) {
+  .row {
+    grid-template-columns: 1fr 1fr;
+  }
+  .title {
+    font-size: 1.5rem;
+  }
+}
+
+@media print {
+  .sheet {
+    margin: 0;
+  }
+  .inner {
+    padding: 2.5rem 2.5rem 1.5rem;
+  }
+  .sheet ::placeholder {
+    color: transparent;
+  }
+  .sheet textarea {
+    resize: none;
+  }
+  .sheet :focus-visible {
+    outline: none;
+  }
+}
