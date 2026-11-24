@@ -7,6 +7,7 @@ import Translate, {translate} from '@docusaurus/Translate';
 import {sections} from '@site/src/data/guide';
 import styles from './index.module.css';
 import IconHome from '@theme/Icon/Home';
+import Acronym from '@site/src/components/Acronym';
 
 // Each page is linked ONCE on the home page. The top menu is the only repeat.
 // The fuller "how the guide is organized" table is on the About page.
@@ -50,20 +51,25 @@ export default function Home(): ReactNode {
                 <p className={styles.tagline}>{siteConfig.tagline}</p>
               </header>
               <div className={styles.stripe} aria-hidden="true" />
-              <p className="canada-line">
-                <img src="/img/icons/maple-leaf.svg" alt="" width="24" height="24" />
-                <Translate id="home.canada">Written for Canadian worksites. Available in English and French.</Translate>
-              </p>
-              <p className="placeholder">
-                <Translate id="home.intro.placeholder">Introduction goes here. Two or three sentences that say who the guide is for, what design challenge it addresses, and what the reader will find in it.</Translate>
-              </p>
-              <p className={styles.lead}>
-                <Translate id="home.intro.exampleLabel">Example:</Translate> <br />
-                <i>
-                  <Translate id="home.intro.example">This guide is for onsite safety officers in industrial construction. It shows how to check that workers can apply WHMIS on an active site, beyond passing a quiz.</Translate>
-                </i>
-              </p>
-
+              <div className={styles.intro}>
+                <Acronym />
+                <div>
+                  <p className="canada-line">
+                    <img src="/img/icons/maple-leaf.svg" alt="" width="24" height="24" />
+                    <Translate id="home.canada">Written for Canadian worksites. Available in English and French.</Translate>
+                  </p>
+                  <p className="placeholder">
+                    <Translate id="home.intro.placeholder">Introduction goes here. Two or three sentences that say who the guide is for, what design challenge it addresses, and what the reader will find in it.</Translate>
+                  </p>
+                  <p className={styles.lead}>
+                    <Translate id="home.intro.exampleLabel">Example:</Translate> <br />
+                    <i>
+                      <Translate id="home.intro.example">This guide is for onsite safety officers in industrial construction. It shows how to check that workers can apply WHMIS on an active site, beyond passing a quiz.</Translate>
+                    </i>
+                  </p>
+                </div>
+              </div>
+                            
               <Heading as="h2" className={styles.groupTitle}>
                 <Translate id="home.readTheGuide">Read the guide</Translate>
               </Heading>

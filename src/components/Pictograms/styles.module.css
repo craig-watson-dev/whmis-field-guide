@@ -88,22 +88,18 @@
   overflow: hidden;
 }
 
-.detail {
+.frame {
   position: relative;
-  display: flex;
-  gap: 1.25rem;
-  align-items: flex-start;
   margin: 0.6rem 0 0.9rem;
   padding: 1.25rem 3rem 1.25rem 1.25rem;
   border: 2px solid var(--fg-accent);
   border-radius: 8px;
   background: #fff;
   color: #1b1b1d;
-  animation: reveal 0.35s ease both;
 }
 
 /* Pointer from the panel up to the selected tile */
-.detail::before {
+.frame::before {
   content: '';
   position: absolute;
   top: -0.6rem;
@@ -115,6 +111,27 @@
   border-left: 2px solid var(--fg-accent);
   border-top: 2px solid var(--fg-accent);
   transform: rotate(45deg);
+  transition: left 0.25s ease;
+}
+
+/* All details sit in the same grid cell. Only the selected one shows. */
+.stack {
+  display: grid;
+}
+
+.detail {
+  grid-area: 1 / 1;
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.detailOn {
+  visibility: visible;
+  opacity: 1;
+  animation: reveal 0.3s ease both;
 }
 
 @keyframes reveal {
@@ -178,8 +195,11 @@
   .panelOpen {
     transition: none;
   }
-  .detail {
+  .detailOn {
     animation: none;
+  }
+  .frame::before {
+    transition: none;
   }
   .tile:hover {
     transform: none;

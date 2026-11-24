@@ -91,18 +91,27 @@ export default function Pictograms(): ReactNode {
           className={`${styles.panel} ${openId ? styles.panelOpen : ''}`}
           aria-live="polite">
           <div className={styles.panelInner}>
-            {shown && (
-              <div className={styles.detail} key={shown.id}>
-                <Details p={shown} src={`${base}${shown.id}.png`} />
-                <button
-                  type="button"
-                  className={styles.close}
-                  aria-label={translate({id: 'pictograms.close', message: 'Close'})}
-                  onClick={() => setOpenId(null)}>
-                  ×
-                </button>
+            {/* Every pictogram's details share one space, so the panel is always
+                as tall as the longest one and the page does not jump. */}
+            <div className={styles.frame}>
+              <div className={styles.stack}>
+                {pictograms.map((p) => (
+                  <div
+                    key={p.id}
+                    className={`${styles.detail} ${shown?.id === p.id ? styles.detailOn : ''}`}
+                    aria-hidden={shown?.id !== p.id}>
+                    <Details p={p} src={`${base}${p.id}.png`} />
+                  </div>
+                ))}
               </div>
-            )}
+              <button
+                type="button"
+                className={styles.close}
+                aria-label={translate({id: 'pictograms.close', message: 'Close'})}
+                onClick={() => setOpenId(null)}>
+                ×
+              </button>
+            </div>
           </div>
         </div>
       </div>
