@@ -3,6 +3,7 @@ import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
+import Translate, {translate} from '@docusaurus/Translate';
 import {sections} from '@site/src/data/guide';
 import styles from './index.module.css';
 import IconHome from '@theme/Icon/Home';
@@ -32,13 +33,14 @@ export default function Home(): ReactNode {
         <main className="container padding-top--md padding-bottom--lg">
           <div className="row">
             <div className="col col--9">
-              <nav aria-label="Breadcrumbs" className={styles.crumbs}>
+              <nav aria-label={translate({id: 'home.breadcrumbs', message: 'Breadcrumbs'})} className={styles.crumbs}>
                 <ul className="breadcrumbs">
                   <li className="breadcrumbs__item breadcrumbs__item--active">
                     <span className="breadcrumbs__link" aria-current="page">
                       <IconHome className={styles.crumbIcon} />
-                      <span className={styles.srOnly}>Home</span>
-                    </span>                  </li>
+                      <span className={styles.srOnly}><Translate id="home.crumb">Home</Translate></span>
+                    </span>
+                  </li>
                 </ul>
               </nav>
               <header className={styles.hero}>
@@ -50,23 +52,21 @@ export default function Home(): ReactNode {
               <div className={styles.stripe} aria-hidden="true" />
 
               <p className="placeholder">
-                Introduction goes here. Two or three sentences that say who the guide
-                is for, what design challenge it addresses, and what the reader will
-                find in it.
+                <Translate id="home.intro.placeholder">Introduction goes here. Two or three sentences that say who the guide is for, what design challenge it addresses, and what the reader will find in it.</Translate>
               </p>
               <p className={styles.lead}>
-                Example: <br />
-                <i>This guide is for onsite safety officers in industrial construction.
-                It shows how to check that workers can apply WHMIS on an active site,
-                beyond passing a quiz.</i>
+                <Translate id="home.intro.exampleLabel">Example:</Translate> <br />
+                <i>
+                  <Translate id="home.intro.example">This guide is for onsite safety officers in industrial construction. It shows how to check that workers can apply WHMIS on an active site, beyond passing a quiz.</Translate>
+                </i>
               </p>
 
               <Heading as="h2" className={styles.groupTitle}>
-                Read the guide
+                <Translate id="home.readTheGuide">Read the guide</Translate>
               </Heading>
               <div className={styles.grid4}>
                 {sections.map((s) => (
-                  <Link key={s.title} to={s.to} className={styles.card}>
+                  <Link key={s.to} to={s.to} className={styles.card}>
                     <span className={styles.cardHead}>
                       <img src={s.icon} alt="" width="36" height="36" className={styles.cardIcon} />
                       <span className={styles.cardTitle}>{s.title}</span>

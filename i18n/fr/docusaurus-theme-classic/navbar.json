@@ -1,0 +1,23 @@
+{
+  "title": {
+    "message": "Guide de terrain SIMDUT"
+  },
+  "logo.alt": {
+    "message": "Logo du Guide de terrain SIMDUT"
+  },
+  "item.label.The guide": {
+    "message": "Le guide"
+  },
+  "item.label.References": {
+    "message": "Références"
+  },
+  "item.label.AI review": {
+    "message": "Révision par l'IA"
+  },
+  "item.label.AI use": {
+    "message": "Utilisation de l'IA"
+  },
+  "item.label.About": {
+    "message": "À propos"
+  }
+}

@@ -7,6 +7,8 @@
  * evidence-informed draft and real, checked references.
  */
 
+import {translate} from '@docusaurus/Translate';
+
 export const guide = {
   audience: 'onsite safety officers',
   context: 'Industrial construction safety (WHMIS)',
@@ -37,26 +39,38 @@ export type Tag = keyof typeof tags;
 /** The main sections of the guide. `to` is the page each card links to. `icon` is the card image. */
 export const sections: {title: string; summary: string; to: string; icon: string}[] = [
   {
-    title: '1. Know your learners',
-    summary: 'Mixed crews: subcontractors, new and veteran workers, many trades, and a range of language and literacy.',
+    title: translate({id: 'sections.learners.title', message: '1. Know your learners'}),
+    summary: translate({
+      id: 'sections.learners.summary',
+      message: 'Mixed crews: subcontractors, new and veteran workers, many trades, and a range of language and literacy.',
+    }),
     to: '/docs/guide/know-your-learners',
     icon: '/img/icons/learners.svg',
   },
   {
-    title: '2. Plan the learning',
-    summary: 'Link each WHMIS task to a learning activity and an assessment.',
+    title: translate({id: 'sections.plan.title', message: '2. Plan the learning'}),
+    summary: translate({
+      id: 'sections.plan.summary',
+      message: 'Link each WHMIS task to a learning activity and an assessment.',
+    }),
     to: '/docs/guide/plan-the-learning',
     icon: '/img/icons/plan.svg',
   },
   {
-    title: '3. Teach and practise',
-    summary: 'Hands-on practice with real products and labels, feedback on the spot, and re-checks.',
+    title: translate({id: 'sections.practise.title', message: '3. Teach and practise'}),
+    summary: translate({
+      id: 'sections.practise.summary',
+      message: 'Hands-on practice with real products and labels, feedback on the spot, and re-checks.',
+    }),
     to: '/docs/guide/teach-and-practise',
     icon: '/img/icons/practise.svg',
   },
   {
-    title: '4. Check the learning',
-    summary: 'Assess what workers can do on site, fairly, across mixed crews.',
+    title: translate({id: 'sections.check.title', message: '4. Check the learning'}),
+    summary: translate({
+      id: 'sections.check.summary',
+      message: 'Assess what workers can do on site, fairly, across mixed crews.',
+    }),
     to: '/docs/guide/check-the-learning',
     icon: '/img/icons/check.svg',
   },
@@ -197,38 +211,68 @@ export type AiReviewRow = {
   evidence: string;
 };
 
-export const aiPersonaPrompt =
-  'SAMPLE ONLY. Act as an onsite safety officer on an industrial construction project. You run orientations and toolbox talks for mixed crews of subcontractors, with new and veteran workers from many trades and a range of language and literacy levels. You have little time with each crew. Review our draft field guide from this point of view. Tell us what would be hard to use on site, what is unclear, and what is missing, and explain your reasoning.';
+export const aiPersonaPrompt = translate({
+  id: 'aiReview.personaPrompt',
+  message:
+    'SAMPLE ONLY. Act as an onsite safety officer on an industrial construction project. You run orientations and toolbox talks for mixed crews of subcontractors, with new and veteran workers from many trades and a range of language and literacy levels. You have little time with each crew. Review our draft field guide from this point of view. Tell us what would be hard to use on site, what is unclear, and what is missing, and explain your reasoning.',
+});
 
-export const aiTool = 'Sample only: the team has not chosen an AI tool yet';
+export const aiTool = translate({
+  id: 'aiReview.tool',
+  message: 'Sample only: the team has not chosen an AI tool yet',
+});
 
 export const aiReview: AiReviewRow[] = [
   {
     id: 'r1',
-    recommendation: 'Add a one-page observation checklist a safety officer can print and carry on site.',
+    recommendation: translate({
+      id: 'aiReview.r1.recommendation',
+      message: 'Add a one-page observation checklist a safety officer can print and carry on site.',
+    }),
     decision: 'Adopted',
-    reason: 'It fits how the guide will be used on an active site.',
-    evidence: 'Sample (2005), made up',
+    reason: translate({
+      id: 'aiReview.r1.reason',
+      message: 'It fits how the guide will be used on an active site.',
+    }),
+    evidence: translate({id: 'aiReview.r1.evidence', message: 'Sample (2005), made up'}),
   },
   {
     id: 'r2',
-    recommendation: 'Provide a full assessment for every hazardous product on site.',
+    recommendation: translate({
+      id: 'aiReview.r2.recommendation',
+      message: 'Provide a full assessment for every hazardous product on site.',
+    }),
     decision: 'Adapted',
-    reason: 'Too large for a field guide. We give one worked scenario per section that can be adapted to any product.',
-    evidence: 'Example (2001), made up',
+    reason: translate({
+      id: 'aiReview.r2.reason',
+      message: 'Too large for a field guide. We give one worked scenario per section that can be adapted to any product.',
+    }),
+    evidence: translate({id: 'aiReview.r2.evidence', message: 'Example (2001), made up'}),
   },
   {
     id: 'r3',
-    recommendation: 'Keep the multiple-choice quiz as the only check, because it is quick to mark.',
+    recommendation: translate({
+      id: 'aiReview.r3.recommendation',
+      message: 'Keep the multiple-choice quiz as the only check, because it is quick to mark.',
+    }),
     decision: 'Rejected',
-    reason: 'A quiz shows recognition. It does not show that a worker can read a label and act on it.',
-    evidence: 'Dummy (2020), made up',
+    reason: translate({
+      id: 'aiReview.r3.reason',
+      message: 'A quiz shows recognition. It does not show that a worker can read a label and act on it.',
+    }),
+    evidence: translate({id: 'aiReview.r3.evidence', message: 'Dummy (2020), made up'}),
   },
   {
     id: 'r4',
-    recommendation: 'Add a glossary of WHMIS terms in plain language.',
+    recommendation: translate({
+      id: 'aiReview.r4.recommendation',
+      message: 'Add a glossary of WHMIS terms in plain language.',
+    }),
     decision: 'Adapted',
-    reason: 'Useful for workers new to English. We explain terms inside each section, not in a separate list.',
-    evidence: 'Mock (2015), made up',
+    reason: translate({
+      id: 'aiReview.r4.reason',
+      message: 'Useful for workers new to English. We explain terms inside each section, not in a separate list.',
+    }),
+    evidence: translate({id: 'aiReview.r4.evidence', message: 'Mock (2015), made up'}),
   },
 ];

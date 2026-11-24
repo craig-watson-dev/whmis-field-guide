@@ -1,0 +1,122 @@
+{
+  "home.breadcrumbs": {
+    "message": "Fil d'Ariane"
+  },
+  "home.crumb": {
+    "message": "Accueil"
+  },
+  "home.intro.placeholder": {
+    "message": "L'introduction va ici. Deux ou trois phrases qui disent à qui le guide s'adresse, à quel défi de conception il répond et ce que le lecteur y trouvera."
+  },
+  "home.intro.exampleLabel": {
+    "message": "Exemple :"
+  },
+  "home.intro.example": {
+    "message": "Ce guide s'adresse aux agents de sécurité sur les chantiers de construction industrielle. Il montre comment vérifier que les travailleurs savent appliquer le SIMDUT sur un chantier actif, au-delà de la réussite d'un questionnaire."
+  },
+  "home.readTheGuide": {
+    "message": "Lire le guide"
+  },
+  "sections.learners.title": {
+    "message": "1. Connaître ses apprenants"
+  },
+  "sections.learners.summary": {
+    "message": "Équipes mixtes : sous-traitants, travailleurs nouveaux et expérimentés, plusieurs métiers, et divers niveaux de langue et de littératie."
+  },
+  "sections.plan.title": {
+    "message": "2. Planifier l'apprentissage"
+  },
+  "sections.plan.summary": {
+    "message": "Relier chaque tâche du SIMDUT à une activité d'apprentissage et à une évaluation."
+  },
+  "sections.practise.title": {
+    "message": "3. Enseigner et pratiquer"
+  },
+  "sections.practise.summary": {
+    "message": "Pratique avec de vrais produits et de vraies étiquettes, rétroaction immédiate et nouvelles vérifications."
+  },
+  "sections.check.title": {
+    "message": "4. Vérifier l'apprentissage"
+  },
+  "sections.check.summary": {
+    "message": "Évaluer équitablement ce que les travailleurs savent faire sur le chantier, dans des équipes mixtes."
+  },
+  "printButton.label": {
+    "message": "Imprimer ou enregistrer en PDF"
+  },
+  "aiReview.personaPrompt": {
+    "message": "EXEMPLE SEULEMENT. Agis comme un agent de sécurité sur le chantier d'un projet de construction industrielle. Tu animes des séances d'accueil et des causeries de sécurité pour des équipes mixtes de sous-traitants, composées de travailleurs nouveaux et expérimentés de plusieurs métiers, avec divers niveaux de langue et de littératie. Tu disposes de peu de temps avec chaque équipe. Examine l'ébauche de notre guide de terrain de ce point de vue. Dis-nous ce qui serait difficile à utiliser sur le chantier, ce qui manque de clarté et ce qui manque, et explique ton raisonnement."
+  },
+  "aiReview.tool": {
+    "message": "Exemple seulement : l'équipe n'a pas encore choisi d'outil d'IA"
+  },
+  "aiReview.r1.recommendation": {
+    "message": "Ajouter une liste d'observation d'une page qu'un agent de sécurité peut imprimer et apporter sur le chantier."
+  },
+  "aiReview.r1.reason": {
+    "message": "Elle correspond à la façon dont le guide sera utilisé sur un chantier actif."
+  },
+  "aiReview.r1.evidence": {
+    "message": "Sample (2005), inventé"
+  },
+  "aiReview.r2.recommendation": {
+    "message": "Fournir une évaluation complète pour chaque produit dangereux du chantier."
+  },
+  "aiReview.r2.reason": {
+    "message": "Trop vaste pour un guide de terrain. Nous donnons un scénario détaillé par section, qui peut être adapté à n'importe quel produit."
+  },
+  "aiReview.r2.evidence": {
+    "message": "Example (2001), inventé"
+  },
+  "aiReview.r3.recommendation": {
+    "message": "Garder le questionnaire à choix multiples comme seule vérification, parce qu'il se corrige rapidement."
+  },
+  "aiReview.r3.reason": {
+    "message": "Un questionnaire montre la reconnaissance. Il ne montre pas qu'un travailleur peut lire une étiquette et agir en conséquence."
+  },
+  "aiReview.r3.evidence": {
+    "message": "Dummy (2020), inventé"
+  },
+  "aiReview.r4.recommendation": {
+    "message": "Ajouter un glossaire des termes du SIMDUT en langage clair."
+  },
+  "aiReview.r4.reason": {
+    "message": "Utile pour les travailleurs qui apprennent l'anglais. Nous expliquons les termes dans chaque section, et non dans une liste séparée."
+  },
+  "aiReview.r4.evidence": {
+    "message": "Mock (2015), inventé"
+  },
+  "aiReview.filter.all": {
+    "message": "Toutes"
+  },
+  "aiReview.decision.adopted": {
+    "message": "Adoptée"
+  },
+  "aiReview.decision.adapted": {
+    "message": "Adaptée"
+  },
+  "aiReview.decision.rejected": {
+    "message": "Rejetée"
+  },
+  "aiReview.table.label": {
+    "message": "Recommandations de l'IA et décisions de l'équipe"
+  },
+  "aiReview.summary": {
+    "message": "Recommandations : {count}. Adoptées : {adopted}. Adaptées : {adapted}. Rejetées : {rejected}."
+  },
+  "aiReview.filter.label": {
+    "message": "Filtrer par décision"
+  },
+  "aiReview.col.recommendation": {
+    "message": "Recommandation de l'IA"
+  },
+  "aiReview.col.decision": {
+    "message": "Notre décision"
+  },
+  "aiReview.col.why": {
+    "message": "Pourquoi"
+  },
+  "aiReview.col.evidence": {
+    "message": "Données probantes"
+  }
+}

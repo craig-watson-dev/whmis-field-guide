@@ -198,7 +198,8 @@ main [class*='generatedIndexPage']>header h1 {
   background-image: url('/img/icons/references.svg');
 }
 
-.theme-doc-card-description {
+.theme-doc-card-description,
+.theme-doc-card-container .text--truncate {
   white-space: normal;
 }
 

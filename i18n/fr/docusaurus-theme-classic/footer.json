@@ -1,0 +1,26 @@
+{
+  "link.title.The guide": {
+    "message": "Le guide"
+  },
+  "link.title.About this project": {
+    "message": "À propos du projet"
+  },
+  "link.item.label.The guide": {
+    "message": "Le guide"
+  },
+  "link.item.label.References": {
+    "message": "Références"
+  },
+  "link.item.label.AI review": {
+    "message": "Révision par l'IA"
+  },
+  "link.item.label.AI use": {
+    "message": "Utilisation de l'IA"
+  },
+  "link.item.label.About": {
+    "message": "À propos"
+  },
+  "copyright": {
+    "message": "Par Ariel Castromayor, Craig Watson, Kelly Haylock et Ron Goerzen.<br />LRNT 524, travail 2, Royal Roads University, 2026."
+  }
+}

@@ -1,0 +1,56 @@
+---
+sidebar_position: 9
+title: À propos
+description: Qui a créé ce guide, à qui il s'adresse et comment le site a été construit.
+---
+
+import {guide} from '@site/src/data/guide';
+
+<head>
+  <title>Guide de terrain SIMDUT</title>
+</head>
+
+# À propos de ce guide
+
+Ce guide de terrain a été créé pour le travail 2 du cours LRNT 524, Royal Roads University.
+
+:::warning[Ceci est une maquette]
+Le texte a été généré par l'IA pour montrer le fonctionnement du site, et les citations sont inventées. L'équipe remplacera le tout par sa propre ébauche et de vraies références.
+:::
+
+## Comment le guide est organisé
+
+Chaque partie du guide se trouve dans le menu en haut de chaque page.
+
+| Élément du menu | Ce que c'est | Quand l'utiliser |
+|---|---|---|
+| **Le guide** | Quatre courtes sections, dans l'ordre | Vous voulez le lire d'un bout à l'autre |
+| **Références** | La liste complète des sources | Vous voulez vérifier d'où viennent les conseils |
+| **Révision par l'IA** | Comment l'équipe a mis ce guide à l'essai avec un persona d'IA | Vous voulez savoir comment le guide a été créé |
+| **Utilisation de l'IA** | Comment l'équipe a utilisé les outils d'IA | Vous voulez savoir ce que l'IA a fait et n'a pas fait |
+
+:::tip[Comment lire une page du guide]
+Chaque page du guide comporte les quatre mêmes parties : ce que dit la recherche, quoi faire, un exemple et les sources.
+:::
+
+## L'équipe
+
+<ul>
+  {guide.team.map((m) => (
+    <li key={m.name}>
+      {m.blog ? <a href={m.blog}>{m.name}</a> : m.name}
+    </li>
+  ))}
+</ul>
+
+## Contexte et public
+
+- **Contexte :** Sécurité en construction industrielle (SIMDUT)
+- **Public :** les agents de sécurité sur le chantier
+- **Défi de conception :** L'évaluation authentique : comment les agents de sécurité en construction peuvent-ils évaluer si les travailleurs savent appliquer le SIMDUT sur un chantier actif?
+
+## Comment ce site a été construit
+
+- **[Docusaurus](https://docusaurus.io) :** l'outil à code source ouvert qui transforme nos pages écrites en ce site Web.
+- **[Netlify](https://www.netlify.com) :** héberge le site.
+- **[GitHub](https://github.com) :** conserve les fichiers du site et leur historique.

@@ -2,12 +2,15 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
-// This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
+// The site is built once per language. This is true during the French build.
+const isFrench = process.env.DOCUSAURUS_CURRENT_LOCALE === 'fr';
 
+// This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 const config: Config = {
-  title: 'WHMIS Field Guide',
-  tagline: 'Authentic assessment for construction safety officers',
-  favicon: 'img/logo.png?v=4',
+  title: isFrench ? 'Guide de terrain SIMDUT' : 'WHMIS Field Guide',
+  tagline: isFrench
+    ? 'Évaluation authentique pour les agents de sécurité en construction'
+    : 'Authentic assessment for construction safety officers',  favicon: 'img/logo.png?v=4',
   future: {
     v4: true,
   },
@@ -19,9 +22,12 @@ const config: Config = {
 
   i18n: {
     defaultLocale: 'en-CA',
-    locales: ['en-CA'],
+    locales: ['en-CA', 'fr'],
+    localeConfigs: {
+      'en-CA': {label: 'English'},
+      fr: {label: 'Français', htmlLang: 'fr-CA'},
+    },
   },
-
   presets: [
     [
       'classic',
@@ -56,6 +62,7 @@ const config: Config = {
         {to: '/docs/ai-review', label: 'AI review', position: 'left'},
         {to: '/docs/ai-use', label: 'AI use', position: 'left'},
         {to: '/docs/about', label: 'About', position: 'right'},
+        {type: 'localeDropdown', position: 'right'},
       ],
     },
     footer: {

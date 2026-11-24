@@ -1,5 +1,6 @@
 import React, {type ReactNode} from 'react';
 import styles from './styles.module.css';
+import Translate from '@docusaurus/Translate';
 
 /** Usage in a page: <PrintButton /> */
 export default function PrintButton(): ReactNode {
@@ -9,7 +10,7 @@ export default function PrintButton(): ReactNode {
         type="button"
         className="button button--sm button--outline button--primary"
         onClick={() => window.print()}>
-        Print or save as PDF
+        <Translate id="printButton.label">Print or save as PDF</Translate>
       </button>
     </p>
   );
