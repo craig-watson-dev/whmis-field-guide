@@ -72,6 +72,11 @@ html {
   font-style: italic;
 }
 
+/* Placeholder wording inside a tip or caution box */
+.placeholder-inline {
+  font-style: italic;
+}
+
 /* Sample text shown under a placeholder in the demo pages */
 .sample {
   font-style: italic;
