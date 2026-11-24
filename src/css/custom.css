@@ -47,13 +47,6 @@
   outline-offset: 2px;
 }
 
-/* Comfortable reading width on guide pages */
-.markdown>p,
-.markdown>ul,
-.markdown>ol {
-  max-width: 44rem;
-}
-
 /* Placeholder text marker used in the demo pages */
 .placeholder {
   border-left: 4px dashed var(--ifm-color-emphasis-400);

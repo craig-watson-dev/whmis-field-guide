@@ -1,2 +1,64 @@
-.wrap { margin: 0 0 1.25rem; }
-@media print { .wrap { display: none; } }
+/* A round printer button over the banner: right side, centred on the charcoal area.
+   The banner is the first thing in the page column, so the offsets
+   are measured from the top of that column (see custom.css). */
+.button {
+  position: absolute;
+  z-index: 2;
+  top: calc((var(--fg-banner-height) - var(--fg-stripe-height)) / 2);
+  right: 1.5rem;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 2px solid #f2a900;
+  border-radius: 50%;
+  background: #f2a900;
+  color: #1b1b1d;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.button:hover {
+  background: transparent;
+  color: #f2a900;
+}
+
+.button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+/* Narrow screens: smaller, tucked into the top corner so the title has room */
+@media (max-width: 996px) {
+  .button {
+    top: 0.75rem;
+    right: 0.75rem;
+    transform: none;
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+}
+
+.label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+}
+
+@media print {
+  .button {
+    display: none;
+  }
+}
