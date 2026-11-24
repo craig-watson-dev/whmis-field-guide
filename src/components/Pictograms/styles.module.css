@@ -11,7 +11,7 @@
 .grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
-  gap: 0.75rem;
+  column-gap: 0.75rem;
 }
 
 @media (max-width: 800px) {
@@ -25,8 +25,7 @@
   flex-direction: column;
   align-items: center;
   gap: 0.3rem;
-  width: 100%;
-  height: 100%;
+  margin-bottom: 0.75rem;
   padding: 1rem 0.5rem;
   border: 2px solid var(--ifm-color-emphasis-300);
   border-radius: 8px;
@@ -34,7 +33,7 @@
   color: #1b1b1d;
   font: inherit;
   cursor: pointer;
-  transition: border-color 0.15s, transform 0.15s;
+  transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;
 }
 
 .tile:hover {
@@ -56,37 +55,32 @@
   text-align: center;
 }
 
-/* The official pictograms need a white ground in dark mode. */
-.image,
-.bigImage {
-  flex: none;
-  background: #fff;
-  border-radius: 6px;
-  padding: 0.25rem;
-}
-
 .image {
+  flex: none;
   width: 5.5rem;
   height: 5.5rem;
 }
 
 .bigImage {
+  flex: none;
   width: 7.5rem;
   height: 7.5rem;
 }
 
-/* The details panel slides open by growing from zero height. */
+/* The details panel spans the full row under the selected tile
+   and slides open by growing from zero height. */
 .panel {
+  grid-column: 1 / -1;
   display: grid;
   grid-template-rows: 0fr;
   visibility: hidden;
-  transition: grid-template-rows 0.3s ease, visibility 0s 0.3s;
+  transition: grid-template-rows 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), visibility 0s 0.35s;
 }
 
 .panelOpen {
   grid-template-rows: 1fr;
   visibility: visible;
-  transition: grid-template-rows 0.3s ease, visibility 0s;
+  transition: grid-template-rows 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), visibility 0s;
 }
 
 .panelInner {
@@ -99,13 +93,39 @@
   display: flex;
   gap: 1.25rem;
   align-items: flex-start;
-  margin-top: 0.9rem;
+  margin: 0.6rem 0 0.9rem;
   padding: 1.25rem 3rem 1.25rem 1.25rem;
-  border: 1px solid var(--ifm-color-emphasis-300);
-  border-left: 10px solid var(--fg-accent);
+  border: 2px solid var(--fg-accent);
   border-radius: 8px;
   background: #fff;
   color: #1b1b1d;
+  animation: reveal 0.35s ease both;
+}
+
+/* Pointer from the panel up to the selected tile */
+.detail::before {
+  content: '';
+  position: absolute;
+  top: -0.6rem;
+  left: var(--pointer, 50%);
+  width: 1rem;
+  height: 1rem;
+  margin-left: -0.5rem;
+  background: #fff;
+  border-left: 2px solid var(--fg-accent);
+  border-top: 2px solid var(--fg-accent);
+  transform: rotate(45deg);
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 .name {
@@ -158,6 +178,9 @@
   .panelOpen {
     transition: none;
   }
+  .detail {
+    animation: none;
+  }
   .tile:hover {
     transform: none;
   }
@@ -166,8 +189,7 @@
 /* Print: no buttons, every pictogram with its details */
 @media print {
   .hint,
-  .grid,
-  .panel {
+  .grid {
     display: none;
   }
   .printList {
