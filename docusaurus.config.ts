@@ -66,6 +66,11 @@ const config: Config = {
   ],
 
   themeConfig: {
+        docs: {
+      sidebar: {
+        autoCollapseCategories: true,
+      },
+    },
     colorMode: {
       defaultMode: 'light',
       respectPrefersColorScheme: false,
@@ -78,8 +83,29 @@ const config: Config = {
       },      
       // Same order as the sidebar, so the two never disagree.
       items: [
-        {to: '/docs/guide', label: 'The guide', position: 'left'},
-        {to: '/docs/resources', label: 'Resources', position: 'left'},
+        {
+          type: 'dropdown',
+          label: 'The guide',
+          to: '/docs/guide',
+          position: 'left',
+          items: [
+            {to: '/docs/guide/know-your-learners', label: 'Know your learners'},
+            {to: '/docs/guide/plan-the-learning', label: 'Plan the learning'},
+            {to: '/docs/guide/teach-and-practise', label: 'Teach and practise'},
+            {to: '/docs/guide/check-the-learning', label: 'Check the learning'},
+            {to: '/docs/references', label: 'References'},
+          ],
+        },
+        {
+          type: 'dropdown',
+          label: 'Resources',
+          to: '/docs/resources',
+          position: 'left',
+          items: [
+            {to: '/docs/resources/pictograms', label: 'WHMIS pictograms'},
+            {to: '/docs/resources/certificate', label: 'Certificate template'},
+          ],
+        },
         {
           type: 'dropdown',
           label: 'AI',

@@ -25,5 +25,23 @@
   },
   "item.label.AI": {
     "message": "IA"
-  }  
+  },
+  "item.label.Know your learners": {
+    "message": "Connaître ses apprenants"
+  },
+  "item.label.Plan the learning": {
+    "message": "Planifier l'apprentissage"
+  },
+  "item.label.Teach and practise": {
+    "message": "Enseigner et pratiquer"
+  },
+  "item.label.Check the learning": {
+    "message": "Vérifier l'apprentissage"
+  },
+  "item.label.WHMIS pictograms": {
+    "message": "Pictogrammes du SIMDUT"
+  },
+  "item.label.Certificate template": {
+    "message": "Modèle de certificat"
+  }
 }

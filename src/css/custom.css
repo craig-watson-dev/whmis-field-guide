@@ -460,3 +460,90 @@ main [class*='generatedIndexPage']>header h1 {
     box-shadow: none;
   }
 }
+
+/* One highlight for the current page and for hover: a pale yellow pill with a gold border.
+   Used by the breadcrumb, the left menu and the "On this page" links. */
+:root {
+  --fg-pill-bg: #fef6e0;
+  --fg-pill-border: #f2a900;
+  --fg-pill-radius: 1.5rem;
+}
+
+[data-theme='dark'] {
+  --fg-pill-bg: var(--ifm-hover-overlay);
+  --fg-pill-border: #ffc233;
+}
+
+/* Breadcrumb */
+.breadcrumbs__link {
+  border: 1px solid transparent;
+  border-radius: var(--fg-pill-radius);
+}
+
+a.breadcrumbs__link:hover,
+.breadcrumbs__item--active .breadcrumbs__link {
+  background: var(--fg-pill-bg);
+  border-color: var(--fg-pill-border);
+}
+
+/* Left menu: the page you are on */
+.menu__link,
+.menu__list-item-collapsible {
+  border: 1px solid transparent;
+  border-radius: var(--fg-pill-radius);
+}
+
+.menu__list-item-collapsible .menu__link {
+  border: 0;
+}
+
+.menu__link--active:not(.menu__link--sublist),
+.menu__list-item-collapsible--active {
+  background: var(--fg-pill-bg);
+  border-color: var(--fg-pill-border);
+}
+
+.menu__list-item-collapsible--active .menu__link,
+.menu__list-item-collapsible--active .menu__caret {
+  background: none;
+}
+
+/* "On this page" links: hover */
+.table-of-contents__link {
+  display: inline-block;
+  margin: -0.2rem -0.65rem;
+  padding: 0.2rem 0.65rem;
+  border: 1px solid transparent;
+  border-radius: var(--fg-pill-radius);
+}
+
+.table-of-contents__link:hover {
+  background: var(--fg-pill-bg);
+  border-color: var(--fg-pill-border);
+}
+
+/* "On this page" links sit centred beside the banner when the list is shorter than it */
+.theme-doc-toc-desktop {
+  display: flex;
+  flex-direction: column;
+  min-height: var(--fg-banner-height);
+}
+
+.theme-doc-toc-desktop > .table-of-contents {
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+/* Top menu dropdowns: the same pill on hover and for the page you are on */
+.dropdown__link {
+  border: 1px solid transparent;
+  border-radius: var(--fg-pill-radius);
+}
+
+.dropdown__link:hover,
+.dropdown__link--active,
+.dropdown__link--active:hover {
+  background: var(--fg-pill-bg);
+  border-color: var(--fg-pill-border);
+}
+

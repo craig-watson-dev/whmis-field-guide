@@ -1,2 +1,17 @@
 .summary { font-weight: 600; }
 .filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
+
+/* Filter buttons: the site's yellow pill for the chosen filter and on hover */
+.filters :global(.button) {
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: var(--fg-pill-radius);
+  background: transparent;
+  color: var(--ifm-color-primary);
+}
+
+.filters :global(.button):hover,
+.filters :global(.button.button--primary:not(.button--outline)) {
+  border-color: var(--fg-pill-border);
+  background: var(--fg-pill-bg);
+  color: var(--ifm-color-primary);
+}
