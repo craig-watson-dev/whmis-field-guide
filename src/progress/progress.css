@@ -1,0 +1,88 @@
+/* Reading progress (optional feature). See index.ts in this folder. */
+
+:root {
+  --fg-tick: #1a6b2a;
+}
+
+[data-theme='dark'] {
+  --fg-tick: #7bd88f;
+}
+
+/* The tick. Screen readers read the attribute's text ("visited") after the link name. */
+a[data-fg-visited]::after {
+  content: '\2713';
+  content: '\2713' / attr(data-fg-visited);
+  color: var(--fg-tick);
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Left menu: the tick sits at the right end of the row */
+a.menu__link[data-fg-visited]::after {
+  margin-left: auto;
+  padding-left: 0.5rem;
+}
+
+/* Tiles: the tick sits in the top right corner */
+a.theme-doc-card-container[data-fg-visited],
+main a[class*='card_'][data-fg-visited] {
+  position: relative;
+}
+
+a.theme-doc-card-container[data-fg-visited]::after,
+main a[class*='card_'][data-fg-visited]::after {
+  position: absolute;
+  top: 0.9rem;
+  right: 1rem;
+  font-size: 1.25rem;
+}
+
+/* Next button: the tick sits at the left, level with the page name */
+a.pagination-nav__link--next[data-fg-visited] {
+  position: relative;
+}
+
+a.pagination-nav__link--next[data-fg-visited]::after {
+  position: absolute;
+  bottom: 1.1rem;
+  left: 1rem;
+  font-size: 1.25rem;
+}
+
+/* The count and the Reset button on The guide tile page */
+.fg-progress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.fg-progress__text {
+  margin: 0;
+  font-weight: 600;
+}
+
+.fg-progress__reset {
+  padding: 0.15rem 0.85rem;
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: var(--fg-pill-radius, 1.5rem);
+  background: transparent;
+  color: var(--ifm-color-primary);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.fg-progress__reset:hover {
+  border-color: var(--fg-pill-border, #f2a900);
+  background: var(--fg-pill-bg, #fef6e0);
+}
+
+/* Not shown on paper or in the PDF */
+@media print {
+  a[data-fg-visited]::after,
+  .fg-progress {
+    display: none;
+  }
+}

@@ -65,6 +65,9 @@ const config: Config = {
     ],
   ],
 
+  // Optional: reading progress ticks. Remove this line to switch the feature off.
+  clientModules: ['./src/progress/index.ts'],
+
   themeConfig: {
         docs: {
       sidebar: {

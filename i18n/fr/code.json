@@ -289,5 +289,17 @@
   },
   "theme.SearchPage.noResultsText": {
     "message": "Aucune page trouvée"
-  }  
+  },
+  "progress.visited": {
+    "message": "visité"
+  },
+  "progress.count": {
+    "message": "{done} sections visitées sur {total}."
+  },
+  "progress.allDone": {
+    "message": "Les {total} sections ont été visitées."
+  },
+  "progress.reset": {
+    "message": "Réinitialiser"
+  }
 }
