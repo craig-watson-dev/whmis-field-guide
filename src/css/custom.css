@@ -430,3 +430,33 @@ main [class*='generatedIndexPage']>header h1 {
     width: 9rem;
   }
 }
+
+/* Sticky bar: content scrolling under it stays hidden at the sides and corners.
+   The extra shadows square off the clear band below the stripe. */
+.theme-doc-breadcrumbs {
+  box-shadow: -0.5rem 0 0 var(--fg-page-bg), 0.5rem 0 0 var(--fg-page-bg);
+}
+
+.theme-doc-markdown>header {
+  box-shadow:
+    0 0.75rem 0 var(--fg-page-bg),
+    -0.5rem 0.75rem 0 var(--fg-page-bg),
+    0.5rem 0.75rem 0 var(--fg-page-bg);
+}
+
+[class*='generatedIndexPage']>header {
+  box-shadow:
+    0 0.75rem 0 var(--fg-page-bg),
+    -0.5rem 0 0 var(--fg-page-bg),
+    1rem 0 0 var(--fg-page-bg),
+    -0.5rem 0.75rem 0 var(--fg-page-bg),
+    1rem 0.75rem 0 var(--fg-page-bg);
+}
+
+@media print {
+  .theme-doc-breadcrumbs,
+  .theme-doc-markdown>header,
+  [class*='generatedIndexPage']>header {
+    box-shadow: none;
+  }
+}

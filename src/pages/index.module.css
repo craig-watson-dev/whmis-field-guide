@@ -38,7 +38,13 @@
   height: var(--fg-stripe-height);
   margin-bottom: 1.5rem;
   border-radius: 0 0 8px 8px;
-  box-shadow: 0 var(--fg-stripe-height) 0 var(--fg-page-bg), 0 0.75rem 0 var(--fg-page-bg);
+  box-shadow:
+    0 var(--fg-stripe-height) 0 var(--fg-page-bg),
+    0 0.75rem 0 var(--fg-page-bg),
+    -0.5rem 0 0 var(--fg-page-bg),
+    0.5rem 0 0 var(--fg-page-bg),
+    -0.5rem 0.75rem 0 var(--fg-page-bg),
+    0.5rem 0.75rem 0 var(--fg-page-bg);
   background: var(--fg-stripe);
 }
 
