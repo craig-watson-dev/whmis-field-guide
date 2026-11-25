@@ -219,7 +219,7 @@ export const aiPersonaPrompt = translate({
 
 export const aiTool = translate({
   id: 'aiReview.tool',
-  message: 'Sample only: the team has not chosen an AI tool yet',
+  message: 'The team has not chosen an AI tool yet',
 });
 
 export const aiReview: AiReviewRow[] = [

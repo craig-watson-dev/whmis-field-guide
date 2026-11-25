@@ -15,7 +15,7 @@
   --ifm-line-height-base: 1.7;
   --ifm-heading-font-weight: 700;
   --ifm-global-radius: 8px;
-  --ifm-breadcrumb-item-background-active: #fef6e0;
+  --ifm-breadcrumb-item-background-active: var(--fg-pill-bg);
   --ifm-navbar-sidebar-width: min(18rem, 83vw);
 
   /* Field guide values, shared with src/pages/index.module.css */
@@ -30,6 +30,11 @@
   --fg-tile-to: #fff;
   --fg-tile-gradient: linear-gradient(135deg, var(--fg-tile-from) 0%, var(--fg-tile-to) 100%);
 
+  /* The highlight pill: current page and hover */
+  --fg-pill-bg: #fef6e0;
+  --fg-pill-border: #f2a900;
+  --fg-pill-radius: 1.5rem;
+
   /* Search results: colours that meet AA contrast */
   --search-local-muted-color: #5a6170;
   --search-local-hit-active-color: #fff;
@@ -43,11 +48,12 @@
   --ifm-color-primary-light: #ffb50f;
   --ifm-color-primary-lighter: #ffb91c;
   --ifm-color-primary-lightest: #ffc74a;
-  --ifm-breadcrumb-item-background-active: var(--ifm-hover-overlay);
   --fg-accent: #ffc233;
   --fg-page-bg: #1b1b1d;
   --fg-tile-from: #1b1b1d;
   --fg-tile-to: #3a3c40;
+  --fg-pill-bg: var(--ifm-hover-overlay);
+  --fg-pill-border: #ffc233;
   --search-local-muted-color: #b9bfca;
   --search-local-hit-active-color: #1b1b1d;
 }
@@ -63,11 +69,20 @@ html {
   outline-offset: 2px;
 }
 
-/* "On this page" links start level with the top of the banner and stay there */
+/* "On this page" links start level with the top of the banner and stay there.
+   A list shorter than the banner sits centred beside it. */
 .theme-doc-toc-desktop {
+  display: flex;
+  flex-direction: column;
+  min-height: var(--fg-banner-height);
   margin-top: var(--fg-crumb-height);
   top: calc(var(--ifm-navbar-height) + var(--fg-crumb-height) + 1rem);
   max-height: calc(100vh - var(--ifm-navbar-height) - var(--fg-crumb-height) - 3rem);
+}
+
+.theme-doc-toc-desktop > .table-of-contents {
+  margin-top: auto;
+  margin-bottom: auto;
 }
 
 /* Placeholder text marker used in the demo pages */
@@ -118,7 +133,8 @@ html {
   }
 }
 
-/* Breadcrumb: stays under the navbar when the page scrolls */
+/* Breadcrumb: stays under the navbar when the page scrolls.
+   The box-shadow hides content passing behind its sides. */
 .theme-doc-breadcrumbs {
   position: sticky;
   top: var(--ifm-navbar-height);
@@ -130,6 +146,7 @@ html {
   margin: 0;
   padding: 0;
   background: var(--fg-page-bg);
+  box-shadow: -0.5rem 0 0 var(--fg-page-bg), 0.5rem 0 0 var(--fg-page-bg);
 }
 
 /* A long breadcrumb stays on one line and is cut off with "…" on small screens */
@@ -157,8 +174,7 @@ html {
 }
 
 /* Page banner: same size and position on every page, home included.
-   It scrolls up until only the hazard stripe is left under the breadcrumb.
-   The box-shadow is a clear band below the stripe. */
+   It scrolls up until only the hazard stripe is left under the breadcrumb. */
 .theme-doc-markdown>header,
 [class*='generatedIndexPage']>header {
   position: sticky;
@@ -175,7 +191,24 @@ html {
   padding: 1rem 1.5rem calc(1rem + var(--fg-stripe-height));
   margin-bottom: 1.5rem;
   border-radius: 8px;
-  box-shadow: 0 0.75rem 0 var(--fg-page-bg);
+}
+
+/* A clear band below the stripe, squared off at the corners.
+   Tile pages get a wider cover, because their tiles are wider than the banner. */
+.theme-doc-markdown>header {
+  box-shadow:
+    0 0.75rem 0 var(--fg-page-bg),
+    -0.5rem 0.75rem 0 var(--fg-page-bg),
+    0.5rem 0.75rem 0 var(--fg-page-bg);
+}
+
+[class*='generatedIndexPage']>header {
+  box-shadow:
+    0 0.75rem 0 var(--fg-page-bg),
+    -0.5rem 0 0 var(--fg-page-bg),
+    1rem 0 0 var(--fg-page-bg),
+    -0.5rem 0.75rem 0 var(--fg-page-bg),
+    1rem 0.75rem 0 var(--fg-page-bg);
 }
 
 .theme-doc-markdown>header h1,
@@ -273,6 +306,14 @@ main [class*='generatedIndexPage']>header h1 {
 
 .theme-doc-card-container[href$='/certificate'] .theme-doc-card-icon {
   background-image: url('/img/icons/certificate.svg');
+}
+
+.theme-doc-card-container[href$='/ai-review'] .theme-doc-card-icon {
+  background-image: url('/img/icons/ai-review.svg');
+}
+
+.theme-doc-card-container[href$='/ai-use'] .theme-doc-card-icon {
+  background-image: url('/img/icons/ai-use.svg');
 }
 
 .theme-doc-card-description,
@@ -431,49 +472,8 @@ main [class*='generatedIndexPage']>header h1 {
   }
 }
 
-/* Sticky bar: content scrolling under it stays hidden at the sides and corners.
-   The extra shadows square off the clear band below the stripe. */
-.theme-doc-breadcrumbs {
-  box-shadow: -0.5rem 0 0 var(--fg-page-bg), 0.5rem 0 0 var(--fg-page-bg);
-}
-
-.theme-doc-markdown>header {
-  box-shadow:
-    0 0.75rem 0 var(--fg-page-bg),
-    -0.5rem 0.75rem 0 var(--fg-page-bg),
-    0.5rem 0.75rem 0 var(--fg-page-bg);
-}
-
-[class*='generatedIndexPage']>header {
-  box-shadow:
-    0 0.75rem 0 var(--fg-page-bg),
-    -0.5rem 0 0 var(--fg-page-bg),
-    1rem 0 0 var(--fg-page-bg),
-    -0.5rem 0.75rem 0 var(--fg-page-bg),
-    1rem 0.75rem 0 var(--fg-page-bg);
-}
-
-@media print {
-  .theme-doc-breadcrumbs,
-  .theme-doc-markdown>header,
-  [class*='generatedIndexPage']>header {
-    box-shadow: none;
-  }
-}
-
 /* One highlight for the current page and for hover: a pale yellow pill with a gold border.
-   Used by the breadcrumb, the left menu and the "On this page" links. */
-:root {
-  --fg-pill-bg: #fef6e0;
-  --fg-pill-border: #f2a900;
-  --fg-pill-radius: 1.5rem;
-}
-
-[data-theme='dark'] {
-  --fg-pill-bg: var(--ifm-hover-overlay);
-  --fg-pill-border: #ffc233;
-}
-
+   Used by the breadcrumb, the left menu, the "On this page" links and the top menu dropdowns. */
 /* Breadcrumb */
 .breadcrumbs__link {
   border: 1px solid transparent;
@@ -522,19 +522,7 @@ a.breadcrumbs__link:hover,
   border-color: var(--fg-pill-border);
 }
 
-/* "On this page" links sit centred beside the banner when the list is shorter than it */
-.theme-doc-toc-desktop {
-  display: flex;
-  flex-direction: column;
-  min-height: var(--fg-banner-height);
-}
-
-.theme-doc-toc-desktop > .table-of-contents {
-  margin-top: auto;
-  margin-bottom: auto;
-}
-
-/* Top menu dropdowns: the same pill on hover and for the page you are on */
+/* Top menu dropdowns: hover and the page you are on */
 .dropdown__link {
   border: 1px solid transparent;
   border-radius: var(--fg-pill-radius);
@@ -547,11 +535,8 @@ a.breadcrumbs__link:hover,
   border-color: var(--fg-pill-border);
 }
 
-/* AI tile page icons */
-.theme-doc-card-container[href$='/ai-review'] .theme-doc-card-icon {
-  background-image: url('/img/icons/ai-review.svg');
-}
-
-.theme-doc-card-container[href$='/ai-use'] .theme-doc-card-icon {
-  background-image: url('/img/icons/ai-use.svg');
+/* Paragraphs avoid leaving a single word alone on the last line */
+.theme-doc-markdown p,
+.theme-doc-markdown li {
+  text-wrap: pretty;
 }
