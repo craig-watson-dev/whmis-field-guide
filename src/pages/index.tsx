@@ -49,7 +49,15 @@ export default function Home(): ReactNode {
               </nav>
               <header className={styles.hero}>
                 <Heading as="h1" className={styles.title}>
-                  {siteConfig.title}
+                  {siteConfig.title.split(/(WHMIS|SIMDUT)/).map((part, i) =>
+                    part === 'WHMIS' || part === 'SIMDUT' ? (
+                      <span key={i} className={styles.acronym}>
+                        {part}
+                      </span>
+                    ) : (
+                      part
+                    ),
+                  )}
                 </Heading>
                 <p className={styles.tagline}>{siteConfig.tagline}</p>
                 <a

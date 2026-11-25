@@ -225,3 +225,8 @@
     transition: none;
   }
 }
+
+/* The acronym in the banner title takes the stripe's amber */
+.acronym {
+  color: #f2a900;
+}
