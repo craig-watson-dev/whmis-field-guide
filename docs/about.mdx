@@ -14,8 +14,8 @@ import {guide} from '@site/src/data/guide';
 
 This field guide was created for Assignment 2 of {guide.course}.
 
-:::warning[This is a mock-up]
-The text was generated with AI to show how the site works, and the citations are made up. The team will replace all of it with its own draft and real references.
+:::warning[Work in progress]
+The guide pages hold placeholders that show where each part will go. The team will write the text and add real references. The AI review page shows invented sample entries until the team runs its review.
 :::
 
 ## How the guide is organized
@@ -24,10 +24,11 @@ Each part of the guide is in the menu at the top of every page.
 
 | Menu item | What it is | Use it when |
 |---|---|---|
-| **The guide** | Four short sections, in order | You want to read it through |
-| **References** | The full list of sources | You want to check where the advice comes from |
-| **AI review** | How the team tested this guide with an AI persona | You want to know how the guide was made |
-| **AI use** | How the team used AI tools | You want to know what AI did and did not do |
+| **The guide** | Four short sections and the references, in order | You want to read it through |
+| **Resources** | The WHMIS pictograms and a certificate template | You want something to use on site |
+| **AI** | AI review: how the team tested this guide with an AI persona. AI use: how the team used AI tools | You want to know how the guide was made, and what AI did and did not do |
+
+You can also search the guide from the box at the top of every page, or download the whole guide as a PDF from the home page.
 
 :::tip[How to read a guide page]
 Every guide page has the same four parts: what the research says, what to do, an example, and sources.
@@ -39,10 +40,7 @@ Every guide page has the same four parts: what the research says, what to do, an
   {guide.team.map((m) => (
     <li key={m.name}>
       {m.blog ? (
-        <a href={m.blog} 
-           target="_blank"
-           rel="noopener noreferrer" 
-           title={`${m.name}'s blog`}>
+        <a href={m.blog} target="_blank" rel="noopener noreferrer" title={`${m.name}'s blog`}>
           {m.name}
         </a>
       ) : (
@@ -54,13 +52,15 @@ Every guide page has the same four parts: what the research says, what to do, an
 
 ## Context and audience
 
-- **Context:** {guide.context}
-- **Audience:** {guide.audience}
-- **Design challenge:** {guide.challenge}
+- **Context:** Industrial construction safety (WHMIS)
+- **Audience:** onsite safety officers
+- **Design challenge:** Authentic assessment: how can construction safety officers assess whether workers can apply WHMIS on an active site?
 
 ## How this site was built
 
 - **[Docusaurus](https://docusaurus.io):** the open-source tool that turns our written pages into this website.
 - **[Netlify](https://www.netlify.com):** hosts the site.
 - **[GitHub](https://github.com):** stores the site's files and their history.
-
+- **[docusaurus-search-local](https://github.com/easyops-cn/docusaurus-search-local):** the open-source search box. It searches in your browser and sends nothing to a server.
+- **[docs-to-pdf](https://github.com/jean-humann/docs-to-pdf):** the open-source tool that creates the PDF of the whole guide.
+- **Claude (Anthropic):** the AI assistant used to build the site. See [AI use](./ai/ai-use.mdx) for what it did and did not do.

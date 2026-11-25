@@ -4,5 +4,9 @@
   },
   "sidebar.guideSidebar.category.Resources": {
     "message": "Ressources"
+  },
+    "sidebar.guideSidebar.category.AI": {
+    "message": "IA",
+    "description": "The label for category 'AI' in sidebar 'guideSidebar'"
   }
 }

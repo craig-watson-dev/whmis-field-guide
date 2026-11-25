@@ -14,8 +14,8 @@ import {guide} from '@site/src/data/guide';
 
 Ce guide de terrain a été créé pour le travail 2 du cours LRNT 524, Royal Roads University.
 
-:::warning[Ceci est une maquette]
-Le texte a été généré par l'IA pour montrer le fonctionnement du site, et les citations sont inventées. L'équipe remplacera le tout par sa propre ébauche et de vraies références.
+:::warning[Travail en cours]
+Les pages du guide contiennent des espaces réservés qui montrent où ira chaque partie. L'équipe rédigera le texte et ajoutera de vraies références. La page de révision par l'IA présente des exemples inventés jusqu'à ce que l'équipe fasse sa révision.
 :::
 
 ## Comment le guide est organisé
@@ -24,10 +24,11 @@ Chaque partie du guide se trouve dans le menu en haut de chaque page.
 
 | Élément du menu | Ce que c'est | Quand l'utiliser |
 |---|---|---|
-| **Le guide** | Quatre courtes sections, dans l'ordre | Vous voulez le lire d'un bout à l'autre |
-| **Références** | La liste complète des sources | Vous voulez vérifier d'où viennent les conseils |
-| **Révision par l'IA** | Comment l'équipe a mis ce guide à l'essai avec un persona d'IA | Vous voulez savoir comment le guide a été créé |
-| **Utilisation de l'IA** | Comment l'équipe a utilisé les outils d'IA | Vous voulez savoir ce que l'IA a fait et n'a pas fait |
+| **Le guide** | Quatre courtes sections et les références, dans l'ordre | Vous voulez le lire d'un bout à l'autre |
+| **Ressources** | Les pictogrammes du SIMDUT et un modèle de certificat | Vous voulez un outil à utiliser sur le chantier |
+| **IA** | Révision par l'IA : comment l'équipe a mis ce guide à l'essai avec un persona d'IA. Utilisation de l'IA : comment l'équipe a utilisé les outils d'IA | Vous voulez savoir comment le guide a été créé, et ce que l'IA a fait et n'a pas fait |
+
+Vous pouvez aussi chercher dans le guide à partir de la boîte en haut de chaque page, ou télécharger le guide complet en PDF à partir de la page d'accueil.
 
 :::tip[Comment lire une page du guide]
 Chaque page du guide comporte les quatre mêmes parties : ce que dit la recherche, quoi faire, un exemple et les sources.
@@ -39,10 +40,7 @@ Chaque page du guide comporte les quatre mêmes parties : ce que dit la recherch
   {guide.team.map((m) => (
     <li key={m.name}>
       {m.blog ? (
-        <a href={m.blog} 
-           target="_blank" 
-           rel="noopener noreferrer" 
-           title={`Blogue de ${m.name}`}>
+        <a href={m.blog} target="_blank" rel="noopener noreferrer" title={`Blogue de ${m.name}`}>
           {m.name}
         </a>
       ) : (
@@ -63,3 +61,6 @@ Chaque page du guide comporte les quatre mêmes parties : ce que dit la recherch
 - **[Docusaurus](https://docusaurus.io) :** l'outil à code source ouvert qui transforme nos pages écrites en ce site Web.
 - **[Netlify](https://www.netlify.com) :** héberge le site.
 - **[GitHub](https://github.com) :** conserve les fichiers du site et leur historique.
+- **[docusaurus-search-local](https://github.com/easyops-cn/docusaurus-search-local) :** la boîte de recherche à code source ouvert. La recherche se fait dans votre navigateur et rien n'est envoyé à un serveur.
+- **[docs-to-pdf](https://github.com/jean-humann/docs-to-pdf) :** l'outil à code source ouvert qui crée le PDF du guide complet.
+- **Claude (Anthropic) :** l'assistant d'IA utilisé pour construire le site. Voir [Utilisation de l'IA](./ai/ai-use.mdx) pour savoir ce qu'il a fait et n'a pas fait.

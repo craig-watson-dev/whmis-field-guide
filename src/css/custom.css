@@ -29,6 +29,10 @@
   --fg-tile-from: #fef6e0;
   --fg-tile-to: #fff;
   --fg-tile-gradient: linear-gradient(135deg, var(--fg-tile-from) 0%, var(--fg-tile-to) 100%);
+
+  /* Search results: colours that meet AA contrast */
+  --search-local-muted-color: #5a6170;
+  --search-local-hit-active-color: #fff;
 }
 
 [data-theme='dark'] {
@@ -44,6 +48,8 @@
   --fg-page-bg: #1b1b1d;
   --fg-tile-from: #1b1b1d;
   --fg-tile-to: #3a3c40;
+  --search-local-muted-color: #b9bfca;
+  --search-local-hit-active-color: #1b1b1d;
 }
 
 /* Always reserve room for the scrollbar, so short and long pages line up */
@@ -77,11 +83,6 @@ html {
   font-style: italic;
 }
 
-/* Sample text shown under a placeholder in the demo pages */
-.sample {
-  font-style: italic;
-}
-
 /* Hide a page from the left sidebar without removing it */
 .sidebar-hidden {
   display: none;
@@ -96,6 +97,25 @@ html {
   flex: 0 0 auto;
   width: auto;
   margin-right: 3rem;
+}
+
+/* Footer: the credit line sits on the right, level with the link columns */
+@media (min-width: 997px) {
+  .footer > .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+
+  .footer__links.row {
+    flex: none;
+    margin-bottom: 0;
+  }
+
+  .footer__bottom {
+    text-align: right;
+  }
 }
 
 /* Breadcrumb: stays under the navbar when the page scrolls */
@@ -370,7 +390,7 @@ main [class*='generatedIndexPage']>header h1 {
 
 /* Previous and Next buttons use the tile fade. Next is the mirror image. */
 .pagination-nav__link {
-  background: linear-gradient(135deg, var(--fg-tile-from) 0%, var(--fg-tile-to) 100%);
+  background: var(--fg-tile-gradient);
 }
 
 .pagination-nav__link--next {
@@ -381,17 +401,6 @@ main [class*='generatedIndexPage']>header h1 {
 [class*='searchClearButton'] {
   min-width: 24px;
   min-height: 24px;
-}
-
-/* Accessibility: search results meet AA contrast */
-:root {
-  --search-local-muted-color: #5a6170;
-  --search-local-hit-active-color: #fff;
-}
-
-[data-theme='dark'] {
-  --search-local-muted-color: #b9bfca;
-  --search-local-hit-active-color: #1b1b1d;
 }
 
 /* The highlighted result: its path and matched word take the same colour as its text */
@@ -411,10 +420,12 @@ main [class*='generatedIndexPage']>header h1 {
   .navbar__title {
     display: none;
   }
+
   .navbar__item {
     padding-left: 0.5rem;
     padding-right: 0.5rem;
   }
+
   .navbar__search-input {
     width: 9rem;
   }
