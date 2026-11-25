@@ -3,7 +3,7 @@
  *
  * What it does
  * - Remembers which guide pages the reader has opened, in their own browser.
- * - Shows a tick beside those pages in the left menu, on the tiles and on the Next button.
+ * - Shows a tick beside those pages in the left menu, on the tiles and on the Previous and Next buttons.
  * - Shows "2 of 5 sections visited" and a Reset button on The guide tile page.
  *
  * Nothing is sent anywhere. Clearing browser data clears the ticks.
@@ -33,9 +33,9 @@ const STORAGE_KEY = 'fg-visited';
 const TICK_ATTR = 'data-fg-visited';
 const SUMMARY_ID = 'fg-progress';
 
-/** Where ticks can appear: left menu links, tiles on tile pages, tiles on the home page, the Next button. */
+/** Where ticks can appear: left menu links, tiles on tile pages, tiles on the home page, the Previous and Next buttons. */
 const LINK_SELECTOR =
-  "a.menu__link[href], a.theme-doc-card-container[href], main a[class*='card_'][href], a.pagination-nav__link--next[href]";
+  "a.menu__link[href], a.theme-doc-card-container[href], main a[class*='card_'][href], a.pagination-nav__link[href]";
 
 const clean = (path: string) => path.replace(/[?#].*$/, '').replace(/\/+$/, '');
 const pageFor = (path: string) => PAGES.find((p) => clean(path).endsWith(p));

@@ -37,16 +37,23 @@ main a[class*='card_'][data-fg-visited]::after {
   font-size: 1.25rem;
 }
 
-/* Next button: the tick sits at the left, level with the page name */
-a.pagination-nav__link--next[data-fg-visited] {
+/* Previous and Next buttons: the tick sits at the far side from the page name */
+a.pagination-nav__link[data-fg-visited] {
   position: relative;
 }
 
-a.pagination-nav__link--next[data-fg-visited]::after {
+a.pagination-nav__link[data-fg-visited]::after {
   position: absolute;
   bottom: 1.1rem;
-  left: 1rem;
   font-size: 1.25rem;
+}
+
+a.pagination-nav__link--prev[data-fg-visited]::after {
+  right: 1rem;
+}
+
+a.pagination-nav__link--next[data-fg-visited]::after {
+  left: 1rem;
 }
 
 /* The count and the Reset button on The guide tile page */
