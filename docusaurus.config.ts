@@ -109,6 +109,7 @@ const config: Config = {
         {
           type: 'dropdown',
           label: 'AI',
+          to: '/docs/ai',
           position: 'left',
           items: [
             {to: '/docs/ai-review', label: 'AI review'},

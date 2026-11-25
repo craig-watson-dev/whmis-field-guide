@@ -547,3 +547,11 @@ a.breadcrumbs__link:hover,
   border-color: var(--fg-pill-border);
 }
 
+/* AI tile page icons */
+.theme-doc-card-container[href$='/ai-review'] .theme-doc-card-icon {
+  background-image: url('/img/icons/ai-review.svg');
+}
+
+.theme-doc-card-container[href$='/ai-use'] .theme-doc-card-icon {
+  background-image: url('/img/icons/ai-use.svg');
+}
