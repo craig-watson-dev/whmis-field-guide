@@ -69,7 +69,7 @@ const config: Config = {
   clientModules: ['./src/progress/index.ts'],
 
   themeConfig: {
-        docs: {
+    docs: {
       sidebar: {
         autoCollapseCategories: true,
       },
@@ -83,42 +83,13 @@ const config: Config = {
       logo: {
         alt: 'WHMIS Field Guide logo',
         src: 'img/logo.png',
-      },      
+      },
       // Same order as the sidebar, so the two never disagree.
+      // activeBaseRegex decides which pages show a menu item as the current one.
       items: [
-        {
-          type: 'dropdown',
-          label: 'The guide',
-          to: '/docs/guide',
-          position: 'left',
-          items: [
-            {to: '/docs/guide/know-your-learners', label: 'Know your learners'},
-            {to: '/docs/guide/plan-the-learning', label: 'Plan the learning'},
-            {to: '/docs/guide/teach-and-practise', label: 'Teach and practise'},
-            {to: '/docs/guide/check-the-learning', label: 'Check the learning'},
-            {to: '/docs/references', label: 'References'},
-          ],
-        },
-        {
-          type: 'dropdown',
-          label: 'Resources',
-          to: '/docs/resources',
-          position: 'left',
-          items: [
-            {to: '/docs/resources/pictograms', label: 'WHMIS pictograms'},
-            {to: '/docs/resources/certificate', label: 'Certificate template'},
-          ],
-        },
-        {
-          type: 'dropdown',
-          label: 'AI',
-          to: '/docs/ai',
-          position: 'left',
-          items: [
-            {to: '/docs/ai-review', label: 'AI review'},
-            {to: '/docs/ai-use', label: 'AI use'},
-          ],
-        },
+        {to: '/docs/guide', label: 'The guide', position: 'left', activeBaseRegex: '/docs/(guide|references)'},
+        {to: '/docs/resources', label: 'Resources', position: 'left'},
+        {to: '/docs/ai', label: 'AI', position: 'left', activeBaseRegex: '/docs/ai(-review|-use)?/?$'},
         {to: '/docs/about', label: 'About', position: 'right'},
         {type: 'localeDropdown', position: 'right'},
       ],
@@ -130,7 +101,7 @@ const config: Config = {
           title: 'The guide',
           items: [
             {label: 'The guide', to: '/docs/guide'},
-            {label: 'Resources', to: '/docs/resources'},            
+            {label: 'Resources', to: '/docs/resources'},
           ],
         },
         {
