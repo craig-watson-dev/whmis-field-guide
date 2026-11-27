@@ -1,4 +1,8 @@
+/* --pg-speed is how long the panel takes to open and close.
+   If you change it, change OPEN_MS in index.tsx to match. */
 .wrap {
+  --pg-speed: .5s;
+  --pg-swap: 0.2s;
   margin: 0 0 1.5rem;
 }
 
@@ -67,20 +71,28 @@
   height: 7.5rem;
 }
 
-/* The details panel spans the full row under the selected tile
-   and slides open by growing from zero height. */
+/* The details panel spans the full width of the grid.
+   It opens and closes smoothly by growing from, and shrinking to, zero height. */
 .panel {
   grid-column: 1 / -1;
   display: grid;
   grid-template-rows: 0fr;
   visibility: hidden;
-  transition: grid-template-rows 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), visibility 0s 0.35s;
+  opacity: 0;
+  transition:
+    grid-template-rows var(--pg-speed) ease-in-out,
+    opacity var(--pg-speed) ease-in-out,
+    visibility 0s var(--pg-speed);
 }
 
 .panelOpen {
   grid-template-rows: 1fr;
   visibility: visible;
-  transition: grid-template-rows 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), visibility 0s;
+  opacity: 1;
+  transition:
+    grid-template-rows var(--pg-speed) ease-in-out,
+    opacity var(--pg-speed) ease-in-out,
+    visibility 0s;
 }
 
 .panelInner {
@@ -90,7 +102,7 @@
 
 .frame {
   position: relative;
-  margin: 0.6rem 0 0.9rem;
+  margin: 0.6rem 0 1.35rem;
   padding: 1.25rem 3rem 1.25rem 1.25rem;
   border: 2px solid var(--fg-accent);
   border-radius: 8px;
@@ -98,20 +110,40 @@
   color: #1b1b1d;
 }
 
-/* Pointer from the panel up to the selected tile */
-.frame::before {
+/* Two pointers: one on the top border aimed up, one on the bottom border aimed down.
+   Only one shows, depending on which row the chosen tile is in. */
+.frame::before,
+.frame::after {
   content: '';
   position: absolute;
-  top: -0.6rem;
   left: var(--pointer, 50%);
   width: 1rem;
   height: 1rem;
   margin-left: -0.5rem;
   background: #fff;
+  transform: rotate(45deg);
+  transition: left var(--pg-swap) ease, opacity var(--pg-swap) ease;
+}
+
+.frame::before {
+  top: -0.6rem;
   border-left: 2px solid var(--fg-accent);
   border-top: 2px solid var(--fg-accent);
-  transform: rotate(45deg);
-  transition: left 0.25s ease;
+}
+
+.frame::after {
+  bottom: -0.6rem;
+  border-right: 2px solid var(--fg-accent);
+  border-bottom: 2px solid var(--fg-accent);
+  opacity: 0;
+}
+
+.frameDown::before {
+  opacity: 0;
+}
+
+.frameDown::after {
+  opacity: 1;
 }
 
 /* All details sit in the same grid cell. Only the selected one shows. */
@@ -128,20 +160,19 @@
   opacity: 0;
 }
 
+/* Changing pictogram only fades the content. Nothing moves. */
 .detailOn {
   visibility: visible;
   opacity: 1;
-  animation: reveal 0.3s ease both;
+  animation: reveal var(--pg-swap) ease both;
 }
 
 @keyframes reveal {
   from {
     opacity: 0;
-    transform: translateY(-0.5rem);
   }
   to {
     opacity: 1;
-    transform: none;
   }
 }
 
@@ -200,7 +231,8 @@
   .detailOn {
     animation: none;
   }
-  .frame::before {
+  .frame::before,
+  .frame::after {
     transition: none;
   }
   .tile:hover {
