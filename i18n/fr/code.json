@@ -385,5 +385,203 @@
   },
   "observation.pair": {
     "message": "{label} : {value}"
-  }  
+  },
+  "labels.part.product.name": {
+    "message": "Identificateur du produit"
+  },
+  "labels.part.product.about": {
+    "message": "Le nom du produit : marque, nom chimique, courant, générique ou commercial. Il est identique à celui de la fiche de données de sécurité."
+  },
+  "labels.part.pictogram.name": {
+    "message": "Pictogramme(s) de danger"
+  },
+  "labels.part.pictogram.about": {
+    "message": "Le symbole de danger, habituellement dans un carré rouge posé sur une pointe."
+  },
+  "labels.part.signal.name": {
+    "message": "Mention d'avertissement"
+  },
+  "labels.part.signal.about": {
+    "message": "Un mot qui indique la gravité du danger. « Danger » sert aux dangers plus graves et « Attention » aux dangers moins graves."
+  },
+  "labels.part.hazard.name": {
+    "message": "Mention(s) de danger"
+  },
+  "labels.part.hazard.about": {
+    "message": "Une phrase normalisée qui décrit la nature du danger."
+  },
+  "labels.part.precaution.name": {
+    "message": "Conseil(s) de prudence"
+  },
+  "labels.part.precaution.about": {
+    "message": "Des phrases normalisées sur la façon de prévenir les effets nocifs : utilisation sécuritaire, stockage, quoi faire après une exposition et élimination."
+  },
+  "labels.part.supplier.name": {
+    "message": "Identificateur du premier fournisseur"
+  },
+  "labels.part.supplier.about": {
+    "message": "Le nom, l'adresse et le numéro de téléphone du fabricant ou de l'importateur canadien."
+  },
+  "labels.part.supplemental.name": {
+    "message": "Renseignements supplémentaires"
+  },
+  "labels.part.supplemental.about": {
+    "message": "Des renseignements additionnels exigés pour certains produits, selon leur classification."
+  },
+  "labels.sample.notReal": {
+    "message": "Exemple seulement. Ce n'est pas un vrai produit."
+  },
+  "labels.sample.product": {
+    "message": "Nom du produit (exemple)"
+  },
+  "labels.sample.pictogramAlt": {
+    "message": "Pictogramme de la flamme"
+  },
+  "labels.sample.signal": {
+    "message": "Danger"
+  },
+  "labels.sample.hazard": {
+    "message": "Liquide et vapeurs très inflammables."
+  },
+  "labels.sample.precaution": {
+    "message": "Tenir à l'écart de la chaleur, des étincelles, des flammes nues et des surfaces chaudes. Ne pas fumer. Porter des gants de protection et un équipement de protection des yeux."
+  },
+  "labels.sample.supplier": {
+    "message": "Nom, adresse et numéro de téléphone du fournisseur"
+  },
+  "sds.section1.heading": {
+    "message": "Identification"
+  },
+  "sds.section1.about": {
+    "message": "Nom du produit, fournisseur, usage recommandé et numéro de téléphone d'urgence."
+  },
+  "sds.section2.heading": {
+    "message": "Identification des dangers"
+  },
+  "sds.section2.about": {
+    "message": "La classification du produit, avec ses pictogrammes, sa mention d'avertissement, ses mentions de danger et ses conseils de prudence."
+  },
+  "sds.section3.heading": {
+    "message": "Composition/information sur les composants"
+  },
+  "sds.section3.about": {
+    "message": "Les ingrédients dangereux et la quantité de chacun dans le produit."
+  },
+  "sds.section4.heading": {
+    "message": "Premiers soins"
+  },
+  "sds.section4.about": {
+    "message": "Quoi faire après une inhalation, une ingestion ou un contact avec la peau ou les yeux, et les principaux symptômes."
+  },
+  "sds.section5.heading": {
+    "message": "Mesures à prendre en cas d'incendie"
+  },
+  "sds.section5.about": {
+    "message": "Ce qui peut et ne peut pas servir à éteindre un incendie, et les dangers que le produit crée dans un incendie."
+  },
+  "sds.section6.heading": {
+    "message": "Mesures à prendre en cas de déversements accidentels"
+  },
+  "sds.section6.about": {
+    "message": "Les précautions, l'équipement de protection et les mesures d'urgence après un déversement, et la façon de le contenir et de le nettoyer."
+  },
+  "sds.section7.heading": {
+    "message": "Manutention et stockage"
+  },
+  "sds.section7.about": {
+    "message": "La façon de manipuler et de stocker le produit en sécurité, y compris ce dont il faut le tenir éloigné."
+  },
+  "sds.section8.heading": {
+    "message": "Contrôles de l'exposition/protection individuelle"
+  },
+  "sds.section8.about": {
+    "message": "Les limites d'exposition, la ventilation et les autres moyens de contrôle, et l'équipement de protection individuelle à porter."
+  },
+  "sds.section9.heading": {
+    "message": "Propriétés physiques et chimiques"
+  },
+  "sds.section9.about": {
+    "message": "L'apparence et l'odeur du produit, et des propriétés comme son point d'éclair."
+  },
+  "sds.section10.heading": {
+    "message": "Stabilité et réactivité"
+  },
+  "sds.section10.about": {
+    "message": "Ce avec quoi le produit peut réagir et les conditions à éviter."
+  },
+  "sds.section11.heading": {
+    "message": "Données toxicologiques"
+  },
+  "sds.section11.about": {
+    "message": "Les voies par lesquelles le produit peut entrer dans le corps et ses effets sur la santé."
+  },
+  "sds.section12.heading": {
+    "message": "Données écologiques"
+  },
+  "sds.section12.about": {
+    "message": "Les effets sur l'environnement."
+  },
+  "sds.section13.heading": {
+    "message": "Données sur l'élimination du produit"
+  },
+  "sds.section13.about": {
+    "message": "La façon d'éliminer en sécurité le produit et tout emballage contaminé."
+  },
+  "sds.section14.heading": {
+    "message": "Informations relatives au transport"
+  },
+  "sds.section14.about": {
+    "message": "Les renseignements pour l'expédition du produit."
+  },
+  "sds.section15.heading": {
+    "message": "Informations sur la réglementation"
+  },
+  "sds.section15.about": {
+    "message": "La réglementation sur la sécurité, la santé et l'environnement qui s'applique au produit."
+  },
+  "sds.section16.heading": {
+    "message": "Autres informations"
+  },
+  "sds.section16.about": {
+    "message": "La date de la dernière révision de la fiche."
+  },
+  "labels.sample.title": {
+    "message": "Exemple d'étiquette du fournisseur"
+  },
+  "labels.parts.title": {
+    "message": "Les éléments de l'étiquette"
+  },
+  "labels.hint": {
+    "message": "Sélectionnez un élément de l'étiquette pour le repérer dans la liste."
+  },
+  "labels.selected": {
+    "message": "Sélectionné : {name}"
+  },
+  "labels.notOnSample": {
+    "message": "Ne figure pas sur cet exemple"
+  },
+  "sds.col.number": {
+    "message": "Section"
+  },
+  "sds.col.heading": {
+    "message": "Titre"
+  },
+  "sds.col.about": {
+    "message": "Ce qu'on y trouve"
+  },
+  "sds.emergency": {
+    "message": "En cas d'urgence"
+  },
+  "sds.caption": {
+    "message": "Les 16 sections d'une fiche de données de sécurité"
+  },
+  "sds.show.all": {
+    "message": "Les 16 sections"
+  },
+  "sds.show.emergency": {
+    "message": "En cas d'urgence seulement"
+  },
+  "sds.show.label": {
+    "message": "Afficher"
+  }
 }

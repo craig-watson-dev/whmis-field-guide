@@ -312,6 +312,14 @@ main [class*='generatedIndexPage']>header h1 {
   background-image: url('/img/icons/observation.svg');
 }
 
+.theme-doc-card-container[href$='/labels'] .theme-doc-card-icon {
+  background-image: url('/img/icons/labels.svg');
+}
+
+.theme-doc-card-container[href$='/safety-data-sheets'] .theme-doc-card-icon {
+  background-image: url('/img/icons/sds.svg');
+}
+
 .theme-doc-card-container[href$='/ai-review'] .theme-doc-card-icon {
   background-image: url('/img/icons/ai-review.svg');
 }
