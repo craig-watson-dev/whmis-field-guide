@@ -336,13 +336,13 @@
     "message": "Pas encore"
   },
   "observation.notMarked": {
-    "message": "Non coché"
+    "message": "Étapes à cocher"
   },
   "observation.tally": {
     "message": "Bilan"
   },
   "observation.clear": {
-    "message": "Effacer la fiche"
+    "message": "Effacer le formulaire"
   },
   "observation.observerSign": {
     "message": "Signature de l'observateur"

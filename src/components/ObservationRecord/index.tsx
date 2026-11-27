@@ -51,10 +51,10 @@ export default function ObservationRecord(): ReactNode {
     } satisfies Record<Outcome, string>,
     notMarked: translate({
       id: 'observation.notMarked',
-      message: 'Not marked',
+      message: 'Steps left to mark',
     }),
     tally: translate({id: 'observation.tally', message: 'Tally'}),
-    clear: translate({id: 'observation.clear', message: 'Clear the record'}),
+    clear: translate({id: 'observation.clear', message: 'Clear the form'}),
     observerSign: translate({
       id: 'observation.observerSign',
       message: 'Observer signature',
@@ -160,10 +160,11 @@ export default function ObservationRecord(): ReactNode {
       </ol>
 
       <p className={styles.tally} role="status">
-        <strong>{pair(t.tally, '')}</strong>{' '}
-        {[...OUTCOMES.map((o) => pair(t.outcome[o], count(o))), pair(t.notMarked, unmarked)].join(
-          ' · ',
-        )}
+        <span>
+          <strong>{pair(t.tally, '')}</strong>{' '}
+          {OUTCOMES.map((o) => pair(t.outcome[o], count(o))).join(' · ')}
+        </span>
+        <span className={styles.left}>{pair(t.notMarked, unmarked)}</span>
       </p>
 
       <div className={styles.signatures}>
