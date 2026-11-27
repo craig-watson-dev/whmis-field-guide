@@ -354,31 +354,31 @@
     "message": "Fiche d'une observation sur le chantier, conservée par l'employeur. Elle n'est ni délivrée ni approuvée par un organisme gouvernemental."
   },
   "observation.step1.name": {
-    "message": "Le nom de l'étape va ici"
+    "message": "Un mot qui commence par P va ici"
   },
   "observation.step1.look": {
     "message": "Ce que l'agent de sécurité devrait voir ou entendre le travailleur faire va ici."
   },
   "observation.step2.name": {
-    "message": "Le nom de l'étape va ici"
+    "message": "Un mot qui commence par A va ici"
   },
   "observation.step2.look": {
     "message": "Ce que l'agent de sécurité devrait voir ou entendre le travailleur faire va ici."
   },
   "observation.step3.name": {
-    "message": "Le nom de l'étape va ici"
+    "message": "Un mot qui commence par U va ici"
   },
   "observation.step3.look": {
     "message": "Ce que l'agent de sécurité devrait voir ou entendre le travailleur faire va ici."
   },
   "observation.step4.name": {
-    "message": "Le nom de l'étape va ici"
+    "message": "Un mot qui commence par S va ici"
   },
   "observation.step4.look": {
     "message": "Ce que l'agent de sécurité devrait voir ou entendre le travailleur faire va ici."
   },
   "observation.step5.name": {
-    "message": "Le nom de l'étape va ici"
+    "message": "Un mot qui commence par E va ici"
   },
   "observation.step5.look": {
     "message": "Ce que l'agent de sécurité devrait voir ou entendre le travailleur faire va ici."
@@ -414,7 +414,7 @@
     "message": "Conseil(s) de prudence"
   },
   "labels.part.precaution.about": {
-    "message": "Des phrases normalisées sur la façon de prévenir les effets nocifs : utilisation sécuritaire, stockage, quoi faire après une exposition et élimination."
+    "message": "Des phrases normalisées sur la façon de prévenir les effets nocifs\u00a0: utilisation sécuritaire, stockage, quoi faire après une exposition et élimination."
   },
   "labels.part.supplier.name": {
     "message": "Identificateur du premier fournisseur"

@@ -65,9 +65,40 @@
 }
 
 .stepName {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
   margin: 0;
   font-size: 1rem;
   font-weight: 700;
+}
+
+/* One letter of the memory word, large, in the stripe's amber on charcoal */
+.letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 4px;
+  background: #242526;
+  color: #f2a900;
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+/* The memory word beside the record's title */
+.word {
+  margin-left: 0.75rem;
+  padding: 0.1rem 0.6rem;
+  border-radius: 4px;
+  background: #242526;
+  color: #f2a900;
+  font-size: 1.1rem;
+  letter-spacing: 0.15em;
+  vertical-align: middle;
 }
 
 .number {
@@ -187,6 +218,18 @@
 
   .sheet :focus-visible {
     outline: none;
+  }
+
+  .letter,
+  .word {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .letter {
+    width: 1.4rem;
+    height: 1.4rem;
+    font-size: 1rem;
   }
 
   /* On paper: no calendar icon, and an empty date is a blank line to write on */

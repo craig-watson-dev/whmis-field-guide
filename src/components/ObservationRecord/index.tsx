@@ -1,6 +1,6 @@
 import React, {useId, useState, type ReactNode} from 'react';
 import {translate} from '@docusaurus/Translate';
-import {observationSteps} from '@site/src/data/observation';
+import {memoryWord, observationSteps} from '@site/src/data/observation';
 import styles from './styles.module.css';
 
 /**
@@ -86,7 +86,10 @@ export default function ObservationRecord(): ReactNode {
         setMarks({});
         setDate('');
       }}>
-      <p className={styles.title}>{t.title}</p>
+      <p className={styles.title}>
+        {t.title}
+        {memoryWord && <span className={styles.word}>{memoryWord}</span>}
+      </p>
 
       <div className={styles.fields}>
         <label>
@@ -118,6 +121,11 @@ export default function ObservationRecord(): ReactNode {
           <li key={s.id}>
             <div className={styles.stepBox} role="group" aria-labelledby={`${formId}-${s.id}-name`}>
               <p className={styles.stepName} id={`${formId}-${s.id}-name`}>
+                {s.letter && (
+                  <span className={styles.letter} aria-hidden="true">
+                    {s.letter}
+                  </span>
+                )}
                 <span className={styles.number}>
                   {t.step} {i + 1}
                 </span>{' '}

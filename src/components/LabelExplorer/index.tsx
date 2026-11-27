@@ -30,11 +30,11 @@ export default function LabelExplorer(): ReactNode {
   const nameOf = (id: string) => labelParts.find((p) => p.id === id)?.name ?? '';
   const current = selected ? nameOf(selected) : '';
 
-  /** One selectable part of the sample label. */
+  /** One selectable part of the sample label. "pdf-keep" stops the whole-guide PDF tool from removing it. */
   const part = (id: string, content: ReactNode, extraClass = '') => (
     <button
       type="button"
-      className={`${styles.part} ${extraClass} ${selected === id ? styles.partOn : ''}`}
+      className={`${styles.part} pdf-keep ${extraClass} ${selected === id ? styles.partOn : ''}`}
       aria-pressed={selected === id}
       aria-label={`${numberOf(id)}. ${nameOf(id)}`}
       onClick={() => setSelected(selected === id ? null : id)}>
