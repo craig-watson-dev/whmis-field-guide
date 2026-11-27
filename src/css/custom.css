@@ -308,6 +308,10 @@ main [class*='generatedIndexPage']>header h1 {
   background-image: url('/img/icons/certificate.svg');
 }
 
+.theme-doc-card-container[href$='/observation-checklist'] .theme-doc-card-icon {
+  background-image: url('/img/icons/observation.svg');
+}
+
 .theme-doc-card-container[href$='/ai-review'] .theme-doc-card-icon {
   background-image: url('/img/icons/ai-review.svg');
 }
@@ -330,6 +334,8 @@ main [class*='generatedIndexPage']>header h1 {
 @media print {
 
   .theme-doc-breadcrumbs,
+  .theme-doc-toc-desktop,
+  .theme-back-to-top-button,
   .print-hide {
     display: none;
   }

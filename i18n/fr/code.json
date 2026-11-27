@@ -301,5 +301,89 @@
   },
   "progress.reset": {
     "message": "Réinitialiser"
-  }
+  },
+  "observation.title": {
+    "message": "Fiche d'observation SIMDUT"
+  },
+  "observation.worker": {
+    "message": "Travailleur"
+  },
+  "observation.date": {
+    "message": "Date"
+  },
+  "observation.product": {
+    "message": "Produit ou tâche observé"
+  },
+  "observation.observer": {
+    "message": "Observé par"
+  },
+  "observation.step": {
+    "message": "Étape"
+  },
+  "observation.look": {
+    "message": "À observer :"
+  },
+  "observation.notes": {
+    "message": "Notes"
+  },
+  "observation.outcome.alone": {
+    "message": "L'a fait sans aide"
+  },
+  "observation.outcome.prompt": {
+    "message": "L'a fait avec un rappel"
+  },
+  "observation.outcome.notYet": {
+    "message": "Pas encore"
+  },
+  "observation.notMarked": {
+    "message": "Non coché"
+  },
+  "observation.tally": {
+    "message": "Bilan"
+  },
+  "observation.clear": {
+    "message": "Effacer la fiche"
+  },
+  "observation.observerSign": {
+    "message": "Signature de l'observateur"
+  },
+  "observation.workerSign": {
+    "message": "Signature du travailleur"
+  },
+  "observation.note": {
+    "message": "Fiche d'une observation sur le chantier, conservée par l'employeur. Elle n'est ni délivrée ni approuvée par un organisme gouvernemental."
+  },
+  "observation.step1.name": {
+    "message": "Le nom de l'étape va ici"
+  },
+  "observation.step1.look": {
+    "message": "Ce que l'agent de sécurité devrait voir ou entendre le travailleur faire va ici."
+  },
+  "observation.step2.name": {
+    "message": "Le nom de l'étape va ici"
+  },
+  "observation.step2.look": {
+    "message": "Ce que l'agent de sécurité devrait voir ou entendre le travailleur faire va ici."
+  },
+  "observation.step3.name": {
+    "message": "Le nom de l'étape va ici"
+  },
+  "observation.step3.look": {
+    "message": "Ce que l'agent de sécurité devrait voir ou entendre le travailleur faire va ici."
+  },
+  "observation.step4.name": {
+    "message": "Le nom de l'étape va ici"
+  },
+  "observation.step4.look": {
+    "message": "Ce que l'agent de sécurité devrait voir ou entendre le travailleur faire va ici."
+  },
+  "observation.step5.name": {
+    "message": "Le nom de l'étape va ici"
+  },
+  "observation.step5.look": {
+    "message": "Ce que l'agent de sécurité devrait voir ou entendre le travailleur faire va ici."
+  },
+  "observation.pair": {
+    "message": "{label} : {value}"
+  }  
 }

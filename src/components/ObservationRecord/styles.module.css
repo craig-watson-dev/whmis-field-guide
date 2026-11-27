@@ -1,0 +1,274 @@
+/* The record is always black on white, in light and dark mode, so it prints the same. */
+.sheet {
+  box-sizing: border-box;
+  margin: 1rem 0 1.5rem;
+  padding: 1.5rem 1.75rem 1.25rem;
+  background: #fff;
+  color: #1b1b1d;
+  border: 1px solid #242526;
+  border-top: 12px solid #f2a900;
+  border-radius: 6px;
+}
+
+.title {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.sheet input[type='text'],
+.sheet input[type='date'] {
+  width: 100%;
+  box-sizing: border-box;
+  border: 0;
+  border-bottom: 1px solid #242526;
+  border-radius: 0;
+  background: transparent;
+  color: #1b1b1d;
+  font: inherit;
+  padding: 0.2rem 0.1rem;
+}
+
+/* The date field keeps the same height as the text fields beside it */
+.sheet input[type='date'] {
+  min-height: 1.9em;
+  color-scheme: light;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: end;
+  gap: 0.75rem 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stepBox {
+  margin: 0 0 0.75rem;
+  padding: 0.7rem 0.9rem 0.8rem;
+  border: 1px solid #8a8d91;
+  border-radius: 6px;
+  break-inside: avoid;
+}
+
+.stepName {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.number {
+  display: inline-block;
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  background: #242526;
+  color: #fff;
+  font-size: 0.85rem;
+}
+
+/* Wording the team still has to write */
+.placeholder {
+  color: #5a6170;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.look {
+  margin: 0.35rem 0 0.6rem;
+  font-size: 0.95rem;
+}
+
+.outcomes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.choice {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 24px;
+  cursor: pointer;
+}
+
+.choice input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  accent-color: #242526;
+}
+
+.notes {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.notes .label {
+  flex: none;
+}
+
+.tally {
+  margin: 1rem 0 1.5rem;
+  font-size: 0.95rem;
+}
+
+.signatures {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 2.25rem;
+}
+
+.line {
+  display: block;
+  height: 1.6rem;
+  border-bottom: 1px solid #242526;
+}
+
+.note {
+  margin: 1rem 0 0;
+  font-size: 0.8rem;
+  color: #44474c;
+}
+
+.clear {
+  margin-top: 1rem;
+  padding: 0.3rem 1rem;
+  border: 1px solid #5a6170;
+  border-radius: 999px;
+  background: #fff;
+  color: #1b1b1d;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.clear:hover {
+  border-color: #f2a900;
+  background: #fef6e0;
+}
+
+@media (max-width: 600px) {
+  .sheet {
+    padding: 1rem;
+  }
+
+  .fields,
+  .signatures {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* On paper and in the PDF, the page shows the record alone */
+@media print {
+  .sheet {
+    margin: 0;
+    padding: 1rem 1.25rem;
+    border-radius: 0;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .sheet :focus-visible {
+    outline: none;
+  }
+
+  /* On paper: no calendar icon, and an empty date is a blank line to write on */
+  .sheet input[type='date']::-webkit-calendar-picker-indicator {
+    display: none;
+  }
+
+  .dateEmpty {
+    color: transparent !important;
+  }
+
+  .fields {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.75rem 1rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .sheet {
+    font-size: 0.82rem;
+    line-height: 1.35;
+  }
+
+  .title {
+    margin-bottom: 0.6rem;
+    font-size: 1.3rem;
+  }
+
+  .stepBox {
+    margin-bottom: 0.45rem;
+    padding: 0.45rem 0.75rem 0.5rem;
+  }
+
+  .stepName,
+  .look {
+    font-size: inherit;
+  }
+
+  .look {
+    margin: 0.2rem 0 0.35rem;
+  }
+
+  /* On paper the outcomes and the note share one line */
+  .answer {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+  }
+
+  .outcomes {
+    flex: none;
+    gap: 0.3rem 0.8rem;
+    margin-bottom: 0;
+  }
+
+  .notes {
+    flex: 1;
+  }
+
+  .tally {
+    margin: 0.75rem 0 1rem;
+  }
+
+  .signatures {
+    margin-top: 1.5rem;
+  }
+
+  :global(.theme-doc-markdown:has(.observation-sheet) > :not(.observation-sheet)) {
+    display: none;
+  }
+
+  :global(#__docusaurus:has(.observation-sheet) :is(.footer, .pagination-nav, .theme-doc-footer)) {
+    display: none;
+  }
+
+  /* No leftover space after the record, so no blank second page */
+  :global(#__docusaurus:has(.observation-sheet)) {
+    min-height: 0;
+  }
+
+  :global(#__docusaurus:has(.observation-sheet) :is(main, .container, article, [class*='docMainContainer'])) {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: none !important;
+  }
+}
