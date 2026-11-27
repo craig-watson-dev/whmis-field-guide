@@ -56,13 +56,41 @@ a.pagination-nav__link--next[data-fg-visited]::after {
   left: 1rem;
 }
 
-/* The count and the Reset button on The guide tile page */
+/* The count and the Reset button on The guide tile page.
+   It has a fixed height so the space for it can be held before it appears. */
 .fg-progress {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.75rem;
+  box-sizing: border-box;
+  height: 2rem;
   margin-bottom: 1.25rem;
+  animation: fg-progress-in 0.3s ease both;
+}
+
+@keyframes fg-progress-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Hold the space on The guide tile page until the line is added, so the tiles
+   do not jump down. That page is the one with the Know your learners tile.
+   5.5rem = the banner's bottom margin (1.5rem) + the line (2rem) + the tile
+   list's own top margin (2rem), which is where the tiles sit once the line is there. */
+[class*='generatedIndexPage']:has(a.theme-doc-card-container[href$='/know-your-learners'])
+  > header:has(+ :not(.fg-progress)) {
+  margin-bottom: 5.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fg-progress {
+    animation: none;
+  }
 }
 
 .fg-progress__text {

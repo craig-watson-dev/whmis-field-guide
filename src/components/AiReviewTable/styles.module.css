@@ -15,3 +15,59 @@
   background: var(--fg-pill-bg);
   color: var(--ifm-color-primary);
 }
+
+/* The table sits in a box whose height glides when the filter changes (see index.tsx). */
+.slide {
+  display: flow-root;
+  margin-bottom: var(--ifm-spacing-vertical);
+}
+
+/* On a narrow screen the table scrolls sideways inside this box */
+.scroll {
+  overflow-x: auto;
+}
+
+/* Fixed column widths, so the columns stay put when the filter changes */
+.table {
+  display: table;
+  width: 100%;
+  min-width: 34rem;
+  margin-bottom: 0;
+  table-layout: fixed;
+}
+
+.table th:nth-child(1) {
+  width: 33%;
+}
+
+.table th:nth-child(2) {
+  width: 14%;
+}
+
+.table th:nth-child(3) {
+  width: 35%;
+}
+
+.table th:nth-child(4) {
+  width: 18%;
+}
+
+/* Rows fade in after a filter change */
+.rows {
+  animation: rowsIn 0.3s ease both;
+}
+
+@keyframes rowsIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rows {
+    animation: none;
+  }
+}
