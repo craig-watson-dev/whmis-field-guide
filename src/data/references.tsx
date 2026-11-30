@@ -13,6 +13,17 @@ const link = (url: string): ReactNode => <a href={url}>{url}</a>;
 
 export const references: Reference[] = [
   {
+    id: 'breslin2019',
+    text: (
+      <>
+        Breslin, F. C., Dollack, J., Mahood, Q., Maas, E. T., Laberge, M., & Smith, P. M. (2019). Are
+        new workers at elevated risk for work injury? A systematic review.{' '}
+        <em>Occupational and Environmental Medicine, 76</em>(9), 694–701.{' '}
+        {link('https://doi.org/10.1136/oemed-2018-105639')}
+      </>
+    ),
+  },
+  {
     id: 'burke2006',
     text: (
       <>
@@ -54,6 +65,27 @@ export const references: Reference[] = [
     ),
   },
   {
+    id: 'hare2013',
+    text: (
+      <>
+        Hare, B., Cameron, I., Real, K. J., & Maloney, W. F. (2013). Exploratory case study of
+        pictorial aids for communicating health and safety for migrant construction workers.{' '}
+        <em>Journal of Construction Engineering and Management, 139</em>(7), 818–825.{' '}
+        {link('https://doi.org/10.1061/(ASCE)CO.1943-7862.0000658')}
+      </>
+    ),
+  },
+  {
+    id: 'ho2024',
+    text: (
+      <>
+        Ho, K., & Tenkate, T. (2024). Safety data sheets as a hazard communication tool: An
+        assessment of suitability and readability. <em>Safety and Health at Work, 15</em>(2),
+        192–199. {link('https://doi.org/10.1016/j.shaw.2024.01.006')}
+      </>
+    ),
+  },
+  {
     id: 'nielsen2023',
     text: (
       <>
@@ -71,6 +103,28 @@ export const references: Reference[] = [
         Stefaniak, J. E. (2021). Documenting instructional design decisions. In J. K. McDonald & R.
         E. West (Eds.), <em>Design for learning: Principles, processes, and praxis</em> (pp.
         109–119). EdTech Books. {link('https://edtechbooks.org/id/documenting_decisions')}
+      </>
+    ),
+  },
+  {
+    id: 'wogalter2015',
+    text: (
+      <>
+        Wogalter, M. S., Mayhorn, C. B., & Zielinska, O. A. (2015). Use of color in warnings. In A.
+        J. Elliot, M. D. Fairchild, & A. Franklin (Eds.), <em>Handbook of color psychology</em> (pp.
+        377–400). Cambridge University Press.{' '}
+        {link('https://doi.org/10.1017/CBO9781107337930.019')}
+      </>
+    ),
+  },
+  {
+    id: 'yanar2022',
+    text: (
+      <>
+        Yanar, B., Nasir, K., Massoud, A., Usmani, S., Premji, S., & Smith, P. (2022). Employers'
+        experiences with safe work integration of recent immigrants and refugees.{' '}
+        <em>Safety Science, 155</em>, Article 105856.{' '}
+        {link('https://doi.org/10.1016/j.ssci.2022.105856')}
       </>
     ),
   },
