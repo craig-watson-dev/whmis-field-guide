@@ -414,7 +414,7 @@
     "message": "Conseil(s) de prudence"
   },
   "labels.part.precaution.about": {
-    "message": "Des phrases normalisées sur la façon de prévenir les effets nocifs\u00a0: utilisation sécuritaire, stockage, quoi faire après une exposition et élimination."
+    "message": "Des phrases normalisées sur la façon de prévenir les effets nocifs : utilisation sécuritaire, stockage, quoi faire après une exposition et élimination."
   },
   "labels.part.supplier.name": {
     "message": "Identificateur du premier fournisseur"
@@ -583,5 +583,377 @@
   },
   "sds.show.label": {
     "message": "Afficher"
+  },
+  "proof.suits.lowLit": {
+    "message": "Faible littératie"
+  },
+  "proof.suits.eal": {
+    "message": "Langue seconde ou additionnelle"
+  },
+  "proof.suits.shortTime": {
+    "message": "Peu de temps"
+  },
+  "proof.suits.experienced": {
+    "message": "Équipe d'expérience"
+  },
+  "proof.where.orientation": {
+    "message": "Accueil"
+  },
+  "proof.where.safetyWalk": {
+    "message": "Tournée de sécurité"
+  },
+  "proof.where.tbt": {
+    "message": "TBT"
+  },
+  "proof.where.pti": {
+    "message": "PTI"
+  },
+  "proof.where.flha": {
+    "message": "FLHA"
+  },
+  "proof.labelHunt.name": {
+    "message": "Chasse aux étiquettes"
+  },
+  "proof.labelHunt.what": {
+    "message": "Le travailleur trouve trois produits dans le conteneur maritime ou la zone de travail et explique chaque pictogramme à voix haute : quel est le danger et quel EPI il exige."
+  },
+  "proof.labelHunt.step1": {
+    "message": "Choisissez trois vrais produits de votre chantier, dont un qui porte une étiquette du lieu de travail."
+  },
+  "proof.labelHunt.step2": {
+    "message": "Demandez au travailleur de pointer chaque pictogramme et de dire ce qu'il signifie dans ses propres mots."
+  },
+  "proof.labelHunt.step3": {
+    "message": "Laissez-le répondre en pointant l'EPI, ou avec l'aide d'un collègue qui parle sa langue."
+  },
+  "proof.labelHunt.meets": {
+    "message": "Nomme le danger et l'EPI pour les trois."
+  },
+  "proof.labelHunt.coach": {
+    "message": "En réussit deux sur trois : encadrez sur-le-champ."
+  },
+  "proof.labelHunt.retrain": {
+    "message": "Ne peut pas lire les étiquettes : jumelez-le à un collègue et revérifiez demain."
+  },
+  "proof.sdsRace.name": {
+    "message": "Course à la FDS"
+  },
+  "proof.sdsRace.what": {
+    "message": "Nommez un produit du chantier et chronométrez le temps que met le travailleur à trouver sa FDS et à pointer les sections sur les premiers soins et l'EPI."
+  },
+  "proof.sdsRace.step1": {
+    "message": "Nommez un produit que l'équipe utilise cette semaine."
+  },
+  "proof.sdsRace.step2": {
+    "message": "Le travailleur trouve la FDS (cartable ou application) et pointe la section 4 (premiers soins) et la section 8 (EPI)."
+  },
+  "proof.sdsRace.step3": {
+    "message": "Faites-en un défi d'équipe à la TBT pour garder le ton léger."
+  },
+  "proof.sdsRace.meets": {
+    "message": "Trouve la fiche et les deux sections en moins de deux minutes."
+  },
+  "proof.sdsRace.coach": {
+    "message": "Trouve la FDS, mais pas les sections : montrez où elles sont."
+  },
+  "proof.sdsRace.retrain": {
+    "message": "Ne trouve pas la FDS : accompagnez-le jusqu'à la fiche et revérifiez à la prochaine TBT."
+  },
+  "proof.showMe.name": {
+    "message": "Montre-moi"
+  },
+  "proof.showMe.what": {
+    "message": "Le travailleur montre et met l'EPI qu'il porterait pour un produit donné, au lieu de le décrire."
+  },
+  "proof.showMe.step1": {
+    "message": "Montrez un produit utilisé pour la tâche d'aujourd'hui."
+  },
+  "proof.showMe.step2": {
+    "message": "Demandez au travailleur de choisir le bon EPI au magasin d'outillage et de le mettre."
+  },
+  "proof.showMe.step3": {
+    "message": "Posez une question de suivi : et s'il y avait une éclaboussure?"
+  },
+  "proof.showMe.meets": {
+    "message": "Bon EPI, porté correctement."
+  },
+  "proof.showMe.coach": {
+    "message": "Bon EPI, mal porté : corrigez ensemble."
+  },
+  "proof.showMe.retrain": {
+    "message": "Mauvais EPI : arrêtez, encadrez et vérifiez avant le début de la tâche."
+  },
+  "proof.whatsWrong.name": {
+    "message": "Qu'est-ce qui cloche ici?"
+  },
+  "proof.whatsWrong.what": {
+    "message": "Le travailleur parcourt une zone préparée à l'avance et nomme les problèmes : une cruche sans étiquette, une étiquette déchirée, un appareil de chauffage près de solvants."
+  },
+  "proof.whatsWrong.step1": {
+    "message": "Préparez de quatre à six problèmes dans une zone d'entreposage (environ cinq minutes)."
+  },
+  "proof.whatsWrong.step2": {
+    "message": "Les travailleurs la parcourent deux par deux et nomment ce qu'ils voient."
+  },
+  "proof.whatsWrong.step3": {
+    "message": "Retour : qu'avez-vous repéré, quel est le risque, que feriez-vous?"
+  },
+  "proof.whatsWrong.meets": {
+    "message": "Trouve la plupart des problèmes et dit comment les corriger."
+  },
+  "proof.whatsWrong.coach": {
+    "message": "En trouve quelques-uns : parcourez le reste ensemble."
+  },
+  "proof.whatsWrong.retrain": {
+    "message": "En trouve peu : refaites le parcours avec un collègue cette semaine."
+  },
+  "proof.talkItThrough.name": {
+    "message": "Explique à voix haute"
+  },
+  "proof.talkItThrough.what": {
+    "message": "Le travailleur répond à voix haute à un court scénario : « Tu en as reçu dans l'œil. Que fais-tu? »"
+  },
+  "proof.talkItThrough.step1": {
+    "message": "Lisez une carte de scénario à voix haute."
+  },
+  "proof.talkItThrough.step2": {
+    "message": "Le travailleur répond dans ses propres mots, sans rien écrire."
+  },
+  "proof.talkItThrough.step3": {
+    "message": "Demandez « pourquoi? » une fois, pour vérifier la compréhension et non la mémoire."
+  },
+  "proof.talkItThrough.meets": {
+    "message": "Étapes sécuritaires et correctes, dans l'ordre."
+  },
+  "proof.talkItThrough.coach": {
+    "message": "Presque juste, il manque une étape : discutez-en."
+  },
+  "proof.talkItThrough.retrain": {
+    "message": "Réponse non sécuritaire : encadrez tout de suite et reprenez le scénario à la prochaine TBT."
+  },
+  "proof.teachBack.name": {
+    "message": "Réexplication"
+  },
+  "proof.teachBack.what": {
+    "message": "Après que vous avez expliqué un produit ou montré son étiquette, le travailleur le réexplique dans ses propres mots : le danger, l'EPI et quoi faire si quelque chose tourne mal. Vous vérifiez la qualité de votre explication; vous ne testez pas le travailleur."
+  },
+  "proof.teachBack.step1": {
+    "message": "Expliquez ou démontrez un produit en langage clair."
+  },
+  "proof.teachBack.step2": {
+    "message": "Dites « Dis-moi dans tes mots ce que tu vas faire avec ça », et non « As-tu compris? »"
+  },
+  "proof.teachBack.step3": {
+    "message": "S'il manque quelque chose, expliquez-le autrement et redemandez."
+  },
+  "proof.teachBack.meets": {
+    "message": "Explique correctement le danger, l'EPI et la réaction."
+  },
+  "proof.teachBack.coach": {
+    "message": "Oublie un point : réexpliquez autrement et redemandez."
+  },
+  "proof.teachBack.retrain": {
+    "message": "Ne peut pas le réexpliquer : essayez des images ou une démonstration, puis recommencez."
+  },
+  "proof.photoCheck.name": {
+    "message": "Vérification par photo"
+  },
+  "proof.photoCheck.what": {
+    "message": "Le travailleur prend avec son téléphone une photo de l'étiquette du lieu de travail qu'il a préparée pour un produit transvasé."
+  },
+  "proof.photoCheck.step1": {
+    "message": "Quand un produit est transvasé, le travailleur l'étiquette."
+  },
+  "proof.photoCheck.step2": {
+    "message": "Il montre la photo, ou le contenant, à la prochaine tournée de sécurité."
+  },
+  "proof.photoCheck.step3": {
+    "message": "Utilisez les bons exemples (avec permission) à la prochaine TBT."
+  },
+  "proof.photoCheck.meets": {
+    "message": "L'étiquette indique le nom du produit, les précautions de manipulation et un renvoi à la FDS."
+  },
+  "proof.photoCheck.coach": {
+    "message": "Il manque un élément : corrigez sur-le-champ."
+  },
+  "proof.photoCheck.retrain": {
+    "message": "Aucune étiquette : cessez l'utilisation jusqu'à ce que le contenant soit étiqueté, puis encadrez."
+  },
+  "proof.buddyCheck.name": {
+    "message": "Vérification entre collègues"
+  },
+  "proof.buddyCheck.what": {
+    "message": "Pendant la première semaine, un travailleur d'expérience observe un nouveau travailleur accomplir des tâches SIMDUT pendant le vrai travail et signe une liste de vérification simple."
+  },
+  "proof.buddyCheck.step1": {
+    "message": "Remettez au collègue une courte liste de trois à cinq tâches."
+  },
+  "proof.buddyCheck.step2": {
+    "message": "Le collègue observe pendant le vrai travail, la première semaine."
+  },
+  "proof.buddyCheck.step3": {
+    "message": "L'agent de sécurité examine les signatures et en vérifie quelques-unes sur place."
+  },
+  "proof.buddyCheck.meets": {
+    "message": "Toutes les tâches sont signées."
+  },
+  "proof.buddyCheck.coach": {
+    "message": "Une ou deux restent ouvertes : le collègue encadre et revérifie."
+  },
+  "proof.buddyCheck.retrain": {
+    "message": "Plusieurs restent ouvertes : l'agent de sécurité intervient."
+  },
+  "proof.flhaEntry.name": {
+    "message": "Inscription à la FLHA"
+  },
+  "proof.flhaEntry.what": {
+    "message": "Sur la FLHA, le travailleur écrit, ou dit au contremaître, quels produits dangereux se trouvent dans sa zone aujourd'hui et où est la FDS."
+  },
+  "proof.flhaEntry.step1": {
+    "message": "Ajoutez une ligne à la carte FLHA."
+  },
+  "proof.flhaEntry.step2": {
+    "message": "Le travailleur peut l'écrire ou le dire au contremaître."
+  },
+  "proof.flhaEntry.step3": {
+    "message": "Vérifiez quelques FLHA pendant votre tournée de sécurité."
+  },
+  "proof.flhaEntry.meets": {
+    "message": "Nomme les produits et l'emplacement de la FDS."
+  },
+  "proof.flhaEntry.coach": {
+    "message": "Nomme les produits, mais pas l'emplacement de la FDS : montrez-le-lui."
+  },
+  "proof.flhaEntry.retrain": {
+    "message": "Vide ou erronée : encadrez dans la zone de travail."
+  },
+  "proof.note.label": {
+    "message": "Comment l'utiliser comme formateur :"
+  },
+  "proof.note.text": {
+    "message": "Choisissez des méthodes qui conviennent à votre équipe et à vos routines. Remplacez les produits, les étiquettes et les zones par ceux de votre propre chantier. Chaque méthode peut servir à enseigner (pratique avec rétroaction) ou à vérifier (notez-la avec Conforme, Encadrer ou Reformer)."
+  },
+  "proof.filter.legend": {
+    "message": "Afficher les méthodes pour"
+  },
+  "proof.filter.all": {
+    "message": "Toutes les méthodes"
+  },
+  "proof.kit.title": {
+    "message": "Trousse de preuves SIMDUT"
+  },
+  "proof.kit.inPlan": {
+    "message": "Dans mon plan"
+  },
+  "proof.card.what": {
+    "message": "Ce que c'est"
+  },
+  "proof.card.where": {
+    "message": "Où ça se passe"
+  },
+  "proof.card.suits": {
+    "message": "À qui ça convient"
+  },
+  "proof.card.how": {
+    "message": "Comment faire"
+  },
+  "proof.card.score": {
+    "message": "Notez, avec la mesure corrective"
+  },
+  "proof.card.toHow": {
+    "message": "Comment faire et noter"
+  },
+  "proof.card.toWhat": {
+    "message": "Retour à la description"
+  },
+  "proof.card.add": {
+    "message": "Ajouter à mon plan"
+  },
+  "proof.card.remove": {
+    "message": "Retirer de mon plan"
+  },
+  "proof.card.pick": {
+    "message": "Choisissez une méthode dans la trousse pour voir comment la faire et la noter."
+  },
+  "proof.score.meets": {
+    "message": "Conforme"
+  },
+  "proof.score.coach": {
+    "message": "Encadrer"
+  },
+  "proof.score.retrain": {
+    "message": "Reformer"
+  },
+  "proof.plan.title": {
+    "message": "Mon plan d'évaluation SIMDUT"
+  },
+  "proof.plan.empty": {
+    "message": "Rien ici pour l'instant. Choisissez « Ajouter à mon plan » sur une carte pour bâtir un plan que vous pourrez copier dans le gabarit de planification."
+  },
+  "proof.plan.method": {
+    "message": "Méthode"
+  },
+  "proof.plan.copy": {
+    "message": "Copier mon plan"
+  },
+  "proof.plan.clear": {
+    "message": "Effacer mon plan"
+  },
+  "proof.plan.saved": {
+    "message": "Votre plan est conservé dans ce navigateur seulement. Rien n'est envoyé ailleurs."
+  },
+  "proof.plan.region": {
+    "message": "Mon plan d'évaluation SIMDUT, tableau"
+  },
+  "proof.status.added": {
+    "message": "Ajouté à votre plan :"
+  },
+  "proof.status.removed": {
+    "message": "Retiré de votre plan :"
+  },
+  "proof.status.copied": {
+    "message": "Plan copié. Collez-le dans votre gabarit de planification."
+  },
+  "proof.status.copyFailed": {
+    "message": "La copie n'a pas fonctionné ici. Sélectionnez le texte ci-dessous et copiez-le."
+  },
+  "proof.status.cleared": {
+    "message": "Plan effacé."
+  },
+  "proof.copy.label": {
+    "message": "Votre plan en texte"
+  },
+  "proof.text.summary": {
+    "message": "Lire les neuf méthodes en texte"
+  },
+  "proof.plan.emptyPrint": {
+    "message": "Rien ici pour l'instant. Choisissez « Ajouter à mon plan » sur une carte pour bâtir un plan à imprimer ou à enregistrer en PDF."
+  },
+  "proof.plan.print": {
+    "message": "Imprimer ou enregistrer en PDF"
+  },
+  "proof.text.show": {
+    "message": "Lire la méthode en texte"
+  },
+  "proof.text.hide": {
+    "message": "Masquer le texte"
+  },
+  "proof.filter.legendTool": {
+    "message": "Afficher les outils pour"
+  },
+  "proof.filter.allTools": {
+    "message": "Tous les outils"
+  },
+  "proof.kit.titleToolbox": {
+    "message": "Boîte à outils SIMDUT"
+  },
+  "proof.card.pickTool": {
+    "message": "Choisissez un outil dans la boîte à outils pour voir comment le faire et le noter."
+  },
+  "proof.plan.tool": {
+    "message": "Outil"
+  },
+  "proof.text.showTool": {
+    "message": "Lire l'outil en texte"
   }
 }
