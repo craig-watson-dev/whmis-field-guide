@@ -1231,5 +1231,164 @@
   },
   "deck.dizzy.debrief": {
     "message": "Comment sauriez-vous si cette pièce est un espace clos sur notre chantier?"
+  },
+  "proof.where.tbtFull": {
+    "message": "Causerie de sécurité (TBT)"
+  },
+  "proof.where.ptiFull": {
+    "message": "Directives avant la tâche (PTI)"
+  },
+  "proof.where.flhaFull": {
+    "message": "Évaluation des dangers sur le terrain (FLHA)"
+  },
+  "recheck.board": {
+    "message": "Tableau des changements sur le chantier"
+  },
+  "recheck.list.title": {
+    "message": "Ma liste de revérifications"
+  },
+  "recheck.empty": {
+    "message": "Rien de coché pour l'instant. Choisissez ce qui a changé sur votre chantier pour bâtir une liste."
+  },
+  "recheck.count.one": {
+    "message": "revérification à planifier"
+  },
+  "recheck.count.many": {
+    "message": "revérifications à planifier"
+  },
+  "recheck.label.recheck": {
+    "message": "Revérifier"
+  },
+  "recheck.label.how": {
+    "message": "Comment"
+  },
+  "recheck.label.where": {
+    "message": "Où"
+  },
+  "recheck.label.by": {
+    "message": "Échéance"
+  },
+  "recheck.print": {
+    "message": "Imprimer ma liste"
+  },
+  "recheck.clear": {
+    "message": "Effacer ma liste"
+  },
+  "recheck.saved": {
+    "message": "Votre liste est conservée dans ce navigateur seulement. Rien n'est envoyé ailleurs."
+  },
+  "recheck.status.added": {
+    "message": "Ajouté à votre liste :"
+  },
+  "recheck.status.removed": {
+    "message": "Retiré de votre liste :"
+  },
+  "recheck.status.cleared": {
+    "message": "Liste effacée."
+  },
+  "recheck.newProduct.name": {
+    "message": "Nouveau produit sur le chantier"
+  },
+  "recheck.newProduct.desc": {
+    "message": "Un produit que le chantier n'a jamais utilisé"
+  },
+  "recheck.newProduct.recheck": {
+    "message": "Les travailleurs peuvent lire son étiquette, trouver sa FDS et choisir le bon EPI."
+  },
+  "recheck.newProduct.by": {
+    "message": "Avant que quelqu'un l'utilise"
+  },
+  "recheck.newCrew.name": {
+    "message": "Nouveau sous-traitant ou nouvelle équipe"
+  },
+  "recheck.newCrew.desc": {
+    "message": "Ils apportent leurs propres produits et leurs habitudes"
+  },
+  "recheck.newCrew.recheck": {
+    "message": "Leurs produits ont des FDS sur le chantier, et leurs travailleurs peuvent montrer les tâches SIMDUT de base."
+  },
+  "recheck.newCrew.by": {
+    "message": "Leur première semaine"
+  },
+  "recheck.newWorker.name": {
+    "message": "Nouveau travailleur"
+  },
+  "recheck.newWorker.desc": {
+    "message": "Même avec une attestation SIMDUT"
+  },
+  "recheck.newWorker.recheck": {
+    "message": "Il peut appliquer le SIMDUT sur ce chantier, et pas seulement réussir un cours."
+  },
+  "recheck.newWorker.by": {
+    "message": "Sa première semaine"
+  },
+  "recheck.nearMiss.name": {
+    "message": "Quasi-accident ou incident"
+  },
+  "recheck.nearMiss.desc": {
+    "message": "Mettant en cause un produit dangereux"
+  },
+  "recheck.nearMiss.recheck": {
+    "message": "L'équipe comprend ce qui a mal tourné et ce qu'il faut faire autrement."
+  },
+  "recheck.nearMiss.note": {
+    "message": "utilisez l'événement comme scénario"
+  },
+  "recheck.nearMiss.by": {
+    "message": "D'ici un jour ou deux"
+  },
+  "recheck.season.name": {
+    "message": "Changement de saison"
+  },
+  "recheck.season.desc": {
+    "message": "Appareils de chauffage, déglaçants, produits d'hiver ou d'été"
+  },
+  "recheck.season.recheck": {
+    "message": "Les travailleurs connaissent les dangers saisonniers, comme la chaleur près de produits inflammables ou le transvasement de nouveaux produits."
+  },
+  "recheck.season.deck": {
+    "message": "Carte de scénario (« L'appareil de chauffage dans le conteneur maritime »)"
+  },
+  "recheck.season.by": {
+    "message": "Au début de la saison"
+  },
+  "recheck.storage.name": {
+    "message": "Entreposage déplacé ou modifié"
+  },
+  "recheck.storage.desc": {
+    "message": "Nouveau conteneur maritime, nouvel emplacement, nouvel aménagement"
+  },
+  "recheck.storage.recheck": {
+    "message": "Les travailleurs peuvent trouver les produits, les FDS, le poste de lavage oculaire et la trousse de déversement dans le nouvel aménagement."
+  },
+  "recheck.storage.by": {
+    "message": "Dans la semaine"
+  },
+  "recheck.gap.name": {
+    "message": "Lacune d'étiquette ou de FDS repérée pendant une tournée"
+  },
+  "recheck.gap.desc": {
+    "message": "Contenant sans étiquette, FDS manquante, étiquette déchirée"
+  },
+  "recheck.gap.recheck": {
+    "message": "La lacune est corrigée, et l'équipe sait comment l'éviter."
+  },
+  "recheck.gap.by": {
+    "message": "Le jour même"
+  },
+  "recheck.regular.name": {
+    "message": "Vérification périodique"
+  },
+  "recheck.regular.desc": {
+    "message": "Rien n'a changé, mais le temps a passé"
+  },
+  "recheck.regular.recheck": {
+    "message": "Les habiletés ne se sont pas estompées depuis la dernière vérification."
+  },
+  "recheck.regular.deck": {
+    "message": "Tirer une carte de scénario au hasard"
+  },
+  "recheck.regular.by": {
+    "message": "Selon un calendrier fixe (par exemple, chaque mois)"
   }
 }
