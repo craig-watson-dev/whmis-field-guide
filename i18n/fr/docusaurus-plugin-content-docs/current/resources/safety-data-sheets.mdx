@@ -6,6 +6,7 @@ description: Les 16 sections d'une fiche de données de sécurité, et les trois
 
 import PrintButton from '@site/src/components/PrintButton';
 import SdsSections from '@site/src/components/SdsSections';
+import SdsSummary from '@site/src/components/SdsSummary';
 
 # Fiches de données de sécurité
 
@@ -24,6 +25,12 @@ Les sections 12 à 15 doivent afficher leur titre, mais selon les règles canadi
 Les sections 4, 5 et 6 portent sur les premiers soins, les incendies et les déversements pour ce produit.
 
 <p className="placeholder">Les consignes vont ici. Par exemple : le plan d'urgence du chantier passe en premier, l'endroit où les fiches de données de sécurité sont conservées sur le chantier, et ce qu'un travailleur devrait pouvoir dire qu'il ferait après un déversement.</p>
+
+## Créer un résumé d'une page {/* #one-page-summary */}
+
+Une fiche complète est trop dense pour la remettre telle quelle à un travailleur. Utilisez ce formulaire pour en tirer les quelques éléments dont il a besoin pour un produit, en mots simples, puis imprimez le résumé et affichez-le là où le produit est utilisé.
+
+<SdsSummary />
 
 ## Source et crédit
 

@@ -6,6 +6,7 @@ description: The 16 sections of a safety data sheet, and the three a worker need
 
 import PrintButton from '@site/src/components/PrintButton';
 import SdsSections from '@site/src/components/SdsSections';
+import SdsSummary from '@site/src/components/SdsSummary';
 
 # Safety data sheets
 
@@ -24,6 +25,12 @@ Sections 12 to 15 must show their headings, but under Canadian rules the supplie
 Sections 4, 5 and 6 cover first aid, fire and spills for that product.
 
 <p className="placeholder">Guidance goes here. For example: the site's own emergency plan comes first, where the safety data sheets are kept on site, and what a worker should be able to say they would do after a spill.</p>
+
+## Make a one-page summary {/* #one-page-summary */}
+
+A full sheet is too dense to hand to a worker. Use this form to pull out the few things they need for one product, in plain words, then print it and post it where the product is used.
+
+<SdsSummary />
 
 ## Source and credit
 

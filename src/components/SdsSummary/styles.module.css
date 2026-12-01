@@ -1,0 +1,353 @@
+/* One-page SDS summary. Colours come from the site's variables, so light and dark mode both work. */
+.wrap {
+  --sum-amber: var(--fg-pill-border, #f2a900);
+  margin: 1rem 0 1.5rem;
+}
+
+/* ---------- buttons (same look as the other tools) ---------- */
+.btn {
+  min-height: 44px;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  border-color: var(--sum-amber);
+}
+
+.btnMain {
+  background: #242526;
+  border-color: #242526;
+  color: #fff;
+}
+
+[data-theme='dark'] .btnMain {
+  background: #f2a900;
+  border-color: #f2a900;
+  color: #1b1b1d;
+}
+
+/* The form is open: same look as a chosen filter pill */
+.btn[aria-expanded='true'] {
+  background: var(--fg-pill-bg, #fef6e0);
+  border-color: var(--sum-amber);
+}
+
+.btn:focus-visible,
+.sheet:focus-visible {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.btnIcon {
+  width: 1.1em;
+  height: 1.1em;
+  margin-right: 0.45em;
+  vertical-align: -0.15em;
+}
+
+/* ---------- the form ---------- */
+.form {
+  margin-top: 0.75rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+}
+
+.small {
+  margin: 0 0 0.8rem;
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.field {
+  display: block;
+  margin-bottom: 0.9rem;
+  font-size: 0.9rem;
+}
+
+.labelRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+  font-weight: 700;
+}
+
+.opt {
+  font-weight: 400;
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* "Section 2" marker: tells the officer where to look in the sheet */
+.tag {
+  display: inline-block;
+  padding: 0.05rem 0.5rem;
+  border: 1px solid var(--sum-amber);
+  border-radius: 1rem;
+  background: var(--fg-pill-bg, #fef6e0);
+  color: var(--ifm-font-color-base);
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.hint {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.field input,
+.field textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 0.25rem;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: 6px;
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+  font: inherit;
+}
+
+.field input:focus-visible,
+.field textarea:focus-visible,
+.check input:focus-visible {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.field [aria-invalid='true'] {
+  border-color: #c8201e;
+  border-width: 2px;
+}
+
+.error {
+  display: block;
+  margin-top: 0.25rem;
+  color: #b3261e;
+  font-weight: 700;
+}
+
+[data-theme='dark'] .error {
+  color: #ff8a80;
+}
+
+.set {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.1rem;
+  margin: 0 0 0.9rem;
+  padding: 0;
+  border: 0;
+}
+
+.set legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+  width: 100%;
+  margin-bottom: 0.25rem;
+  padding: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.check input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+}
+
+.status {
+  min-height: 1.6rem;
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* ---------- the finished summary ---------- */
+.sheet {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-top: 6px solid var(--sum-amber);
+  border-radius: 8px;
+  background: var(--ifm-background-surface-color);
+}
+
+.kicker {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.sheetTitle {
+  margin: 0.1rem 0 0.5rem;
+  font-size: 1.5rem;
+}
+
+.task {
+  margin: 0 0 0.6rem;
+}
+
+.pictos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0 0 0.7rem;
+}
+
+.block {
+  margin-bottom: 0.6rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-left: 6px solid var(--sum-amber);
+  border-radius: 0 6px 6px 0;
+}
+
+.block h4 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+}
+
+.block ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.block li {
+  margin-bottom: 0.2rem;
+}
+
+.whereLine {
+  margin: 0.7rem 0 0.4rem;
+}
+
+.notice {
+  margin: 0.6rem 0;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+/* ---------- slow open and close ---------- */
+.reveal {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 1fr;
+}
+
+.reveal[hidden] {
+  display: none;
+}
+
+.reveal > div {
+  min-width: 0;
+  min-height: 0;
+}
+
+.revealIn,
+.revealOut,
+.revealIn > div,
+.revealOut > div {
+  overflow: hidden;
+}
+
+.revealIn {
+  animation: sum-open 0.7s ease both;
+}
+
+.revealOut {
+  animation: sum-close 0.7s ease both;
+}
+
+@keyframes sum-open {
+  from {
+    grid-template-rows: 0fr;
+    opacity: 0;
+  }
+  to {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+}
+
+@keyframes sum-close {
+  from {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+  to {
+    grid-template-rows: 0fr;
+    opacity: 0;
+  }
+}
+
+/* ---------- print: a blank copy to fill in by hand ---------- */
+.printOnly {
+  display: none;
+}
+
+.blankLine {
+  margin: 0.5rem 0;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid #555;
+}
+
+.blankBox {
+  min-height: 5.5rem;
+  margin: 0.6rem 0;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #555;
+  break-inside: avoid;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .revealIn,
+  .revealOut {
+    animation: none;
+  }
+}
+
+@media print {
+  .interactive {
+    display: none;
+  }
+  .printOnly {
+    display: block;
+  }
+}

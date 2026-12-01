@@ -1,0 +1,83 @@
+{
+  "sdsSummary.make": {
+    "message": "Créer un résumé d'une page"
+  },
+  "sdsSummary.hide": {
+    "message": "Masquer le formulaire"
+  },
+  "sdsSummary.intro": {
+    "message": "Remplissez ce formulaire avec la fiche de données de sécurité du produit sous les yeux. Chaque champ indique la section à consulter. Votre résumé est conservé dans ce navigateur seulement. Rien n'est envoyé ailleurs."
+  },
+  "sdsSummary.product": {
+    "message": "Nom du produit"
+  },
+  "sdsSummary.task": {
+    "message": "Travail ou tâche où il est utilisé"
+  },
+  "sdsSummary.pictos": {
+    "message": "Pictogrammes sur l'étiquette"
+  },
+  "sdsSummary.hazards": {
+    "message": "Principaux dangers"
+  },
+  "sdsSummary.controls": {
+    "message": "Mesures de contrôle, comme l'EPI"
+  },
+  "sdsSummary.firstAid": {
+    "message": "Premiers soins"
+  },
+  "sdsSummary.spills": {
+    "message": "En cas de déversement"
+  },
+  "sdsSummary.where": {
+    "message": "Où la FDS est conservée sur le chantier"
+  },
+  "sdsSummary.perLine": {
+    "message": "Un par ligne, en mots simples"
+  },
+  "sdsSummary.optional": {
+    "message": "facultatif"
+  },
+  "sdsSummary.build": {
+    "message": "Créer mon résumé"
+  },
+  "sdsSummary.errProduct": {
+    "message": "Ajoutez le nom du produit."
+  },
+  "sdsSummary.errHazards": {
+    "message": "Ajoutez au moins un danger."
+  },
+  "sdsSummary.errControls": {
+    "message": "Ajoutez au moins une mesure de contrôle, comme l'EPI."
+  },
+  "sdsSummary.errFirstAid": {
+    "message": "Ajoutez au moins une étape de premiers soins."
+  },
+  "sdsSummary.title": {
+    "message": "Résumé de la fiche de données de sécurité"
+  },
+  "sdsSummary.usedFor": {
+    "message": "Utilisé pour :"
+  },
+  "sdsSummary.notice": {
+    "message": "Ce résumé ne remplace pas la fiche de données de sécurité."
+  },
+  "sdsSummary.print": {
+    "message": "Imprimer mon résumé"
+  },
+  "sdsSummary.edit": {
+    "message": "Modifier"
+  },
+  "sdsSummary.clear": {
+    "message": "Effacer et recommencer"
+  },
+  "sdsSummary.status.built": {
+    "message": "Résumé prêt :"
+  },
+  "sdsSummary.status.cleared": {
+    "message": "Résumé effacé."
+  },
+  "sdsSummary.section": {
+    "message": "Section {n}"
+  }
+}
