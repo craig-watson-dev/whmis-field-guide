@@ -1,4 +1,13 @@
 {
+  "proof.where.tbtFull": {
+   "message": "Causerie de sécurité (TBT)"
+  },
+  "proof.where.ptiFull": {
+    "message": "Directives avant la tâche (PTI)"
+  },
+  "proof.where.flhaFull": {
+    "message": "Évaluation des dangers sur le terrain (FLHA)"
+  },
   "proof.suits.lowLit": {
     "message": "Faible littératie"
   },
@@ -306,7 +315,7 @@
     "message": "Rien ici pour l'instant. Choisissez « Ajouter à mon plan » sur une carte pour bâtir un plan à imprimer ou à enregistrer en PDF."
   },
   "proof.plan.print": {
-    "message": "Imprimer ou enregistrer en PDF"
+    "message": "Imprimer mon plan"
   },
   "proof.text.hide": {
     "message": "Masquer le texte"

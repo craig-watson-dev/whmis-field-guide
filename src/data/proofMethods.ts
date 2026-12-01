@@ -39,9 +39,9 @@ export const suitsLabels: Record<SuitsKey, string> = {
 export const whereLabels: Record<WhereKey, string> = {
   orientation: translate({id: 'proof.where.orientation', message: "Orientation"}),
   safetyWalk: translate({id: 'proof.where.safetyWalk', message: "Safety walk"}),
-  tbt: translate({id: 'proof.where.tbt', message: "TBT"}),
-  pti: translate({id: 'proof.where.pti', message: "PTI"}),
-  flha: translate({id: 'proof.where.flha', message: "FLHA"}),
+  tbt: translate({id: 'proof.where.tbtFull', message: "Toolbox talk (TBT)"}),
+  pti: translate({id: 'proof.where.ptiFull', message: "Pre-task instruction (PTI)"}),
+  flha: translate({id: 'proof.where.flhaFull', message: "Field level hazard assessment (FLHA)"}),
 };
 
 export const proofMethods: ProofMethod[] = [

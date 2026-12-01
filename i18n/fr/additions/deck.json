@@ -1,0 +1,278 @@
+{
+  "deck.region": {
+    "message": "Cartes de scénarios. Utilisez les flèches gauche et droite pour passer d'une carte à l'autre."
+  },
+  "deck.count": {
+    "message": "Carte {n} de {total}"
+  },
+  "deck.prev": {
+    "message": "Carte précédente"
+  },
+  "deck.next": {
+    "message": "Carte suivante"
+  },
+  "deck.random": {
+    "message": "Tirer une carte au hasard"
+  },
+  "deck.readIt": {
+    "message": "Lisez-la à voix haute à l'équipe."
+  },
+  "deck.flip": {
+    "message": "Retourner pour voir la réponse sécuritaire"
+  },
+  "deck.back": {
+    "message": "Retour au scénario"
+  },
+  "deck.scenario": {
+    "message": "Scénario"
+  },
+  "deck.safe": {
+    "message": "Réponse sécuritaire"
+  },
+  "deck.debrief": {
+    "message": "Retour :"
+  },
+  "deck.where": {
+    "message": "À utiliser pendant :"
+  },
+  "deck.read": {
+    "message": "Lire à voix haute"
+  },
+  "deck.stop": {
+    "message": "Arrêter la lecture"
+  },
+  "deck.yours": {
+    "message": "Votre carte"
+  },
+  "deck.delete": {
+    "message": "Supprimer la carte"
+  },
+  "deck.deleteAsk": {
+    "message": "Supprimer cette carte?"
+  },
+  "deck.deleteYes": {
+    "message": "Oui, la supprimer"
+  },
+  "deck.deleteNo": {
+    "message": "La garder"
+  },
+  "deck.deleted": {
+    "message": "Carte supprimée."
+  },
+  "deck.added": {
+    "message": "Carte ajoutée au jeu :"
+  },
+  "deck.unknown": {
+    "message": "Aucune étiquette ou produit inconnu"
+  },
+  "deck.make": {
+    "message": "Créer votre carte"
+  },
+  "deck.makeHide": {
+    "message": "Masquer le formulaire"
+  },
+  "deck.form.intro": {
+    "message": "Rédigez un scénario sur un produit ou une zone de votre propre chantier. Vos cartes sont conservées dans ce navigateur seulement. Rien n'est envoyé ailleurs."
+  },
+  "deck.form.title": {
+    "message": "Titre de la carte"
+  },
+  "deck.form.scenario": {
+    "message": "Scénario"
+  },
+  "deck.form.steps": {
+    "message": "Réponse sécuritaire (une étape par ligne)"
+  },
+  "deck.form.debrief": {
+    "message": "Question de retour (facultatif)"
+  },
+  "deck.form.pictos": {
+    "message": "Pictogrammes"
+  },
+  "deck.form.where": {
+    "message": "Où l'utiliser"
+  },
+  "deck.form.submit": {
+    "message": "Ajouter la carte au jeu"
+  },
+  "deck.form.errTitle": {
+    "message": "Ajoutez un titre à la carte."
+  },
+  "deck.form.errScenario": {
+    "message": "Rédigez le scénario."
+  },
+  "deck.form.errSteps": {
+    "message": "Ajoutez au moins une étape à la réponse sécuritaire."
+  },
+  "deck.eyeSplash.title": {
+    "message": "Éclaboussure dans l'œil"
+  },
+  "deck.eyeSplash.scenario": {
+    "message": "Vous versez du diluant à peinture dans un pulvérisateur et il vous éclabousse dans l'œil. Que faites-vous, tout de suite?"
+  },
+  "deck.eyeSplash.step1": {
+    "message": "Allez directement au poste de lavage oculaire et commencez à rincer à l'eau. Continuez pendant au moins 15 minutes, ou plus longtemps si la FDS l'indique. Les produits corrosifs demandent souvent plus de temps."
+  },
+  "deck.eyeSplash.step2": {
+    "message": "Gardez les paupières ouvertes. Retirez vos lentilles cornéennes si c'est facile à faire."
+  },
+  "deck.eyeSplash.step3": {
+    "message": "Si le produit a aussi éclaboussé votre visage ou votre corps, utilisez la douche d'urgence."
+  },
+  "deck.eyeSplash.step4": {
+    "message": "Demandez les premiers soins et consultez la section 4 de la FDS du produit."
+  },
+  "deck.eyeSplash.step5": {
+    "message": "Signalez-le à votre contremaître et à l'agent de sécurité."
+  },
+  "deck.eyeSplash.debrief": {
+    "message": "Où se trouve le poste de lavage oculaire le plus proche d'ici?"
+  },
+  "deck.mysteryPail.title": {
+    "message": "Le seau mystère"
+  },
+  "deck.mysteryPail.scenario": {
+    "message": "Vous trouvez un seau de liquide transparent près de la porte du conteneur maritime. Aucune étiquette. Un collègue dit que c'est probablement du déglaçant."
+  },
+  "deck.mysteryPail.step1": {
+    "message": "Ne l'utilisez pas, et ne devinez pas. En cas de doute, traitez-le comme un produit dangereux jusqu'à ce qu'il soit identifié."
+  },
+  "deck.mysteryPail.step2": {
+    "message": "Demandez ce que c'est à la personne qui l'a rempli, et confirmez-le en vérifiant le produit d'origine."
+  },
+  "deck.mysteryPail.step3": {
+    "message": "Une fois identifié, il reçoit une étiquette du lieu de travail : nom du produit, renseignements sur la manutention sécuritaire et renvoi à la FDS."
+  },
+  "deck.mysteryPail.step4": {
+    "message": "Si personne ne le sait, mettez-le de côté et avisez votre superviseur."
+  },
+  "deck.mysteryPail.debrief": {
+    "message": "Quels sont les trois éléments d'une étiquette du lieu de travail?"
+  },
+  "deck.heater.title": {
+    "message": "L'appareil de chauffage dans le conteneur maritime"
+  },
+  "deck.heater.scenario": {
+    "message": "Il fait moins 25. Quelqu'un fait fonctionner un appareil de chauffage au propane dans le conteneur maritime fermé, juste à côté des contenants de solvant."
+  },
+  "deck.heater.step1": {
+    "message": "Il y a deux dangers : un incendie ou une explosion causés par les produits inflammables, et l'accumulation de monoxyde de carbone dans un espace fermé."
+  },
+  "deck.heater.step2": {
+    "message": "Éteignez l'appareil si vous pouvez le faire sans danger, et ouvrez les portes pour aérer."
+  },
+  "deck.heater.step3": {
+    "message": "Si quelqu'un a mal à la tête, des étourdissements ou des nausées, faites sortir tout le monde à l'air frais et demandez les premiers soins. Ce sont des signes possibles d'une intoxication au monoxyde de carbone."
+  },
+  "deck.heater.step4": {
+    "message": "Les appareils de chauffage n'ont pas leur place dans un entreposage fermé. Suivez les règles de votre chantier et avisez votre contremaître pour que ce soit corrigé pour toute l'équipe."
+  },
+  "deck.heater.debrief": {
+    "message": "À part le feu, quel est l'autre danger d'un appareil de chauffage dans un espace fermé?"
+  },
+  "deck.hardener.title": {
+    "message": "Du durcisseur sur le plancher"
+  },
+  "deck.hardener.scenario": {
+    "message": "Un bidon de durcisseur époxy se renverse et le produit se répand sur le plancher de la zone de travail."
+  },
+  "deck.hardener.step1": {
+    "message": "Tenez les autres à distance."
+  },
+  "deck.hardener.step2": {
+    "message": "Mettez l'EPI indiqué à la section 8 de la FDS avant de vous en approcher."
+  },
+  "deck.hardener.step3": {
+    "message": "Nettoyez avec la trousse de déversement, en suivant la section 6 de la FDS."
+  },
+  "deck.hardener.step4": {
+    "message": "Signalez le déversement et regarnissez la trousse."
+  },
+  "deck.hardener.debrief": {
+    "message": "Où est la trousse de déversement pour cette zone, et que contient-elle?"
+  },
+  "deck.noSds.title": {
+    "message": "Pas de FDS sur le chantier"
+  },
+  "deck.noSds.scenario": {
+    "message": "Un sous-traitant apporte un nouveau scellant à béton. Vous vérifiez le cartable et l'application. Aucune FDS."
+  },
+  "deck.noSds.step1": {
+    "message": "N'utilisez pas le produit tant que la FDS n'est pas sur le chantier."
+  },
+  "deck.noSds.step2": {
+    "message": "Demandez au sous-traitant ou à votre superviseur de l'obtenir du fournisseur."
+  },
+  "deck.noSds.step3": {
+    "message": "Ajoutez-la au cartable ou à l'application et dites à l'équipe où elle se trouve."
+  },
+  "deck.noSds.debrief": {
+    "message": "Pourquoi la FDS doit-elle être sur le chantier avant que quelqu'un utilise un produit?"
+  },
+  "deck.tornLabel.title": {
+    "message": "Une étiquette illisible"
+  },
+  "deck.tornLabel.scenario": {
+    "message": "L'étiquette d'un baril est déchirée et décolorée. Vous voyez une partie d'un pictogramme, mais pas le nom du produit."
+  },
+  "deck.tornLabel.step1": {
+    "message": "Ne l'utilisez pas."
+  },
+  "deck.tornLabel.step2": {
+    "message": "Signalez-le à l'agent de sécurité."
+  },
+  "deck.tornLabel.step3": {
+    "message": "Le baril reçoit une nouvelle étiquette du fournisseur ou une étiquette du lieu de travail avant que quelqu'un l'utilise."
+  },
+  "deck.tornLabel.debrief": {
+    "message": "Que feriez-vous si c'était le seul baril et que l'équipe l'attendait?"
+  },
+  "deck.acidSkin.title": {
+    "message": "De l'acide sur la peau"
+  },
+  "deck.acidSkin.scenario": {
+    "message": "Un travailleur qui nettoie du béton reçoit du nettoyant acide sur l'avant-bras. Ça commence à piquer."
+  },
+  "deck.acidSkin.step1": {
+    "message": "Retirez les vêtements ou les gants contaminés."
+  },
+  "deck.acidSkin.step2": {
+    "message": "Rincez la peau tout de suite à grande eau courante. Utilisez la douche d'urgence si une grande surface est touchée."
+  },
+  "deck.acidSkin.step3": {
+    "message": "Continuez de rincer aussi longtemps que l'indique la section 4 de la FDS. Pour les produits corrosifs, c'est souvent 15 minutes ou plus."
+  },
+  "deck.acidSkin.step4": {
+    "message": "Demandez les premiers soins."
+  },
+  "deck.acidSkin.step5": {
+    "message": "Signalez-le, et vérifiez si l'EPI convenait à la tâche."
+  },
+  "deck.acidSkin.debrief": {
+    "message": "Quel EPI la section 8 de la FDS exige-t-elle pour ce nettoyant?"
+  },
+  "deck.dizzy.title": {
+    "message": "Un collègue étourdi"
+  },
+  "deck.dizzy.scenario": {
+    "message": "Votre collègue utilise un solvant dans une pièce exiguë et mal aérée. Il dit qu'il se sent étourdi et malade."
+  },
+  "deck.dizzy.step1": {
+    "message": "Arrêtez le travail."
+  },
+  "deck.dizzy.step2": {
+    "message": "Si la pièce est un espace clos, n'y entrez pas. Appelez les secours formés selon le plan d'espace clos du chantier."
+  },
+  "deck.dizzy.step3": {
+    "message": "Si ce n'est pas un espace clos et que c'est sécuritaire pour vous, aidez-le à sortir à l'air frais. Ne devenez pas une deuxième victime."
+  },
+  "deck.dizzy.step4": {
+    "message": "Demandez les premiers soins et donnez le nom du produit ou la FDS."
+  },
+  "deck.dizzy.step5": {
+    "message": "Corrigez la ventilation avant que quelqu'un y retourne."
+  },
+  "deck.dizzy.debrief": {
+    "message": "Comment sauriez-vous si cette pièce est un espace clos sur notre chantier?"
+  }
+}

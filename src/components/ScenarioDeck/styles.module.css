@@ -1,0 +1,549 @@
+/* Scenario deck. Colours come from the site's variables, so light and dark mode both work. */
+.wrap {
+  --deck-amber: var(--fg-pill-border, #f2a900);
+  margin: 1rem 0 1.5rem;
+  container-type: inline-size;
+}
+
+/* ---------- top bar ---------- */
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.barLeft {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.pager {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-left: auto;
+}
+
+/* The counter is read by screen readers. Sighted users see the dots and "Card 1 of 8" on each card. */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- buttons (same look as Pick your proof) ---------- */
+.btn {
+  min-height: 44px;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--deck-amber);
+}
+
+.btn:disabled {
+  cursor: default;
+  color: var(--ifm-color-emphasis-600);
+  border-color: var(--ifm-color-emphasis-300);
+}
+
+.btnMain {
+  background: #242526;
+  border-color: #242526;
+  color: #fff;
+}
+
+[data-theme='dark'] .btnMain {
+  background: #f2a900;
+  border-color: #f2a900;
+  color: #1b1b1d;
+}
+
+/* On: reading aloud, or the form is open. Same look as a chosen filter pill. */
+.btn[aria-pressed='true'],
+.btn[aria-expanded='true'] {
+  background: var(--fg-pill-bg, #fef6e0);
+  border-color: var(--deck-amber);
+}
+
+.arrow {
+  min-width: 44px;
+  padding: 0;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.link {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ifm-link-color);
+  font: inherit;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.btn:focus-visible,
+.link:focus-visible,
+.scroller:focus-visible,
+.card:focus-visible {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* ---------- the deck ---------- */
+.scroller {
+  --gap: 1rem;
+  position: relative;
+  display: flex;
+  gap: var(--gap);
+  overflow-x: auto;
+  padding: 6px 2px 12px;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 2px;
+  -webkit-overflow-scrolling: touch;
+  /* The browser's own scrollbar is hidden. The dots under the deck take its place. */
+  scrollbar-width: none;
+}
+
+.scroller::-webkit-scrollbar {
+  display: none;
+}
+
+/* ---------- dots: one per card ---------- */
+.dots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 15rem;
+}
+
+.dot {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.dot::before {
+  content: '';
+  box-sizing: border-box;
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  background: var(--ifm-color-emphasis-600);
+  transition: width 0.25s ease;
+}
+
+.dot:hover::before {
+  background: var(--ifm-font-color-base);
+}
+
+.dotOn::before {
+  width: 20px;
+  border: 2px solid var(--ifm-font-color-base);
+  background: var(--deck-amber);
+}
+
+.dot:focus-visible {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: 0;
+  border-radius: 6px;
+}
+
+.card {
+  /* One card on a phone, with the next one peeking in. Two or three where there is room. */
+  flex: 0 0 86%;
+  box-sizing: border-box;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-top: 6px solid var(--ifm-color-emphasis-400);
+  border-radius: 8px;
+  background: var(--ifm-background-surface-color);
+  scroll-snap-align: start;
+}
+
+@container (min-width: 520px) {
+  .card {
+    flex-basis: calc((100% - var(--gap)) / 2);
+  }
+}
+
+@container (min-width: 760px) {
+  .card {
+    flex-basis: calc((100% - 2 * var(--gap)) / 3);
+  }
+}
+
+.card.current {
+  border-top-color: var(--deck-amber);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0 0 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.yours {
+  padding: 0.1rem 0.6rem;
+  border: 1px solid var(--deck-amber);
+  border-radius: 1rem;
+  background: var(--fg-pill-bg, #fef6e0);
+  color: var(--ifm-font-color-base);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.pictos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 0.5rem;
+}
+
+.picto {
+  display: block;
+}
+
+/* No label, or nobody knows what the product is: a dashed diamond with a question mark */
+.unknown {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  color: var(--ifm-color-emphasis-800);
+}
+
+.unknown::before {
+  content: '';
+  position: absolute;
+  inset: 9px;
+  border: 3px dashed var(--ifm-color-emphasis-600);
+  transform: rotate(45deg);
+}
+
+.unknown > span {
+  font-size: 1.4rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.unknownSmall {
+  width: 28px;
+  height: 28px;
+}
+
+.unknownSmall::before {
+  inset: 5px;
+  border-width: 2px;
+}
+
+.unknownSmall > span {
+  font-size: 0.8rem;
+}
+
+.title {
+  margin: 0 0 0.5rem;
+  font-size: 1.3rem;
+}
+
+.face {
+  animation: deck-in 0.25s ease;
+}
+
+@keyframes deck-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.scenario {
+  margin: 0 0 0.6rem;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.where {
+  margin: 0 0 0.6rem;
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.sideLabel {
+  margin: 0 0 0.4rem;
+  font-weight: 800;
+}
+
+.steps {
+  margin: 0 0 0.8rem;
+  padding-left: 1.3rem;
+}
+
+.steps li {
+  margin-bottom: 0.35rem;
+}
+
+.debrief {
+  margin: 0 0 0.8rem;
+  padding: 0.5rem 0.7rem;
+  border-left: 6px solid var(--deck-amber);
+  border-radius: 0 4px 4px 0;
+  background: var(--ifm-color-emphasis-100);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.deleteRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--ifm-color-emphasis-300);
+}
+
+.ask {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.status {
+  min-height: 1.6rem;
+  margin: 0.4rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* ---------- make your own card ---------- */
+.form {
+  margin-bottom: 0.75rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+}
+
+.small {
+  margin: 0 0 0.8rem;
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.field {
+  display: block;
+  margin-bottom: 0.8rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.field input,
+.field textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 0.25rem;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: 6px;
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-weight: 400;
+}
+
+.field input:focus-visible,
+.field textarea:focus-visible,
+.check input:focus-visible {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.field [aria-invalid='true'] {
+  border-color: #c8201e;
+  border-width: 2px;
+}
+
+.error {
+  display: block;
+  margin-top: 0.25rem;
+  color: #b3261e;
+  font-weight: 700;
+}
+
+[data-theme='dark'] .error {
+  color: #ff8a80;
+}
+
+.set {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.1rem;
+  margin: 0 0 0.9rem;
+  padding: 0;
+  border: 0;
+}
+
+.set legend {
+  width: 100%;
+  margin-bottom: 0.25rem;
+  padding: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.check input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+}
+
+.mini {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+}
+
+/* ---------- slow open and close ---------- */
+.reveal {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 1fr;
+}
+
+.reveal[hidden] {
+  display: none;
+}
+
+.reveal > div {
+  min-width: 0;
+  min-height: 0;
+}
+
+.revealIn,
+.revealOut,
+.revealIn > div,
+.revealOut > div {
+  overflow: hidden;
+}
+
+.revealIn {
+  animation: deck-open 0.7s ease both;
+}
+
+.revealOut {
+  animation: deck-close 0.7s ease both;
+}
+
+@keyframes deck-open {
+  from {
+    grid-template-rows: 0fr;
+    opacity: 0;
+  }
+  to {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+}
+
+@keyframes deck-close {
+  from {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+  to {
+    grid-template-rows: 0fr;
+    opacity: 0;
+  }
+}
+
+/* ---------- print ---------- */
+.printOnly {
+  display: none;
+}
+
+.printCard {
+  margin-bottom: 1.25rem;
+  break-inside: avoid;
+}
+
+.printCard h3 {
+  margin-bottom: 0.3rem;
+  font-size: 1.1rem;
+}
+
+.printCard p,
+.printCard ol {
+  margin-bottom: 0.4rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dot::before {
+    transition: none;
+  }
+  .face,
+  .revealIn,
+  .revealOut {
+    animation: none;
+  }
+}
+
+@media print {
+  .interactive {
+    display: none;
+  }
+  .printOnly {
+    display: block;
+  }
+}
