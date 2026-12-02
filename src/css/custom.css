@@ -321,14 +321,42 @@ main [class*='generatedIndexPage']>header h1 {
   display: none;
 }
 
-/* Guide index cards: custom icons and descriptions that wrap */
+/* Tile icons. On a narrow tile the icon sits beside the title, with the description
+   underneath. On a tile with 340px or more of room inside, the title and the description both sit beside
+   the icon, which makes the tile shorter. */
+.theme-doc-card-container {
+  --fg-card-icon: 4.5rem;
+  --fg-card-pad: 2rem; /* the theme's tile padding */
+  container-type: inline-size;
+  position: relative;
+}
+
 .theme-doc-card-icon {
-  flex: 0 0 2.25rem;
-  width: 2.25rem;
-  height: 2.25rem;
-  margin-right: 0.75rem;
+  flex: 0 0 var(--fg-card-icon);
+  width: var(--fg-card-icon);
+  height: var(--fg-card-icon);
+  margin-right: 1rem;
   font-size: 0;
   background: center / contain no-repeat;
+}
+
+@container (min-width: 340px) {
+  .theme-doc-card-icon {
+    position: absolute;
+    top: var(--fg-card-pad);
+    left: var(--fg-card-pad);
+    margin-right: 0;
+  }
+
+  .theme-doc-card-heading,
+  .theme-doc-card-description {
+    margin-left: calc(var(--fg-card-icon) + 1rem);
+  }
+
+  /* A short tile is still as tall as its icon */
+  .theme-doc-card-description {
+    min-height: 2.6rem;
+  }
 }
 
 .theme-doc-card-container[href$='/know-your-learners'] .theme-doc-card-icon {
