@@ -675,6 +675,13 @@ export default function SeaCanHazards(): ReactNode {
     [],
   );
 
+  // Each visit starts with a different game. The page is first drawn with the
+  // original game, so the site PDF (made by an automated browser) keeps that one.
+  useEffect(() => {
+    if (navigator.webdriver) return;
+    setGame((g) => randomGame(g));
+  }, []);
+
   const items = useMemo(() => itemsFor(game), [game]);
   const hazards = items.filter((i) => i.kind === 'hazard');
 
@@ -730,6 +737,8 @@ export default function SeaCanHazards(): ReactNode {
   }
 
   function showAll() {
+    // Answers shown before finishing: no score.
+    if (!allFound) setWrongTaps(null);
     setFound(items.map((i) => i.id));
     setOpen(false);
     setFlash('');
@@ -754,7 +763,6 @@ export default function SeaCanHazards(): ReactNode {
 
   function reset() {
     setFound([]);
-    setWrongTaps(null);
     setOpen(false);
     setFlash('');
   }
@@ -879,26 +887,34 @@ export default function SeaCanHazards(): ReactNode {
           </div>
         </div>
 
-        {wrongTaps !== null && (
-          <div className={styles.score}>
-            <p className={styles.scoreLine}>
-              {translate(
-                {id: 'seacan.score.line', message: "Score: {score} out of {total}"},
-                {score: Math.max(0, hazards.length - wrongTaps), total: hazards.length},
-              )}
-            </p>
-            <p className={styles.scoreText}>
-              {wrongTaps === 0
-                ? t.scoreNone
-                : wrongTaps === 1
-                  ? t.scoreOne
-                  : translate(
-                      {id: 'seacan.score.many', message: "You found all six hazards and tapped {n} things that were done right."},
-                      {n: wrongTaps},
-                    )}
-            </p>
+        {/* When the game is over, the score and the debrief slide open here.
+            The last score stays in place while the box slides shut. */}
+        <div className={`${styles.reveal} ${allFound ? styles.revealOpen : ''}`}>
+          <div className={styles.revealInner}>
+            {wrongTaps !== null && (
+              <div className={styles.score}>
+                <p className={styles.scoreLine}>
+                  {translate(
+                    {id: 'seacan.score.line', message: "Score: {score} out of {total}"},
+                    {score: Math.max(0, hazards.length - wrongTaps), total: hazards.length},
+                  )}
+                </p>
+                <p className={styles.scoreText}>
+                  {wrongTaps === 0
+                    ? t.scoreNone
+                    : wrongTaps === 1
+                      ? t.scoreOne
+                      : translate(
+                          {id: 'seacan.score.many', message: "You found all six hazards and tapped {n} things that were done right."},
+                          {n: wrongTaps},
+                        )}
+                </p>
+              </div>
+            )}
+            <Debrief t={t} />
           </div>
-        )}
+        </div>
+
         <p className={styles.status} role="status" aria-live="polite">
           {status}
         </p>
@@ -981,9 +997,8 @@ export default function SeaCanHazards(): ReactNode {
           </div>
         </div>
 
-        {(allFound || foundItems.length > 0) && (
+        {foundItems.length > 0 && (
           <div className={styles.results}>
-            {allFound && <Debrief t={t} />}
             {foundItems.length > 0 && (
               <div className={styles.foundList}>
                 <p className={styles.foundTitle}>{t.foundList}</p>
