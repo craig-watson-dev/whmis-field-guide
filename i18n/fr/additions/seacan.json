@@ -1,0 +1,644 @@
+{
+  "seacan.acidHigh.hint": {
+    "message": "Regardez ce qui est entreposé le plus haut. Est-ce sa place?"
+  },
+  "seacan.acidHigh.title": {
+    "message": "Produit corrosif entreposé en hauteur"
+  },
+  "seacan.acidHigh.use": {
+    "message": "Jumelez-la à un « Montre-moi » : où mettriez-vous cette cruche, et quel EPI porteriez-vous pour la déplacer?"
+  },
+  "seacan.acidHigh.why": {
+    "message": "Si elle bascule ou fuit quand quelqu'un tend le bras pour la prendre, le produit peut tomber sur son visage et dans ses yeux. Les liquides corrosifs sont plus sûrs sur une tablette basse."
+  },
+  "seacan.acidHigh.wrong": {
+    "message": "Une cruche portant le pictogramme de la corrosion se trouve sur la tablette du haut, au-dessus du niveau des yeux."
+  },
+  "seacan.aerosols.hint": {
+    "message": "Cherchez de la chaleur près de tout ce qui est sous pression."
+  },
+  "seacan.aerosols.title": {
+    "message": "Aérosols à côté de l'appareil de chauffage"
+  },
+  "seacan.aerosols.use": {
+    "message": "Jumelez-les à un « Montre-moi » : quels pictogrammes sur ces contenants avertissent du danger lié à la chaleur?"
+  },
+  "seacan.aerosols.why": {
+    "message": "Les aérosols sont sous pression et la plupart sont inflammables. La chaleur peut les faire éclater."
+  },
+  "seacan.aerosols.wrong": {
+    "message": "Des bombes aérosol sont posées sur le plancher, à côté d'un appareil de chauffage en marche."
+  },
+  "seacan.allFound": {
+    "message": "Les six sont trouvés. C'est un parcours « Qu'est-ce qui cloche ici? » complet."
+  },
+  "seacan.binder.hint": {
+    "message": "Vérifiez si chaque produit a ses documents là où ils devraient être."
+  },
+  "seacan.binder.title": {
+    "message": "Il manque le nouvel époxy dans le cartable de FDS"
+  },
+  "seacan.binder.use": {
+    "message": "Faites une « Course à la FDS » pour le nouveau produit à la prochaine TBT."
+  },
+  "seacan.binder.why": {
+    "message": "Si quelqu'un est exposé, les renseignements sur les premiers soins et l'EPI ne sont pas là où les équipes iront les chercher."
+  },
+  "seacan.binder.wrong": {
+    "message": "Le nouvel époxy du sous-traitant est posé sur le cartable, et sa fiche n'est pas dedans."
+  },
+  "seacan.blocked.hint": {
+    "message": "Trouvez l'équipement d'urgence sur le mur de droite. Pouvez-vous l'atteindre?"
+  },
+  "seacan.blocked.title": {
+    "message": "Poste de lavage oculaire bloqué"
+  },
+  "seacan.blocked.use": {
+    "message": "Demandez à l'équipe : « Où est le poste de lavage oculaire le plus proche, et le chemin pour s'y rendre est-il dégagé? »"
+  },
+  "seacan.blocked.why": {
+    "message": "Une personne qui a un produit chimique dans les yeux voit mal et n'a que quelques secondes pour commencer à rincer. Il lui faut un chemin dégagé jusqu'au poste."
+  },
+  "seacan.blocked.wrong": {
+    "message": "Des boîtes sont empilées devant le poste de lavage oculaire."
+  },
+  "seacan.close": {
+    "message": "Fermer"
+  },
+  "seacan.coffee.hint": {
+    "message": "Quelque chose sur la tablette du haut n'a pas sa place dans une zone d'entreposage de produits chimiques."
+  },
+  "seacan.coffee.title": {
+    "message": "Gobelet de café près des solvants"
+  },
+  "seacan.coffee.use": {
+    "message": "Une bonne amorce pour « Explique à voix haute » : où devraient aller la nourriture et les boissons sur le chantier?"
+  },
+  "seacan.coffee.why": {
+    "message": "Manger et boire près de produits chimiques, c'est risquer d'avaler des résidus."
+  },
+  "seacan.coffee.wrong": {
+    "message": "Une boisson est posée sur la tablette, à côté de contenants marqués des pictogrammes de la flamme et du danger pour la santé."
+  },
+  "seacan.counter": {
+    "message": "dangers trouvés"
+  },
+  "seacan.covered.hint": {
+    "message": "Regardez en haut du mur de droite."
+  },
+  "seacan.covered.title": {
+    "message": "Évent recouvert"
+  },
+  "seacan.covered.use": {
+    "message": "Pendant le retour sur le parcours, demandez : « Pourquoi quelqu'un couvrirait-il un évent en hiver, et quel est le risque? »"
+  },
+  "seacan.covered.why": {
+    "message": "Les vapeurs des produits s'accumulent dans un conteneur maritime fermé. L'évent est là pour les laisser sortir."
+  },
+  "seacan.covered.wrong": {
+    "message": "Du carton a été collé avec du ruban sur l'évent."
+  },
+  "seacan.d.degreaser": {
+    "message": "DÉGRAISSANT"
+  },
+  "seacan.d.eyewash": {
+    "message": "LAVE-YEUX"
+  },
+  "seacan.d.fire": {
+    "message": "FEU"
+  },
+  "seacan.d.handle": {
+    "message": "Portez des gants. Voir la FDS."
+  },
+  "seacan.d.kit": {
+    "message": "DÉVERSEMENT"
+  },
+  "seacan.d.rags": {
+    "message": "CHIFFONS"
+  },
+  "seacan.d.scribble": {
+    "message": "diluant"
+  },
+  "seacan.d.sds": {
+    "message": "FDS"
+  },
+  "seacan.d.waste": {
+    "message": "SOLVANT USÉ"
+  },
+  "seacan.debrief.1": {
+    "message": "Qu'avez-vous vu?"
+  },
+  "seacan.debrief.2": {
+    "message": "Quel est le risque?"
+  },
+  "seacan.debrief.3": {
+    "message": "Que feriez-vous, et qui aviseriez-vous?"
+  },
+  "seacan.debrief.end": {
+    "message": "Limitez-vous à quelques minutes, directement dans la zone de travail. Encadrez ce qui a été manqué, puis revérifiez à votre prochaine tournée de sécurité."
+  },
+  "seacan.debrief.title": {
+    "message": "Faites un retour, comme vous le feriez avec une équipe :"
+  },
+  "seacan.drawing2": {
+    "message": "L'intérieur d'un conteneur maritime d'entreposage : deux tablettes de produits à gauche, un baril et des contenants sur le plancher, et de l'équipement de sécurité sur le mur de droite."
+  },
+  "seacan.drinkBottle.hint": {
+    "message": "Quelque chose sur la tablette du haut ressemble à une boisson, mais n'en est pas une."
+  },
+  "seacan.drinkBottle.title": {
+    "message": "Produit dans une bouteille de boisson"
+  },
+  "seacan.drinkBottle.use": {
+    "message": "Utilisez-la pour un « Explique à voix haute » : que feriez-vous si vous trouviez ceci sur votre chantier?"
+  },
+  "seacan.drinkBottle.why": {
+    "message": "Une bouteille de boisson laisse croire qu'on peut en boire le contenu. Personne ne peut savoir ce qu'elle contient ni quelle FDS s'applique."
+  },
+  "seacan.drinkBottle.wrong": {
+    "message": "Quelqu'un a versé un produit dans une bouteille de boisson gazeuse. Il n'y a pas d'étiquette du lieu de travail."
+  },
+  "seacan.drum.hint": {
+    "message": "Regardez le plancher. Chaque étiquette est-elle complète?"
+  },
+  "seacan.drum.title": {
+    "message": "Étiquette du fournisseur déchirée et illisible"
+  },
+  "seacan.drum.use": {
+    "message": "Demandez à l'équipe : « Que faites-vous quand vous ne pouvez pas lire une étiquette? » (Ne pas l'utiliser; le signaler à l'agent de sécurité.) Faites ensuite une « Chasse aux étiquettes »."
+  },
+  "seacan.drum.why": {
+    "message": "Les travailleurs ne peuvent pas confirmer ce que c'est ni comment le manipuler. Une étiquette illisible doit être remplacée par une étiquette du fournisseur ou une étiquette du lieu de travail avant que quelqu'un utilise le produit."
+  },
+  "seacan.drum.wrong": {
+    "message": "L'étiquette du baril est déchirée : une partie du pictogramme et de la mention d'avertissement a disparu."
+  },
+  "seacan.emptyKit.hint": {
+    "message": "Vérifiez le matériel d'urgence sur la tablette du bas."
+  },
+  "seacan.emptyKit.title": {
+    "message": "Trousse de déversement vide"
+  },
+  "seacan.emptyKit.use": {
+    "message": "Une bonne amorce pour « Explique à voix haute » : qui regarnit la trousse après usage?"
+  },
+  "seacan.emptyKit.why": {
+    "message": "Quand un produit se renverse, c'est la première chose que l'équipe ira chercher. Une trousse vide transforme un petit déversement en un plus gros."
+  },
+  "seacan.emptyKit.wrong": {
+    "message": "Le bac de la trousse de déversement est ouvert et il n'y a rien dedans."
+  },
+  "seacan.found": {
+    "message": "trouvé"
+  },
+  "seacan.foundList": {
+    "message": "Trouvés jusqu'ici"
+  },
+  "seacan.funnel.hint": {
+    "message": "Regardez le plancher. Chaque contenant est-il fermé?"
+  },
+  "seacan.funnel.title": {
+    "message": "Entonnoir laissé dans le baril"
+  },
+  "seacan.funnel.use": {
+    "message": "Pendant le retour sur le parcours, demandez : « Qui s'en est servi en dernier, et qu'aurait-il dû faire? »"
+  },
+  "seacan.funnel.why": {
+    "message": "Un baril ouvert laisse sortir les vapeurs et entrer la saleté, et il se renverse si on l'accroche. Les contenants doivent être fermés quand personne ne s'en sert."
+  },
+  "seacan.funnel.wrong": {
+    "message": "Le baril a été laissé ouvert, avec un entonnoir dedans."
+  },
+  "seacan.gasoline.title": {
+    "message": "Celui-ci est bien fait"
+  },
+  "seacan.gasoline.use": {
+    "message": "Utilisez-le comme bon exemple dans une « Chasse aux étiquettes »."
+  },
+  "seacan.gasoline.why": {
+    "message": "Remarquer ce qui est bien fait compte aussi. Soulignez-le pendant votre tournée."
+  },
+  "seacan.gasoline.wrong": {
+    "message": "Le bidon d'essence porte une étiquette du fournisseur complète : nom du produit, pictogrammes et mention d'avertissement DANGER."
+  },
+  "seacan.heater.hint": {
+    "message": "Cherchez de la chaleur près de tout ce qui porte le pictogramme de la flamme."
+  },
+  "seacan.heater.title": {
+    "message": "Appareil de chauffage au propane près des solvants"
+  },
+  "seacan.heater.use": {
+    "message": "Jumelez-le à un « Montre-moi » : quel pictogramme avertit de ce danger, et où l'appareil de chauffage devrait-il aller?"
+  },
+  "seacan.heater.why": {
+    "message": "Une source d'inflammation aussi près de produits inflammables présente un risque d'incendie et d'explosion. Dans un espace fermé, il y a aussi un risque d'intoxication au monoxyde de carbone."
+  },
+  "seacan.heater.wrong": {
+    "message": "Un appareil de chauffage en marche se trouve à côté de contenants portant le pictogramme de la flamme."
+  },
+  "seacan.hint": {
+    "message": "Besoin d'un indice?"
+  },
+  "seacan.hintLabel": {
+    "message": "Indice :"
+  },
+  "seacan.jug.hint": {
+    "message": "Cherchez un contenant qui ne porte absolument rien."
+  },
+  "seacan.jug.title": {
+    "message": "Cruche sans étiquette"
+  },
+  "seacan.jug.use": {
+    "message": "Utilisez-la pour une « Vérification par photo » : le travailleur prépare une étiquette du lieu de travail pour la cruche et vous la montre."
+  },
+  "seacan.jug.why": {
+    "message": "Personne ne peut savoir ce qu'elle contient, comment la manipuler ni quelle FDS s'applique."
+  },
+  "seacan.jug.wrong": {
+    "message": "Quelqu'un a transvasé un produit dans une cruche ordinaire, sans étiquette du lieu de travail."
+  },
+  "seacan.key": {
+    "message": "Légende des pictogrammes"
+  },
+  "seacan.kind.hazard": {
+    "message": "Danger"
+  },
+  "seacan.kind.right": {
+    "message": "Bien fait"
+  },
+  "seacan.label.right": {
+    "message": "Ce qui est bien fait"
+  },
+  "seacan.label.use": {
+    "message": "À utiliser avec votre équipe"
+  },
+  "seacan.label.why": {
+    "message": "Pourquoi c'est important"
+  },
+  "seacan.label.wrong": {
+    "message": "Ce qui cloche"
+  },
+  "seacan.leak.hint": {
+    "message": "Cherchez quelque chose qui dégoutte sur la tablette du bas."
+  },
+  "seacan.leak.title": {
+    "message": "Contenant qui fuit"
+  },
+  "seacan.leak.use": {
+    "message": "Utilisez-le pour une « Course à la FDS » : trouvez la section 6 et dites comment nettoyer ceci."
+  },
+  "seacan.leak.why": {
+    "message": "Une fuite répand un liquide et des vapeurs inflammables, et quelqu'un finira par y mettre la main. Il faut s'occuper du contenant et nettoyer le déversement."
+  },
+  "seacan.leak.wrong": {
+    "message": "Du diluant à peinture s'écoule du contenant et s'est accumulé sur la tablette."
+  },
+  "seacan.lens": {
+    "message": "Loupe"
+  },
+  "seacan.loose.hint": {
+    "message": "Quelque chose de haut près du mur de droite pourrait tomber."
+  },
+  "seacan.loose.title": {
+    "message": "Bouteille de gaz non attachée"
+  },
+  "seacan.loose.use": {
+    "message": "Jumelez-la à un « Montre-moi » : comment cette bouteille devrait-elle être entreposée?"
+  },
+  "seacan.loose.why": {
+    "message": "Si elle tombe et que le robinet se brise, la bouteille peut partir comme une fusée. Les bouteilles s'entreposent debout, attachées, avec leur capuchon."
+  },
+  "seacan.loose.wrong": {
+    "message": "Une bouteille de gaz est debout sans appui, sans chaîne ni capuchon sur le robinet."
+  },
+  "seacan.lunch.hint": {
+    "message": "Quelque chose sur la tablette du haut a sa place dans la salle à manger."
+  },
+  "seacan.lunch.title": {
+    "message": "Un dîner dans la zone d'entreposage"
+  },
+  "seacan.lunch.use": {
+    "message": "Une bonne amorce pour « Explique à voix haute » : où est l'endroit propre pour manger sur ce chantier?"
+  },
+  "seacan.lunch.why": {
+    "message": "La nourriture et les boissons gardées avec des produits chimiques peuvent ramasser des résidus provenant des mains, des tablettes et des déversements."
+  },
+  "seacan.lunch.wrong": {
+    "message": "Une boîte à lunch et une bouteille d'eau sont posées sur la tablette, à côté des contenants de solvant."
+  },
+  "seacan.newGame": {
+    "message": "Nouvelle partie"
+  },
+  "seacan.newGame.status": {
+    "message": "Nouvelle partie. Six problèmes différents à trouver."
+  },
+  "seacan.noExtinguisher.hint": {
+    "message": "Une affiche sur le mur de droite indique quelque chose qui n'y est pas."
+  },
+  "seacan.noExtinguisher.title": {
+    "message": "Extincteur manquant"
+  },
+  "seacan.noExtinguisher.use": {
+    "message": "À votre prochaine tournée de sécurité, vérifiez chaque support, et ajoutez tout extincteur manquant à votre liste de revérifications."
+  },
+  "seacan.noExtinguisher.why": {
+    "message": "Ce conteneur maritime contient des produits inflammables. Si un incendie se déclare, l'extincteur doit être là où l'affiche l'indique."
+  },
+  "seacan.noExtinguisher.wrong": {
+    "message": "Le support sous l'affiche de l'extincteur est vide."
+  },
+  "seacan.oneLanguage.hint": {
+    "message": "Comparez les étiquettes de la tablette du haut. L'une d'elles a moins de mots que les autres."
+  },
+  "seacan.oneLanguage.title": {
+    "message": "Étiquette du fournisseur dans une seule langue"
+  },
+  "seacan.oneLanguage.use": {
+    "message": "Ajoutez-la à une « Chasse aux étiquettes » : l'équipe peut-elle repérer ce qui manque?"
+  },
+  "seacan.oneLanguage.why": {
+    "message": "Au Canada, une étiquette du fournisseur doit être en français et en anglais. Un travailleur qui lit mieux une langue que l'autre perd les renseignements sur les dangers."
+  },
+  "seacan.oneLanguage.wrong": {
+    "message": "L'étiquette de ce contenant est en anglais seulement. Toutes les autres étiquettes du fournisseur ici sont en français et en anglais."
+  },
+  "seacan.openCan.hint": {
+    "message": "Cherchez de la vapeur qui monte de la tablette du bas."
+  },
+  "seacan.openCan.title": {
+    "message": "Contenant ouvert, sans couvercle"
+  },
+  "seacan.openCan.use": {
+    "message": "Pendant le retour sur le parcours, demandez : « Quel est le risque dans un espace fermé comme celui-ci? »"
+  },
+  "seacan.openCan.why": {
+    "message": "Les vapeurs inflammables s'accumulent dans un conteneur maritime fermé, et un contenant ouvert se renverse facilement."
+  },
+  "seacan.openCan.wrong": {
+    "message": "Le diluant à peinture est laissé ouvert sur la tablette."
+  },
+  "seacan.oxidizer.hint": {
+    "message": "Deux contenants de la tablette du bas portent des pictogrammes de feu différents. Devraient-ils être ensemble?"
+  },
+  "seacan.oxidizer.title": {
+    "message": "Comburant à côté de l'essence"
+  },
+  "seacan.oxidizer.use": {
+    "message": "Jumelez-le à une « Chasse aux étiquettes » : quels sont les deux pictogrammes qui ne devraient pas être voisins?"
+  },
+  "seacan.oxidizer.why": {
+    "message": "Les comburants peuvent faciliter le départ d'un incendie et le rendre plus intense. Ils doivent être gardés loin des produits inflammables."
+  },
+  "seacan.oxidizer.wrong": {
+    "message": "Un contenant portant le pictogramme de la flamme sur un cercle est entreposé juste à côté de l'essence."
+  },
+  "seacan.paintedOver.hint": {
+    "message": "Quelque chose a coulé sur l'étiquette d'un contenant de la tablette du haut."
+  },
+  "seacan.paintedOver.title": {
+    "message": "Étiquette couverte de peinture"
+  },
+  "seacan.paintedOver.use": {
+    "message": "Demandez à l'équipe : « Que faites-vous quand vous ne pouvez pas lire une étiquette? »"
+  },
+  "seacan.paintedOver.why": {
+    "message": "Une étiquette illisible équivaut à aucune étiquette. Elle doit être nettoyée ou remplacée avant que quelqu'un utilise le produit."
+  },
+  "seacan.paintedOver.wrong": {
+    "message": "De la peinture a coulé sur le contenant et couvre presque toute l'étiquette."
+  },
+  "seacan.place.acid": {
+    "message": "Cruche de nettoyant acide"
+  },
+  "seacan.place.binder": {
+    "message": "Cartable rouge de FDS, tablette du haut, à droite"
+  },
+  "seacan.place.cleaner": {
+    "message": "Contenant de nettoyant, tablette du haut, au milieu"
+  },
+  "seacan.place.cupSpot": {
+    "message": "Tablette du haut, à côté des contenants de solvant"
+  },
+  "seacan.place.cylinder": {
+    "message": "Bouteille de gaz, mur de droite"
+  },
+  "seacan.place.drum": {
+    "message": "Baril vert, plancher, à gauche"
+  },
+  "seacan.place.extinguisher": {
+    "message": "Support d'extincteur, mur de droite"
+  },
+  "seacan.place.eyewash": {
+    "message": "Poste de lavage oculaire, mur de droite"
+  },
+  "seacan.place.floor": {
+    "message": "Plancher, à droite des tablettes"
+  },
+  "seacan.place.gasoline": {
+    "message": "Bidon d'essence rouge, tablette du bas"
+  },
+  "seacan.place.heater": {
+    "message": "Plancher, à côté des contenants"
+  },
+  "seacan.place.jug": {
+    "message": "Contenant, tablette du haut, à l'extrême gauche"
+  },
+  "seacan.place.pail": {
+    "message": "Seau, tablette du bas, à droite"
+  },
+  "seacan.place.rags": {
+    "message": "Chiffons, plancher, au milieu"
+  },
+  "seacan.place.spillKit": {
+    "message": "Trousse de déversement, tablette du bas"
+  },
+  "seacan.place.thinner": {
+    "message": "Contenant de diluant à peinture, tablette du bas, à gauche"
+  },
+  "seacan.place.vent": {
+    "message": "Évent, mur de droite, en haut"
+  },
+  "seacan.puddle.hint": {
+    "message": "Regardez le plancher du côté droit."
+  },
+  "seacan.puddle.title": {
+    "message": "Déversement laissé sur le plancher"
+  },
+  "seacan.puddle.use": {
+    "message": "Utilisez-la pour un « Explique à voix haute » : vous trouvez ceci au début de votre quart. Que faites-vous en premier?"
+  },
+  "seacan.puddle.why": {
+    "message": "Personne ne sait ce que c'est, les bottes en transportent partout, et on peut y glisser."
+  },
+  "seacan.puddle.wrong": {
+    "message": "Il y a une flaque sur le plancher, et quelqu'un a déjà marché dedans."
+  },
+  "seacan.ragPile.hint": {
+    "message": "Cherchez sur le plancher quelque chose qui devrait être dans un bac fermé."
+  },
+  "seacan.ragPile.title": {
+    "message": "Chiffons imbibés de solvant en tas"
+  },
+  "seacan.ragPile.use": {
+    "message": "Une bonne amorce pour « Explique à voix haute » : où vont les chiffons usés à la fin de la tâche?"
+  },
+  "seacan.ragPile.why": {
+    "message": "Les chiffons imbibés dégagent des vapeurs inflammables, et certains produits peuvent faire chauffer un tas de chiffons jusqu'à ce qu'il s'enflamme de lui-même. Leur place est dans un contenant de métal fermé."
+  },
+  "seacan.ragPile.wrong": {
+    "message": "Des chiffons usés imbibés de solvant sont empilés sur le plancher."
+  },
+  "seacan.restart": {
+    "message": "Recommencer"
+  },
+  "seacan.right.acid": {
+    "message": "La cruche de produit corrosif est sur la tablette du bas, sous le niveau des yeux."
+  },
+  "seacan.right.binder": {
+    "message": "Le cartable de FDS est à la portée de l'équipe, et rien n'est empilé dessus."
+  },
+  "seacan.right.cleaner": {
+    "message": "Le contenant porte une étiquette du fournisseur complète, en français et en anglais."
+  },
+  "seacan.right.cylinder": {
+    "message": "La bouteille de gaz est debout, enchaînée et munie de son capuchon."
+  },
+  "seacan.right.drum": {
+    "message": "Le baril est fermé et son étiquette est intacte."
+  },
+  "seacan.right.extinguisher": {
+    "message": "L'extincteur est sur son support, sous son affiche."
+  },
+  "seacan.right.eyewash": {
+    "message": "Le poste de lavage oculaire est dégagé et facile d'accès."
+  },
+  "seacan.right.jug": {
+    "message": "La cruche porte une étiquette du lieu de travail : nom du produit, renseignements sur la manutention sécuritaire et renvoi à la FDS."
+  },
+  "seacan.right.pail": {
+    "message": "Le seau de déchets a un couvercle et une étiquette du lieu de travail."
+  },
+  "seacan.right.rags": {
+    "message": "Les chiffons usés sont dans un contenant de métal fermé."
+  },
+  "seacan.right.spillKit": {
+    "message": "La trousse de déversement est fermée, étiquetée et garnie."
+  },
+  "seacan.right.thinner": {
+    "message": "Le contenant de diluant à peinture est fermé et porte son étiquette complète."
+  },
+  "seacan.right.vent": {
+    "message": "L'évent est ouvert et dégagé."
+  },
+  "seacan.score.line": {
+    "message": "Pointage : {score} sur {total}"
+  },
+  "seacan.score.many": {
+    "message": "Vous avez trouvé les six dangers et touché {n} choses qui étaient bien faites."
+  },
+  "seacan.score.none": {
+    "message": "Vous avez trouvé les six dangers sans toucher à ce qui était bien fait."
+  },
+  "seacan.score.one": {
+    "message": "Vous avez trouvé les six dangers et touché 1 chose qui était bien faite."
+  },
+  "seacan.scribble.hint": {
+    "message": "Une étiquette sur la tablette du haut est écrite à la main. Est-elle complète?"
+  },
+  "seacan.scribble.title": {
+    "message": "Étiquette du lieu de travail qui ne porte qu'un nom"
+  },
+  "seacan.scribble.use": {
+    "message": "Utilisez-la pour une « Vérification par photo » : le travailleur corrige l'étiquette et vous la montre."
+  },
+  "seacan.scribble.why": {
+    "message": "Une étiquette du lieu de travail doit indiquer le nom du produit, des renseignements sur la manutention sécuritaire et un renvoi à la FDS. Un nom seul ne dit à personne comment manipuler le produit."
+  },
+  "seacan.scribble.wrong": {
+    "message": "Un bout de ruban sur le contenant porte un seul mot écrit à la main, et rien d'autre."
+  },
+  "seacan.showAll": {
+    "message": "Tout afficher"
+  },
+  "seacan.start.text": {
+    "message": "Regardez comme le ferait un agent de sécurité pendant une tournée : les étiquettes, les contenants, l'entreposage et ce qui se trouve près de quoi. Touchez un pictogramme dans la légende pour voir ce qu'il signifie."
+  },
+  "seacan.tag.acid": {
+    "message": "Nettoyant acide"
+  },
+  "seacan.tag.aerosols": {
+    "message": "Aérosols"
+  },
+  "seacan.tag.binder": {
+    "message": "Cartable de FDS"
+  },
+  "seacan.tag.bottle": {
+    "message": "Bouteille"
+  },
+  "seacan.tag.cleaner": {
+    "message": "Nettoyant"
+  },
+  "seacan.tag.coffee": {
+    "message": "Café"
+  },
+  "seacan.tag.cylinder": {
+    "message": "Bouteille de gaz"
+  },
+  "seacan.tag.drum": {
+    "message": "Baril"
+  },
+  "seacan.tag.extinguisher": {
+    "message": "Extincteur"
+  },
+  "seacan.tag.eyewash": {
+    "message": "Lavage oculaire"
+  },
+  "seacan.tag.gasoline": {
+    "message": "Essence"
+  },
+  "seacan.tag.heater": {
+    "message": "Chauffage"
+  },
+  "seacan.tag.jug": {
+    "message": "Cruche"
+  },
+  "seacan.tag.kit": {
+    "message": "Trousse de déversement"
+  },
+  "seacan.tag.lunch": {
+    "message": "Dîner"
+  },
+  "seacan.tag.oxidizer": {
+    "message": "Comburant"
+  },
+  "seacan.tag.pail": {
+    "message": "Seau"
+  },
+  "seacan.tag.rags": {
+    "message": "Chiffons"
+  },
+  "seacan.tag.solvent": {
+    "message": "Solvant"
+  },
+  "seacan.tag.thinner": {
+    "message": "Diluant à peinture"
+  },
+  "seacan.tag.vent": {
+    "message": "Évent"
+  },
+  "seacan.wastePail.hint": {
+    "message": "Quelque chose sur la tablette du bas est ouvert et contient un liquide que personne n'a nommé."
+  },
+  "seacan.wastePail.title": {
+    "message": "Seau de déchets sans étiquette"
+  },
+  "seacan.wastePail.use": {
+    "message": "Utilisez-le pour une « Vérification par photo » : le travailleur étiquette le seau et vous le montre."
+  },
+  "seacan.wastePail.why": {
+    "message": "Un déchet reste un produit dangereux. Personne ne peut savoir ce qu'on y a versé, comment le manipuler ni comment s'en débarrasser."
+  },
+  "seacan.wastePail.wrong": {
+    "message": "Un seau ouvert de déchets liquides mélangés n'a ni étiquette ni couvercle."
+  }
+}

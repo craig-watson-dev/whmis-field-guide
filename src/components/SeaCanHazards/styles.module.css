@@ -1,0 +1,613 @@
+/* Spot the hazards in the sea can. The drawing keeps its own colours. The controls use the site's. */
+.wrap {
+  --seacan-amber: var(--fg-pill-border, #f2a900);
+  /* Slide open and shut, and the fade when the contents change */
+  --seacan-speed: 0.7s;
+  --seacan-swap: 0.45s;
+  margin: 1rem 0 1.5rem;
+}
+
+/* ---------- the drawing ---------- */
+.frame {
+  overflow: hidden;
+  border: 3px solid #141516;
+  border-radius: 10px;
+  background: #242526;
+}
+
+[data-theme='dark'] .frame {
+  border-color: #52555a;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  /* The same pointer everywhere, so it does not change over the answers */
+  cursor: pointer;
+}
+
+.labelName {
+  font: 700 4.6px Arial, Helvetica, sans-serif;
+  fill: #1b1b1d;
+}
+
+.labelFine {
+  font: 400 3.4px Arial, Helvetica, sans-serif;
+  fill: #1b1b1d;
+}
+
+.labelSignal {
+  font: 800 5.2px Arial, Helvetica, sans-serif;
+  fill: #c8201e;
+}
+
+.scribble {
+  font: italic 700 8px 'Comic Sans MS', 'Segoe Print', cursive;
+  fill: #1f3a5f;
+}
+
+.tagText {
+  font: 700 8.6px Arial, Helvetica, sans-serif;
+  fill: #1b1b1d;
+}
+
+.binderText {
+  font: 800 11px Arial, Helvetica, sans-serif;
+  fill: #1b1b1d;
+}
+
+.tornText {
+  font: 800 9px Arial, Helvetica, sans-serif;
+  fill: #c8201e;
+}
+
+.kitText {
+  font: 800 7.5px Arial, Helvetica, sans-serif;
+  fill: #1b1b1d;
+}
+
+.signText {
+  font: 800 7px Arial, Helvetica, sans-serif;
+  fill: #fff;
+}
+
+/* ---------- magnifier: follows the mouse and enlarges what is under it ---------- */
+.lens {
+  pointer-events: none;
+}
+
+.lensRim {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 4;
+  filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.9));
+}
+
+/* The magnifier needs a mouse, so its button is hidden where there is none */
+@media (hover: none) {
+  .lensBtn {
+    display: none;
+  }
+}
+
+/* ---------- places to tap ---------- */
+.spot {
+  outline: none;
+}
+
+.hit {
+  fill: transparent;
+}
+
+.ring {
+  fill: none;
+  stroke: #ffd23f;
+  stroke-width: 4;
+  stroke-dasharray: 9 7;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* No ring on hover: that would give the answer away. Keyboard focus still shows one. */
+.spot:focus-visible .ring {
+  opacity: 1;
+  stroke: #fff;
+  stroke-width: 5;
+}
+
+.spotFound .ring {
+  opacity: 1;
+  stroke-dasharray: none;
+}
+
+.spotFound.spotRight .ring {
+  stroke: #49c774;
+}
+
+.spotOn .ring {
+  stroke-width: 6;
+}
+
+.spotFlash .ring {
+  opacity: 1;
+  animation: seacan-flash 0.8s ease-in-out 4;
+}
+
+@keyframes seacan-flash {
+  50% {
+    opacity: 0.15;
+  }
+}
+
+.badge circle {
+  fill: #ffd23f;
+  stroke: #1b1b1d;
+  stroke-width: 1.5;
+}
+
+.badge text {
+  font: 800 13px Arial, Helvetica, sans-serif;
+  fill: #1b1b1d;
+}
+
+.spotRight .badge circle {
+  fill: #1a7f37;
+}
+
+.spotRight .badge text {
+  fill: #fff;
+}
+
+/* ---------- controls ---------- */
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  margin-top: 0.75rem;
+}
+
+.progress {
+  flex: 1 1 14rem;
+  min-width: 0;
+}
+
+.counter {
+  margin: 0 0 0.3rem;
+  font-weight: 700;
+}
+
+.number {
+  display: inline-block;
+  padding: 0 0.4em;
+  border-radius: 6px;
+  background: #242526;
+  color: #ffbe2e;
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.track {
+  height: 10px;
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.track span {
+  display: block;
+  height: 100%;
+  background: var(--seacan-amber);
+  transition: width 0.4s ease;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.btn {
+  min-height: 44px;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--seacan-amber);
+}
+
+.btnMain {
+  background: #242526;
+  border-color: #242526;
+  color: #fff;
+}
+
+[data-theme='dark'] .btnMain {
+  background: #f2a900;
+  border-color: #f2a900;
+  color: #1b1b1d;
+}
+
+.btn[aria-pressed='true'] {
+  background: var(--fg-pill-bg, #fef6e0);
+  border-color: var(--seacan-amber);
+}
+
+.btn:disabled,
+[data-theme='dark'] .btn:disabled {
+  cursor: default;
+  background: transparent;
+  color: var(--ifm-color-emphasis-600);
+  border-color: var(--ifm-color-emphasis-300);
+}
+
+.btn:focus-visible,
+.keyBtn:focus-visible,
+.close:focus-visible,
+.link:focus-visible,
+.panel:focus-visible {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.status {
+  min-height: 1.6rem;
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* ---------- pictogram key ---------- */
+.key {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.25rem;
+}
+
+.keyTitle {
+  margin-right: 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.keyBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0.3rem;
+  border: 1px solid var(--ifm-color-emphasis-400);
+  border-radius: var(--fg-pill-radius, 1.5rem);
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.keyBtn:hover {
+  border-color: var(--seacan-amber);
+}
+
+.keyBtn[aria-expanded='true'] {
+  background: var(--fg-pill-bg, #fef6e0);
+  border-color: var(--seacan-amber);
+}
+
+.keyBtn img {
+  background: #fff;
+  border-radius: 4px;
+}
+
+/* ---------- details box under the key ---------- */
+/* Shut it has no height. Open it grows to fit, slowly. */
+.reveal {
+  display: grid;
+  grid-template-rows: 0fr;
+  grid-template-columns: minmax(0, 1fr);
+  visibility: hidden;
+  transition:
+    grid-template-rows var(--seacan-speed) ease-in-out,
+    visibility 0s linear var(--seacan-speed);
+}
+
+.revealOpen {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition: grid-template-rows var(--seacan-speed) ease-in-out;
+}
+
+.revealInner {
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.panel {
+  position: relative;
+  margin-top: 0.75rem;
+  padding: 1rem 3rem 1rem 1.1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-top: 6px solid var(--seacan-amber);
+  border-radius: 8px;
+  background: var(--ifm-background-surface-color);
+}
+
+/* Every set of details sits in the same grid cell, so the box is always as
+   tall as the longest one. Only the selected one shows. */
+.stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.detail {
+  grid-area: 1 / 1;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.detailOn {
+  visibility: visible;
+  opacity: 1;
+  animation: seacan-in var(--seacan-swap) ease both;
+}
+
+@keyframes seacan-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.close {
+  position: absolute;
+  top: 0.3rem;
+  right: 0.3rem;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.close:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.keyDetail {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  margin-top: 0.3rem;
+}
+
+.keyDetail img {
+  flex: none;
+  background: #fff;
+  border-radius: 6px;
+}
+
+.results {
+  margin-top: 0.75rem;
+}
+
+/* Final score: dark plate with the amber number, like the counter */
+.score {
+  margin: 0.6rem 0 0.2rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 8px;
+  background: #242526;
+  color: #fff;
+}
+
+.scoreLine {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #f2a900;
+}
+
+.scoreText {
+  margin: 0.15rem 0 0;
+}
+
+.found {
+  padding-left: 0.85rem;
+  border-left: 6px solid var(--seacan-amber);
+}
+
+.foundRight {
+  border-left-color: #1a7f37;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.panelTitle {
+  margin: 0.1rem 0 0.5rem;
+  font-size: 1.3rem;
+}
+
+.startText {
+  margin: 0 0 0.6rem;
+}
+
+.keyMeaning {
+  margin: 0;
+}
+
+.details {
+  margin: 0;
+}
+
+.details > div {
+  padding: 0.2rem 0;
+}
+
+.details dt {
+  font-weight: 700;
+}
+
+.details dd {
+  margin: 0;
+}
+
+.debrief {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-top: 6px solid var(--seacan-amber);
+  border-radius: 8px;
+  background: var(--ifm-background-surface-color);
+}
+
+.debrief p,
+.debrief ol {
+  margin-bottom: 0.4rem;
+}
+
+.debrief > :last-child {
+  margin-bottom: 0;
+}
+
+.foundList {
+  margin-top: 0.6rem;
+}
+
+.foundTitle {
+  margin: 0 0 0.2rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.foundList ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ifm-link-color);
+  font: inherit;
+  font-size: 0.9rem;
+  text-align: left;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.link[aria-current='true'] {
+  font-weight: 700;
+}
+
+.markHazard,
+.markRight {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 1.3rem;
+  height: 1.3rem;
+  border-radius: 50%;
+  background: #ffd23f;
+  color: #1b1b1d;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.markRight {
+  background: #1a7f37;
+  color: #fff;
+}
+
+/* ---------- print ---------- */
+.printOnly {
+  display: none;
+}
+
+.printItem {
+  margin-bottom: 1rem;
+  break-inside: avoid;
+}
+
+.printItem h3 {
+  margin-bottom: 0.1rem;
+  font-size: 1.05rem;
+}
+
+.printSpot {
+  margin-bottom: 0.2rem;
+  font-style: italic;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .revealOpen {
+    transition: none;
+  }
+  .detailOn {
+    animation: none;
+  }
+  .spotFlash .ring {
+    animation: none;
+  }
+  .track span {
+    transition: none;
+  }
+}
+
+@media print {
+  .interactive {
+    display: none;
+  }
+  .printOnly {
+    display: block;
+    margin-top: 1rem;
+  }
+  .frame {
+    overflow: visible;
+    break-inside: avoid;
+  }
+  .lens {
+    display: none;
+  }
+  /* The printed drawing is the answer key: every ring shows. */
+  .ring {
+    opacity: 1;
+    stroke-dasharray: none;
+  }
+}

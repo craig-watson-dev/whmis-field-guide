@@ -308,6 +308,10 @@ main [class*='generatedIndexPage']>header h1 {
   background-image: url('/img/icons/certificate.svg');
 }
 
+.theme-doc-card-container[href$='/sea-can'] .theme-doc-card-icon {
+  background-image: url('/img/icons/seacan.svg');
+}
+
 .theme-doc-card-container[href$='/what-changed'] .theme-doc-card-icon {
   background-image: url('/img/icons/recheck.svg');
 }
