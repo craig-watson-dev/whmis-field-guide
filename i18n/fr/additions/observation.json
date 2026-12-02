@@ -1,0 +1,86 @@
+{
+  "observation.title": {
+    "message": "Fiche d'observation SIMDUT"
+  },
+  "observation.worker": {
+    "message": "Travailleur"
+  },
+  "observation.date": {
+    "message": "Date"
+  },
+  "observation.product": {
+    "message": "Produit ou tâche observé"
+  },
+  "observation.observer": {
+    "message": "Observé par"
+  },
+  "observation.step": {
+    "message": "Étape"
+  },
+  "observation.look": {
+    "message": "À observer :"
+  },
+  "observation.notes": {
+    "message": "Notes"
+  },
+  "observation.outcome.alone": {
+    "message": "L'a fait sans aide"
+  },
+  "observation.outcome.prompt": {
+    "message": "L'a fait avec un rappel"
+  },
+  "observation.outcome.notYet": {
+    "message": "Pas encore"
+  },
+  "observation.notMarked": {
+    "message": "Non coché"
+  },
+  "observation.tally": {
+    "message": "Bilan"
+  },
+  "observation.clear": {
+    "message": "Effacer la fiche"
+  },
+  "observation.observerSign": {
+    "message": "Signature de l'observateur"
+  },
+  "observation.workerSign": {
+    "message": "Signature du travailleur"
+  },
+  "observation.note": {
+    "message": "Fiche d'une observation sur le chantier, conservée par l'employeur. Elle n'est ni délivrée ni approuvée par un organisme gouvernemental."
+  },
+  "observation.pair": {
+    "message": "{label} : {value}"
+  },
+  "observation.smart1.name": {
+    "message": "Source de l'information"
+  },
+  "observation.smart2.name": {
+    "message": "Mettre en lien le produit et son information"
+  },
+  "observation.smart3.name": {
+    "message": "Analyser les dangers de la tâche"
+  },
+  "observation.smart4.name": {
+    "message": "Réduire les dangers"
+  },
+  "observation.smart5.name": {
+    "message": "Trancher et agir"
+  },
+  "observation.smart1.look": {
+    "message": "Le travailleur trouve l'étiquette du produit et la fiche de données de sécurité correspondante."
+  },
+  "observation.smart2.look": {
+    "message": "Le travailleur vérifie que l'étiquette et la fiche de données de sécurité correspondent au contenant qu'il a en main."
+  },
+  "observation.smart3.look": {
+    "message": "Le travailleur nomme ce qui pourrait le blesser ou blesser d'autres personnes pendant la tâche, et dit pourquoi c'est important."
+  },
+  "observation.smart4.look": {
+    "message": "Le travailleur met en place ou vérifie les mesures de contrôle requises, comme l'EPI, la ventilation ou l'entreposage sécuritaire, avant de commencer."
+  },
+  "observation.smart5.look": {
+    "message": "Le travailleur poursuit la tâche en sécurité, ou s'arrête et le signale quand quelque chose manque, n'est pas clair ou est dangereux."
+  }
+}

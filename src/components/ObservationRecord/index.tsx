@@ -1,5 +1,6 @@
 import React, {useId, useState, type ReactNode} from 'react';
 import {translate} from '@docusaurus/Translate';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import {memoryWord, observationSteps} from '@site/src/data/observation';
 import styles from './styles.module.css';
 
@@ -17,6 +18,7 @@ const OUTCOMES: Outcome[] = ['alone', 'prompt', 'notYet'];
 
 export default function ObservationRecord(): ReactNode {
   const formId = useId();
+  const base = useBaseUrl('/');
   const [marks, setMarks] = useState<Record<string, Outcome>>({});
   const [date, setDate] = useState('');
 
@@ -119,9 +121,9 @@ export default function ObservationRecord(): ReactNode {
       <ol className={styles.steps}>
         {observationSteps.map((s, i) => (
           <li key={s.id}>
-            <div className={styles.stepBox} role="group" aria-labelledby={`${formId}-${s.id}-name`}>
+            <div className={`${styles.stepBox} ${s.image ? styles.withImage : ''}`} role="group" aria-labelledby={`${formId}-${s.id}-name`}>
               <p className={styles.stepName} id={`${formId}-${s.id}-name`}>
-                {s.letter && (
+                {s.letter && !s.image && (
                   <span className={styles.letter} aria-hidden="true">
                     {s.letter}
                   </span>
@@ -129,10 +131,10 @@ export default function ObservationRecord(): ReactNode {
                 <span className={styles.number}>
                   {t.step} {i + 1}
                 </span>{' '}
-                <span className={styles.placeholder}>{s.name}</span>
+                <strong>{s.name}</strong>
               </p>
               <p className={styles.look}>
-                <strong>{t.look}</strong> <span className={styles.placeholder}>{s.look}</span>
+                <strong>{t.look}</strong> {s.look}
               </p>
               <div className={styles.answer}>
                 <div className={styles.outcomes}>
@@ -154,6 +156,14 @@ export default function ObservationRecord(): ReactNode {
                   <input type="text" />
                 </label>
               </div>
+              {/* Decoration only: the step's name beside it says what it is.
+                  The step's letter sits on the corner of its drawing. */}
+              {s.image && (
+                <span className={styles.figure} aria-hidden="true">
+                  <img className={styles.stepImage} src={base + s.image.replace(/^\//, '')} alt="" width="104" height="104" />
+                  {s.letter && <span className={`${styles.letter} ${styles.onImage}`}>{s.letter}</span>}
+                </span>
+              )}
             </div>
           </li>
         ))}

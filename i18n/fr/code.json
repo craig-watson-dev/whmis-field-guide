@@ -2167,5 +2167,35 @@
   },
   "seacan.score.one": {
     "message": "Vous avez trouvé les six dangers et touché 1 chose qui était bien faite."
+  },
+  "observation.smart1.name": {
+    "message": "Source de l'information"
+  },
+  "observation.smart2.name": {
+    "message": "Mettre en lien le produit et son information"
+  },
+  "observation.smart3.name": {
+    "message": "Analyser les dangers de la tâche"
+  },
+  "observation.smart4.name": {
+    "message": "Réduire les dangers"
+  },
+  "observation.smart5.name": {
+    "message": "Trancher et agir"
+  },
+  "observation.smart1.look": {
+    "message": "Le travailleur trouve l'étiquette du produit et la fiche de données de sécurité correspondante."
+  },
+  "observation.smart2.look": {
+    "message": "Le travailleur vérifie que l'étiquette et la fiche de données de sécurité correspondent au contenant qu'il a en main."
+  },
+  "observation.smart3.look": {
+    "message": "Le travailleur nomme ce qui pourrait le blesser ou blesser d'autres personnes pendant la tâche, et dit pourquoi c'est important."
+  },
+  "observation.smart4.look": {
+    "message": "Le travailleur met en place ou vérifie les mesures de contrôle requises, comme l'EPI, la ventilation ou l'entreposage sécuritaire, avant de commencer."
+  },
+  "observation.smart5.look": {
+    "message": "Le travailleur poursuit la tâche en sécurité, ou s'arrête et le signale quand quelque chose manque, n'est pas clair ou est dangereux."
   }
 }

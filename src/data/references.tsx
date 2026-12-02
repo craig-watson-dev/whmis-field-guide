@@ -44,6 +44,19 @@ export const references: Reference[] = [
     ),
   },
   {
+    id: 'dibiase2022',
+    text: (
+      <>
+        DiBiase, M., & Hoff, D. (2022).{' '}
+        <em>Using Universal Design for Learning for inclusive apprenticeships</em>. Jobs for the
+        Future.{' '}
+        {link(
+          'https://www.jff.org/wp-content/uploads/2023/09/Using_Universal_Design_for_Learning_for_Inclusive_Apprenticeships_-_01-26-2023.pdf',
+        )}
+      </>
+    ),
+  },
+  {
     id: 'dousay2017',
     text: (
       <>
@@ -76,6 +89,15 @@ export const references: Reference[] = [
     ),
   },
   {
+    id: 'hillary2021',
+    text: (
+      <>
+        Hillary, C. (2021). <em>Selkirk College TBL implementation guide</em>. BCcampus Pressbooks.{' '}
+        {link('https://pressbooks.bccampus.ca/selkirktbl/chapter/backwards-design/')}
+      </>
+    ),
+  },
+  {
     id: 'ho2024',
     text: (
       <>
@@ -97,12 +119,30 @@ export const references: Reference[] = [
     ),
   },
   {
+    id: 'stanfordctl',
+    text: (
+      <>
+        Stanford Center for Teaching and Learning. (n.d.).{' '}
+        <em>Strategies for improving working memory</em>. Stanford University.{' '}
+        {link('https://ctl.stanford.edu/students/strategies-improving-working-memory')}
+      </>
+    ),
+  },
+  {
     id: 'stefaniak2021',
     text: (
       <>
         Stefaniak, J. E. (2021). Documenting instructional design decisions. In J. K. McDonald & R.
         E. West (Eds.), <em>Design for learning: Principles, processes, and praxis</em> (pp.
         109–119). EdTech Books. {link('https://edtechbooks.org/id/documenting_decisions')}
+      </>
+    ),
+  },
+  {
+    id: 'whmisorg',
+    text: (
+      <>
+        WHMIS.org. (n.d.). <em>Worker</em>. {link('https://whmis.org/audiences/worker.html')}
       </>
     ),
   },

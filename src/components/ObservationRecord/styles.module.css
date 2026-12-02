@@ -64,6 +64,77 @@
   break-inside: avoid;
 }
 
+/* A step with a drawing: drawing on the left, text on the right */
+.withImage {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-areas:
+    'image name'
+    'image look'
+    'image answer';
+  column-gap: 1rem;
+}
+
+.withImage .stepName {
+  grid-area: name;
+}
+
+.withImage .look {
+  grid-area: look;
+}
+
+.withImage .answer {
+  grid-area: answer;
+}
+
+/* On screen the notes line runs the full width of the box, under the drawing */
+@media screen {
+  .withImage {
+    grid-template-areas:
+      'image name'
+      'image look'
+      'image outcomes'
+      'notes notes';
+  }
+
+  .withImage .answer {
+    display: contents;
+  }
+
+  .withImage .outcomes {
+    grid-area: outcomes;
+  }
+
+  .withImage .notes {
+    grid-area: notes;
+  }
+}
+
+/* The drawing, with the step's letter on its top left corner */
+.figure {
+  grid-area: image;
+  align-self: start;
+  position: relative;
+  display: block;
+  /* room for the letter, so it does not cover the drawing */
+  padding: 1.1rem 0 0 1.1rem;
+  line-height: 0;
+}
+
+.stepImage {
+  display: block;
+  width: 104px;
+  height: 104px;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.onImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
 .stepName {
   display: flex;
   flex-wrap: wrap;
@@ -207,6 +278,20 @@
 }
 
 @media (max-width: 600px) {
+  /* On a phone the drawing sits beside the step name only, and the answers get the full width */
+  .withImage {
+    grid-template-areas:
+      'image name'
+      'image look'
+      'outcomes outcomes'
+      'notes notes';
+  }
+
+  .stepImage {
+    width: 64px;
+    height: 64px;
+  }
+
   .sheet {
     padding: 1rem;
   }
@@ -219,6 +304,11 @@
 
 /* On paper and in the PDF, the page shows the record alone */
 @media print {
+  .stepImage {
+    width: 72px;
+    height: 72px;
+  }
+
   .sheet {
     margin: 0;
     padding: 1rem 1.25rem;
