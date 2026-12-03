@@ -20,9 +20,9 @@ import './progress.css';
 /** The pages that count. Each entry is the end of the page address. */
 const PAGES = [
   '/docs/guide/know-your-learners',
+  '/docs/guide/check-the-learning',
   '/docs/guide/plan-the-learning',
   '/docs/guide/teach-and-practise',
-  '/docs/guide/check-the-learning',
   '/docs/references',
 ];
 

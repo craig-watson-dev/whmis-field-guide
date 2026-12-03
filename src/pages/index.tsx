@@ -81,8 +81,19 @@ export default function Home(): ReactNode {
                     <img src="/img/icons/maple-leaf.svg" alt="" width="24" height="24" />
                     <Translate id="home.canada">Written for Canadian worksites. Available in English and French.</Translate>
                   </p>
-                  <p className="placeholder">
-                    <Translate id="home.intro.placeholder">Introduction goes here. Two or three sentences that say who the guide is for, what design challenge it addresses, and what the reader will find in it.</Translate>
+                  <p>
+                    <strong>
+                      <Translate id="home.intro.lead">A WHMIS ticket shows that a worker passed a course. It doesn't show that they can read a damaged label, find the right safety data sheet, or choose the right protective equipment on a busy site.</Translate>
+                    </strong>
+                  </p>
+                  <p>
+                    <Translate id="home.intro.who">This guide is for construction safety officers who train and check mixed crews: new and experienced workers, subcontractors, and people with different languages and reading levels. It answers one question:</Translate>{' '}
+                    <em>
+                      <Translate id="home.intro.question">How can you check that workers can actually apply WHMIS on site, using the routines you already run?</Translate>
+                    </em>
+                  </p>
+                  <p>
+                    <Translate id="home.intro.how">The sections follow backward design: know your crew, decide what proof of competence looks like, then plan and teach towards it. Work through the four sections in order, or go straight to the tools you need. The guidance draws on research and comes with practical tools you can adapt to your own site.</Translate>
                   </p>
                 </div>
               </div>

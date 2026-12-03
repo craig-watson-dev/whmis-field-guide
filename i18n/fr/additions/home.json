@@ -1,0 +1,14 @@
+{
+  "home.intro.lead": {
+    "message": "Une carte SIMDUT montre qu'un travailleur a réussi un cours. Elle ne montre pas qu'il sait lire une étiquette abîmée, trouver la bonne fiche de données de sécurité ou choisir le bon équipement de protection sur un chantier occupé."
+  },
+  "home.intro.who": {
+    "message": "Ce guide s'adresse aux agents de sécurité en construction qui forment et vérifient des équipes mixtes : travailleurs nouveaux et expérimentés, sous-traitants, et personnes dont la langue et le niveau de lecture varient. Il répond à une question :"
+  },
+  "home.intro.question": {
+    "message": "Comment vérifier que les travailleurs savent vraiment appliquer le SIMDUT sur le chantier, à l'aide des routines que vous menez déjà?"
+  },
+  "home.intro.how": {
+    "message": "Les sections suivent la conception à rebours : connaître son équipe, décider à quoi ressemble la preuve de compétence, puis planifier et enseigner en conséquence. Parcourez les quatre sections dans l'ordre, ou allez directement aux outils dont vous avez besoin. Les conseils s'appuient sur la recherche et s'accompagnent d'outils pratiques que vous pouvez adapter à votre propre chantier."
+  }
+}

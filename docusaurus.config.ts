@@ -88,7 +88,7 @@ const config: Config = {
       // activeBaseRegex decides which pages show a menu item as the current one.
       items: [
         {to: '/docs/guide', label: 'The guide', position: 'left', activeBaseRegex: '/docs/(guide|references)'},
-        {to: '/docs/resources', label: 'Resources', position: 'left'},
+        {to: '/docs/resources', label: 'Toolkit', position: 'left'},
         {to: '/docs/ai', label: 'AI', position: 'left', activeBaseRegex: '/docs/ai(-review|-use)?/?$'},
         {to: '/docs/about', label: 'About', position: 'right'},
         {type: 'localeDropdown', position: 'right'},
@@ -101,7 +101,7 @@ const config: Config = {
           title: 'The guide',
           items: [
             {label: 'The guide', to: '/docs/guide'},
-            {label: 'Resources', to: '/docs/resources'},
+            {label: 'Toolkit', to: '/docs/resources'},
           ],
         },
         {

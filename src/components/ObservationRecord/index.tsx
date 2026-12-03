@@ -6,21 +6,24 @@ import styles from './styles.module.css';
 
 /**
  * A record the safety officer fills in while watching one worker handle a
- * real product. One row per step, with three outcomes and a note.
+ * real product. One row per step, with three scores and a note, and a line
+ * for the corrective action at the end.
  * Nothing entered here is saved or sent anywhere. It is made to be printed.
  *
  * The steps come from src/data/observation.ts.
  * Usage in a page: <ObservationRecord />
  */
 
-type Outcome = 'alone' | 'prompt' | 'notYet';
-const OUTCOMES: Outcome[] = ['alone', 'prompt', 'notYet'];
+// The same three levels as "Plan the learning" and the Pick your proof toolbox.
+type Outcome = 'meets' | 'coach' | 'retrain';
+const OUTCOMES: Outcome[] = ['meets', 'coach', 'retrain'];
 
 export default function ObservationRecord(): ReactNode {
   const formId = useId();
   const base = useBaseUrl('/');
   const [marks, setMarks] = useState<Record<string, Outcome>>({});
   const [date, setDate] = useState('');
+  const [recheck, setRecheck] = useState('');
 
   const t = {
     title: translate({
@@ -38,23 +41,20 @@ export default function ObservationRecord(): ReactNode {
     look: translate({id: 'observation.look', message: 'Look for:'}),
     notes: translate({id: 'observation.notes', message: 'Notes'}),
     outcome: {
-      alone: translate({
-        id: 'observation.outcome.alone',
-        message: 'Did it without help',
-      }),
-      prompt: translate({
-        id: 'observation.outcome.prompt',
-        message: 'Did it with a prompt',
-      }),
-      notYet: translate({
-        id: 'observation.outcome.notYet',
-        message: 'Not yet',
-      }),
+      meets: translate({id: 'observation.outcome.meets', message: 'Meets'}),
+      coach: translate({id: 'observation.outcome.coach', message: 'Coach'}),
+      retrain: translate({id: 'observation.outcome.retrain', message: 'Retrain'}),
     } satisfies Record<Outcome, string>,
     notMarked: translate({
       id: 'observation.notMarked',
       message: 'Steps left to mark',
     }),
+    legend: translate({
+      id: 'observation.legend',
+      message: 'Score each step: Meets, Coach (fix it on the spot) or Retrain (re-check by a set date).',
+    }),
+    action: translate({id: 'observation.action', message: 'Corrective action'}),
+    recheck: translate({id: 'observation.recheck', message: 'Re-check by'}),
     tally: translate({id: 'observation.tally', message: 'Tally'}),
     clear: translate({id: 'observation.clear', message: 'Clear the form'}),
     observerSign: translate({
@@ -87,6 +87,7 @@ export default function ObservationRecord(): ReactNode {
       onReset={() => {
         setMarks({});
         setDate('');
+        setRecheck('');
       }}>
       <p className={styles.title}>
         {t.title}
@@ -117,6 +118,8 @@ export default function ObservationRecord(): ReactNode {
           <input type="text" />
         </label>
       </div>
+
+      <p className={styles.legend}>{t.legend}</p>
 
       <ol className={styles.steps}>
         {observationSteps.map((s, i) => (
@@ -176,6 +179,22 @@ export default function ObservationRecord(): ReactNode {
         </span>
         <span className={styles.left}>{pair(t.notMarked, unmarked)}</span>
       </p>
+
+      <div className={styles.action}>
+        <label>
+          <span className={styles.label}>{t.action}</span>
+          <input type="text" />
+        </label>
+        <label>
+          <span className={styles.label}>{t.recheck}</span>
+          <input
+            type="date"
+            className={recheck ? undefined : styles.dateEmpty}
+            value={recheck}
+            onChange={(e) => setRecheck(e.target.value)}
+          />
+        </label>
+      </div>
 
       <div className={styles.signatures}>
         <div>

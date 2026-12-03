@@ -13,6 +13,15 @@ const link = (url: string): ReactNode => <a href={url}>{url}</a>;
 
 export const references: Reference[] = [
   {
+    id: 'biggs1996',
+    text: (
+      <>
+        Biggs, J. (1996). Enhancing teaching through constructive alignment.{' '}
+        <em>Higher Education, 32</em>(3), 347–364. {link('https://doi.org/10.1007/BF00138871')}
+      </>
+    ),
+  },
+  {
     id: 'breslin2019',
     text: (
       <>

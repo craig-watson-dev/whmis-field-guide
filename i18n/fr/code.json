@@ -24,19 +24,19 @@
     "message": "Équipes mixtes : sous-traitants, travailleurs nouveaux et expérimentés, plusieurs métiers, et divers niveaux de langue et de littératie."
   },
   "sections.plan.title": {
-    "message": "2. Planifier l'apprentissage"
+    "message": "3. Planifier l'apprentissage"
   },
   "sections.plan.summary": {
     "message": "Relier chaque tâche du SIMDUT à une activité d'apprentissage et à une évaluation."
   },
   "sections.practise.title": {
-    "message": "3. Enseigner et pratiquer"
+    "message": "4. Enseigner et pratiquer"
   },
   "sections.practise.summary": {
     "message": "Pratique avec de vrais produits et de vraies étiquettes, rétroaction immédiate et nouvelles vérifications."
   },
   "sections.check.title": {
-    "message": "4. Vérifier l'apprentissage"
+    "message": "2. Vérifier l'apprentissage"
   },
   "sections.check.summary": {
     "message": "Évaluer équitablement ce que les travailleurs savent faire sur le chantier, dans des équipes mixtes."
@@ -2197,5 +2197,35 @@
   },
   "observation.smart5.look": {
     "message": "Le travailleur poursuit la tâche en sécurité, ou s'arrête et le signale quand quelque chose manque, n'est pas clair ou est dangereux."
+  },
+  "home.intro.lead": {
+    "message": "Une carte SIMDUT montre qu'un travailleur a réussi un cours. Elle ne montre pas qu'il sait lire une étiquette abîmée, trouver la bonne fiche de données de sécurité ou choisir le bon équipement de protection sur un chantier occupé."
+  },
+  "home.intro.who": {
+    "message": "Ce guide s'adresse aux agents de sécurité en construction qui forment et vérifient des équipes mixtes : travailleurs nouveaux et expérimentés, sous-traitants, et personnes dont la langue et le niveau de lecture varient. Il répond à une question :"
+  },
+  "home.intro.question": {
+    "message": "Comment vérifier que les travailleurs savent vraiment appliquer le SIMDUT sur le chantier, à l'aide des routines que vous menez déjà?"
+  },
+  "home.intro.how": {
+    "message": "Les sections suivent la conception à rebours : connaître son équipe, décider à quoi ressemble la preuve de compétence, puis planifier et enseigner en conséquence. Parcourez les quatre sections dans l'ordre, ou allez directement aux outils dont vous avez besoin. Les conseils s'appuient sur la recherche et s'accompagnent d'outils pratiques que vous pouvez adapter à votre propre chantier."
+  },
+  "observation.outcome.meets": {
+    "message": "Conforme"
+  },
+  "observation.outcome.coach": {
+    "message": "Encadrer"
+  },
+  "observation.outcome.retrain": {
+    "message": "Reformer"
+  },
+  "observation.legend": {
+    "message": "Notez chaque étape : Conforme, Encadrer (corriger sur-le-champ) ou Reformer (revérifier avant une date fixée)."
+  },
+  "observation.action": {
+    "message": "Mesure corrective"
+  },
+  "observation.recheck": {
+    "message": "Revérifier avant le"
   }
 }

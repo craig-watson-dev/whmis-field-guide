@@ -23,15 +23,6 @@
   "observation.notes": {
     "message": "Notes"
   },
-  "observation.outcome.alone": {
-    "message": "L'a fait sans aide"
-  },
-  "observation.outcome.prompt": {
-    "message": "L'a fait avec un rappel"
-  },
-  "observation.outcome.notYet": {
-    "message": "Pas encore"
-  },
   "observation.notMarked": {
     "message": "Non coché"
   },
@@ -82,5 +73,23 @@
   },
   "observation.smart5.look": {
     "message": "Le travailleur poursuit la tâche en sécurité, ou s'arrête et le signale quand quelque chose manque, n'est pas clair ou est dangereux."
+  },
+  "observation.outcome.meets": {
+    "message": "Conforme"
+  },
+  "observation.outcome.coach": {
+    "message": "Encadrer"
+  },
+  "observation.outcome.retrain": {
+    "message": "Reformer"
+  },
+  "observation.legend": {
+    "message": "Notez chaque étape : Conforme, Encadrer (corriger sur-le-champ) ou Reformer (revérifier avant une date fixée)."
+  },
+  "observation.action": {
+    "message": "Mesure corrective"
+  },
+  "observation.recheck": {
+    "message": "Revérifier avant le"
   }
 }

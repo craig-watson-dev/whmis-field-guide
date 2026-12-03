@@ -48,7 +48,16 @@ export const sections: { title: string; summary: string; to: string; icon: strin
     icon: '/img/icons/learners.svg',
   },
   {
-    title: translate({ id: 'sections.plan.title', message: '2. Plan the learning' }),
+    title: translate({ id: 'sections.check.title', message: '2. Check the learning' }),
+    summary: translate({
+      id: 'sections.check.summary',
+      message: 'Assess what workers can do on site, fairly, across mixed crews.',
+    }),
+    to: '/docs/guide/check-the-learning',
+    icon: '/img/icons/check.svg',
+  },
+  {
+    title: translate({ id: 'sections.plan.title', message: '3. Plan the learning' }),
     summary: translate({
       id: 'sections.plan.summary',
       message: 'Link each WHMIS task to a learning activity and an assessment.',
@@ -57,22 +66,13 @@ export const sections: { title: string; summary: string; to: string; icon: strin
     icon: '/img/icons/plan.svg',
   },
   {
-    title: translate({ id: 'sections.practise.title', message: '3. Teach and practise' }),
+    title: translate({ id: 'sections.practise.title', message: '4. Teach and practise' }),
     summary: translate({
       id: 'sections.practise.summary',
       message: 'Hands-on practice with real products and labels, feedback on the spot, and re-checks.',
     }),
     to: '/docs/guide/teach-and-practise',
     icon: '/img/icons/practise.svg',
-  },
-  {
-    title: translate({ id: 'sections.check.title', message: '4. Check the learning' }),
-    summary: translate({
-      id: 'sections.check.summary',
-      message: 'Assess what workers can do on site, fairly, across mixed crews.',
-    }),
-    to: '/docs/guide/check-the-learning',
-    icon: '/img/icons/check.svg',
   },
 ];
 
