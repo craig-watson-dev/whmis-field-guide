@@ -667,3 +667,8 @@ html:has(.menu__link[aria-current='page'][href$='/docs/guide']) .breadcrumbs__it
   -webkit-mask: url('/img/icons/book.svg') center / contain no-repeat;
   mask: url('/img/icons/book.svg') center / contain no-repeat;
 }
+
+/* The theme turns the arrow of a closed menu group. Keep the book upright. */
+.menu__list-item--collapsed .menu__link[href$='/docs/guide']::after {
+  transform: none;
+}
