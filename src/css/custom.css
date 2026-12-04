@@ -649,3 +649,21 @@ a.breadcrumbs__link:hover,
 .theme-doc-markdown li {
   text-wrap: pretty;
 }
+
+/* A small open book after "The guide" in the top menu, the left menu and the breadcrumb.
+   It is drawn as a mask, so it always takes the colour of the text beside it. */
+.navbar__link[href$='/docs/guide']::after,
+.menu__link[href$='/docs/guide']::after,
+.breadcrumbs__link[href$='/docs/guide']::after,
+html:has(.menu__link[aria-current='page'][href$='/docs/guide']) .breadcrumbs__item--active .breadcrumbs__link::after {
+  content: '';
+  display: inline-block;
+  flex: none;
+  margin-left: 0.75em;
+  width: 1.6em;
+  height: 1.4em;
+  vertical-align: -0.35em;
+  background-color: currentColor;
+  -webkit-mask: url('/img/icons/book.svg') center / contain no-repeat;
+  mask: url('/img/icons/book.svg') center / contain no-repeat;
+}
