@@ -51,7 +51,7 @@
     "message": "Mettre en lien le produit et son information"
   },
   "observation.smart3.name": {
-    "message": "Analyser les dangers de la tâche"
+    "message": "Analyser les dangers"
   },
   "observation.smart4.name": {
     "message": "Réduire les dangers"
@@ -72,7 +72,7 @@
     "message": "Le travailleur met en place ou vérifie les mesures de contrôle requises, comme l'EPI, la ventilation ou l'entreposage sécuritaire, avant de commencer."
   },
   "observation.smart5.look": {
-    "message": "Le travailleur poursuit la tâche en sécurité, ou s'arrête et le signale quand quelque chose manque, n'est pas clair ou est dangereux."
+    "message": "Le travailleur poursuit la tâche en sécurité, ou s'arrête et le signale quand quelque chose manque, n'est pas clair ou est dangereux. Il sait quoi faire en cas de déversement, d'éclaboussure ou d'exposition (sections 4 et 6 de la FDS)."
   },
   "observation.outcome.meets": {
     "message": "Conforme"

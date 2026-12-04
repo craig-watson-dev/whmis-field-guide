@@ -66,7 +66,7 @@ export const observationSteps: ObservationStep[] = [
     image: "/img/smart/smart-assess.png",
     name: translate({
       id: "observation.smart3.name",
-      message: "Assess the task hazards",
+      message: "Assess the hazards",
     }),
     look: translate({
       id: "observation.smart3.look",
@@ -99,7 +99,7 @@ export const observationSteps: ObservationStep[] = [
     look: translate({
       id: "observation.smart5.look",
       message:
-        "The worker proceeds safely, or stops and reports when something is missing, unclear or unsafe.",
+        "The worker proceeds safely, or stops and reports when something is missing, unclear or unsafe. They know the right response if something goes wrong, such as a spill, splash or exposure (SDS sections 4 and 6).",
     }),
   },
 ];
