@@ -672,3 +672,41 @@ html:has(.menu__link[aria-current='page'][href$='/docs/guide']) .breadcrumbs__it
 .menu__list-item--collapsed .menu__link[href$='/docs/guide']::after {
   transform: none;
 }
+/* Toolkit pages print the handout only: the page title and anything marked "handout".
+   "print-only" is for a line that belongs on paper but not on the screen. */
+@media screen {
+  .print-only {
+    display: none;
+  }
+}
+
+@media print {
+  .theme-doc-markdown:has(.handout) > :not(.handout, header) {
+    display: none;
+  }
+
+  .handout h2 {
+    margin-top: 0.9rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .handout-credit {
+    margin-top: 0.5rem;
+    margin-bottom: 0;
+    font-size: 0.7rem;
+    color: #444;
+  }
+}
+
+/* Paper is narrower than a screen, so printed pages use smaller type and tighter margins.
+   This applies to the browser's own Print and to the PDFs made by "npm run pdf". */
+@page {
+  margin: 10mm 10mm 15mm;
+}
+
+@media print {
+  :root {
+    --ifm-font-size-base: 84%;
+    --ifm-line-height-base: 1.5;
+  }
+}

@@ -158,6 +158,19 @@
 }
 
 @media print {
+  /* Tighter on paper, so the label and its parts share a page with the workplace label notes */
+  .wrap {
+    margin: 0.5rem 0 0.75rem;
+  }
+
+  .list li {
+    margin-bottom: 0.15rem;
+    padding-top: 0.2rem;
+    padding-bottom: 0.2rem;
+  }
+}
+
+@media print {
   .wrap {
     grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
     break-inside: avoid;

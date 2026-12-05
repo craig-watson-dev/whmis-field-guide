@@ -127,7 +127,7 @@ export default function Pictograms(): ReactNode {
   }, [openId]);
 
   return (
-    <div className={styles.wrap}>
+    <div className={`${styles.wrap} handout`}>
       <p className={styles.hint}>
         <Translate id="pictograms.hint">Select a pictogram to see what it means.</Translate>
       </p>

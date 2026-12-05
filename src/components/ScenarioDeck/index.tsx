@@ -399,7 +399,7 @@ export default function ScenarioDeck(): ReactNode {
   const formOpen = formState === 'opening' || formState === 'open';
 
   return (
-    <div className={styles.wrap}>
+    <div className={`${styles.wrap} handout`}>
       <div className={styles.interactive}>
         <div className={styles.bar}>
           <div className={styles.barLeft}>
@@ -694,41 +694,51 @@ export default function ScenarioDeck(): ReactNode {
         </p>
       </div>
 
-      {/* Printed pages and the site PDF get every card in full. */}
+      {/* On paper each card is a fold card: cut it out, fold on the dotted line.
+          The scenario is on the front and the safe response is on the back. */}
       <div className={styles.printOnly}>
+        <p className={styles.printHow}>
+          {translate({
+            id: 'scenario.print.how',
+            message:
+              'Cut out each card and fold it on the dotted line. The scenario is on the front. The safe response is on the back.',
+          })}
+        </p>
         {cards.map((card, i) => (
           <section key={card.id} className={styles.printCard}>
-            <h3>
-              {i + 1}. {card.title}
-            </h3>
-            {card.pictos.length > 0 && (
-              <p className={styles.pictos}>
-                {card.pictos.map((p) => (
-                  <Picto key={p} name={p} base={base} t={t} small />
+            <div className={styles.printFront}>
+              <h3>
+                {i + 1}. {card.title}
+              </h3>
+              {card.pictos.length > 0 && (
+                <p className={styles.pictos}>
+                  {card.pictos.map((p) => (
+                    <Picto key={p} name={p} base={base} t={t} small />
+                  ))}
+                </p>
+              )}
+              <p>{card.scenario}</p>
+              {card.where.length > 0 && (
+                <p className={styles.printWhere}>
+                  <strong>{t.where}</strong> {whereText(card)}
+                </p>
+              )}
+            </div>
+            <div className={styles.printBack}>
+              <p>
+                <strong>{t.safe}</strong>
+              </p>
+              <ol>
+                {card.steps.map((s, n) => (
+                  <li key={n}>{s}</li>
                 ))}
-              </p>
-            )}
-            <p>
-              <strong>{t.scenario}:</strong> {card.scenario}
-            </p>
-            {card.where.length > 0 && (
-              <p>
-                <strong>{t.where}</strong> {whereText(card)}
-              </p>
-            )}
-            <p>
-              <strong>{t.safe}</strong>
-            </p>
-            <ol>
-              {card.steps.map((s, n) => (
-                <li key={n}>{s}</li>
-              ))}
-            </ol>
-            {card.debrief && (
-              <p>
-                <strong>{t.debrief}</strong> {card.debrief}
-              </p>
-            )}
+              </ol>
+              {card.debrief && (
+                <p>
+                  <strong>{t.debrief}</strong> {card.debrief}
+                </p>
+              )}
+            </div>
           </section>
         ))}
       </div>

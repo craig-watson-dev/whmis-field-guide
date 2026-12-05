@@ -2227,5 +2227,17 @@
   },
   "observation.recheck": {
     "message": "Revérifier avant le"
+  },
+  "printButton.handout": {
+    "message": "Imprimer cette fiche"
+  },
+  "scenario.print.how": {
+    "message": "Découpez chaque carte et pliez-la sur la ligne pointillée. Le scénario est au recto. La réponse sécuritaire est au verso."
+  },
+  "seacan.print.task": {
+    "message": "Six choses ne vont pas dans ce conteneur maritime. Trouvez-les et encerclez-les."
+  },
+  "seacan.print.key": {
+    "message": "Corrigé"
   }
 }

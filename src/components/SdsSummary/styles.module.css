@@ -351,3 +351,10 @@
     display: block;
   }
 }
+
+/* On paper the blank summary starts on a page of its own, after the 16 sections. */
+@media print {
+  .printOnly {
+    break-before: page;
+  }
+}

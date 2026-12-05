@@ -13,8 +13,9 @@
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids",
     "typecheck": "tsc",
-    "pdf:en": "npx --yes docs-to-pdf --initialDocURLs=\"http://localhost:3000/docs/guide/know-your-learners\" --contentSelector=\"article\" --paginationSelector=\"a.pagination-nav__link.pagination-nav__link--next\" --excludeSelectors=\".theme-doc-breadcrumbs,.pagination-nav,.theme-doc-footer,button:not(.pdf-keep)\" --coverTitle=\"WHMIS Field Guide\" --coverSub=\"Authentic assessment for construction safety officers\" --outputPDFFilename=\"static/guide-en.pdf\" --paperFormat=\"Letter\" --pdfMargin=\"60,60,60,60\"",
-    "pdf:fr": "npx --yes docs-to-pdf --initialDocURLs=\"http://localhost:3000/fr/docs/guide/know-your-learners\" --contentSelector=\"article\" --paginationSelector=\"a.pagination-nav__link.pagination-nav__link--next\" --excludeSelectors=\".theme-doc-breadcrumbs,.pagination-nav,.theme-doc-footer,button:not(.pdf-keep)\" --coverTitle=\"Guide de terrain SIMDUT\" --coverSub=\"Évaluation authentique pour les agents de sécurité en construction\" --outputPDFFilename=\"static/guide-fr.pdf\" --paperFormat=\"Letter\" --pdfMargin=\"60,60,60,60\""
+    "pdf": "node scripts/make-pdf.mjs",
+    "pdf:en": "node scripts/make-pdf.mjs en",
+    "pdf:fr": "node scripts/make-pdf.mjs fr"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.2",
@@ -32,6 +33,8 @@
     "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
     "@types/react": "^19.0.0",
+    "pdf-lib": "^1.17.1",
+    "puppeteer-core": "^26.0.0",
     "typescript": "~6.0.2"
   },
   "browserslist": {

@@ -268,7 +268,7 @@ export default function RecheckTool(): ReactNode {
   const shownCount = active.length || lastCount.current;
 
   return (
-    <div className={styles.wrap}>
+    <div className={`${styles.wrap} handout`}>
       <div className={styles.interactive}>
         <fieldset className={styles.board}>
           <legend className={styles.boardTitle}>{t.board}</legend>

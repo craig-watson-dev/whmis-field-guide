@@ -29,7 +29,7 @@ const tools = [
 
 export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
-  // The whole guide as one PDF. Made with "npm run pdf:en" and "npm run pdf:fr".
+  // The resource as one PDF: the training pages and the Toolkit handouts. Made with "npm run pdf".
   const pdf = useBaseUrl(translate({id: 'home.pdf.file', message: '/guide-en.pdf'}));
   return (
     <Layout description={siteConfig.tagline}>

@@ -46,7 +46,7 @@ export default function LabelExplorer(): ReactNode {
   );
 
   return (
-    <div className={styles.wrap}>
+    <div className={`${styles.wrap} handout`}>
       <section className={styles.sampleCol} aria-label={t.sampleTitle}>
         <p className={`${styles.hint} print-hide`}>{t.hint}</p>
         <div className={styles.label}>

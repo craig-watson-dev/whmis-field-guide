@@ -87,6 +87,13 @@
 
 /* On paper: all 16 rows, whatever the filter says */
 @media print {
+  /* All 16 sections fit on one page */
+  .table th,
+  .table td {
+    padding-top: 0.3rem;
+    padding-bottom: 0.3rem;
+  }
+
   .hiddenRow {
     display: table-row;
   }

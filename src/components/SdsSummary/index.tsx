@@ -338,7 +338,7 @@ export default function SdsSummary(): ReactNode {
   }
 
   return (
-    <div className={styles.wrap}>
+    <div className={`${styles.wrap} handout`}>
       <div className={styles.interactive}>
         <button
           type="button"

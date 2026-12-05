@@ -71,7 +71,7 @@ export default function SdsSections(): ReactNode {
   };
 
   return (
-    <div className={styles.wrap}>
+    <div className={`${styles.wrap} handout`}>
       <div className={`${styles.filters} print-hide`} role="group" aria-label={t.show}>
         <button
           type="button"

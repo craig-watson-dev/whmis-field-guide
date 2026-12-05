@@ -436,7 +436,7 @@ export default function ProofToolbox(): ReactNode {
   );
 
   return (
-    <div className={styles.wrap}>
+    <div className={`${styles.wrap} handout`}>
       <div className={styles.interactive}>
         <div className={styles.filters} role="group" aria-label={t.filter_legend}>
           <button

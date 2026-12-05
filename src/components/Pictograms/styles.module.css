@@ -246,19 +246,34 @@
   .grid {
     display: none;
   }
+  /* One page to post: two columns of five. */
   .printList {
-    display: block;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 1.25rem;
+    font-size: 0.78rem;
+    line-height: 1.35;
   }
   .printCard {
     display: flex;
-    gap: 1rem;
+    gap: 0.7rem;
     align-items: flex-start;
-    padding: 0.75rem 0;
+    padding: 0.55rem 0;
     border-bottom: 1px solid #999;
     break-inside: avoid;
   }
+  .printCard .name {
+    margin-bottom: 0.1rem;
+    font-size: 1rem;
+  }
+  .printCard .meaning {
+    margin-bottom: 0.2rem;
+  }
+  .printCard .classes {
+    font-size: 0.72rem;
+  }
   .bigImage {
-    width: 5rem;
-    height: 5rem;
+    width: 3.6rem;
+    height: 3.6rem;
   }
 }

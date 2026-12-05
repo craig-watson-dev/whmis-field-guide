@@ -3,12 +3,13 @@ import {translate} from '@docusaurus/Translate';
 import styles from './styles.module.css';
 
 /**
- * A round printer button in the page banner, on the right. The label is a
- * tooltip and is read by screen readers. It is left out of printed pages.
+ * A round printer button in the page banner, on the right. It is used on Toolkit
+ * pages, where it prints the handout only (see "handout" in src/css/custom.css).
+ * The label is a tooltip and is read by screen readers.
  * Usage in a page: <PrintButton />
  */
 export default function PrintButton(): ReactNode {
-  const label = translate({id: 'printButton.label', message: 'Print or save as PDF'});
+  const label = translate({id: 'printButton.handout', message: 'Print this handout'});
   return (
     <button type="button" className={styles.button} title={label} onClick={() => window.print()}>
       <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">

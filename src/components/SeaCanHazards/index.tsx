@@ -788,7 +788,7 @@ export default function SeaCanHazards(): ReactNode {
   const foundItems = items.filter((i) => found.includes(i.id));
 
   return (
-    <div className={styles.wrap}>
+    <div className={`${styles.wrap} handout`}>
       <div className={styles.frame}>
         <svg
           className={styles.svg}
@@ -1024,17 +1024,29 @@ export default function SeaCanHazards(): ReactNode {
         )}
       </div>
 
-      {/* Printed pages and the site PDF get the answers for the game on screen. */}
+      {/* On paper: the drawing with nothing marked, to hand out or hold up.
+          Then, on a page of its own, the answers for the six problems in this game. */}
+      <p className={`${styles.printTask} print-only`}>
+        {translate({
+          id: 'seacan.print.task',
+          message: 'Six things are wrong in this sea can. Find them and circle them.',
+        })}
+      </p>
       <div className={styles.printOnly}>
-        {items.map((item, i) => (
-          <section key={item.id} className={styles.printItem}>
-            <h3>
-              {i + 1}. {item.title} ({item.kind === 'right' ? t.doneRight : t.hazard})
-            </h3>
-            <p className={styles.printSpot}>{item.place}</p>
-            <Details item={item} t={t} />
-          </section>
-        ))}
+        <h2 className={styles.printKeyTitle}>
+          {translate({id: 'seacan.print.key', message: 'Answer key'})}
+        </h2>
+        {items
+          .filter((item) => item.kind === 'hazard')
+          .map((item, i) => (
+            <section key={item.id} className={styles.printItem}>
+              <h3>
+                {i + 1}. {item.title}
+              </h3>
+              <p className={styles.printSpot}>{item.place}</p>
+              <Details item={item} t={t} />
+            </section>
+          ))}
         <Debrief t={t} />
       </div>
     </div>
