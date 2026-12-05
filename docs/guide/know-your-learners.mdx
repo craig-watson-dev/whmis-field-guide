@@ -4,15 +4,17 @@ title: Know your learners
 description: Who is on the crew, how new they are, and what they can read and understand.
 ---
 
-import Sources from '@site/src/components/Sources';
+import Research, {Cite} from '@site/src/components/Research';
 
 # Know your learners
 
 No two workers on a busy job site read labels or safety data sheets the same way. Knowing your crew's background, site experience, and how they get their information on site keeps chemical safety guidance practical and easy to use.
 
-## What the research says
+<Research sources={['breslin2019', 'hare2013', 'ho2024', 'wogalter2015', 'yanar2022']}>
 
 Workers in their first 12 months at a job face a higher risk of acute injuries (Breslin et al., 2019). Standard safety data sheets are also too dense for everyday use: a study of 45 Canadian WHMIS 2015 sheets found reading levels from grade 9 to grade 15 and rated them "not suitable," recommending job-specific support (Ho & Tenkate, 2024). Employers in Ontario reported that recent immigrants and refugees often face language barriers and uneven safety onboarding on the job, making clear communication and practical support essential (Yanar et al., 2022). Existing pictograms can help carry simple hazard messages, yet workers still misread symbols without prior training, site context, and clear words alongside colour (Hare et al., 2013; Wogalter et al., 2015).
+
+</Research>
 
 ## What to do
 
@@ -35,11 +37,7 @@ At the start of a shift, ask two workers to point out a nearby chemical containe
 A worker with ten years of trade background starts on a new commercial project and is assigned to clean up near an area where another trade stores its chemical products. Even with strong trade skills, the worker is new to this job and unfamiliar with the specific chemical labels on site. The safety officer walks through those containers during a quick morning check-in, explains what the labels say about gloves and eye protection, and keeps plain-language steps posted nearby instead of relying on a dense binder.
 
 :::warning[Watch for]
-Do not mistake silence or nodding in a toolbox talk for real understanding, especially when a worker is new to the site, working across languages, or facing unfamiliar labels (Yanar et al., 2022).
+Do not mistake silence or nodding in a toolbox talk for real understanding, especially when a worker is new to the site, working across languages, or facing unfamiliar labels<Cite>(Yanar et al., 2022)</Cite>.
 :::
 
 Once you know your crew, decide what they need to show you. That's next, in [Check the learning](./check-the-learning.mdx).
-
-## Sources
-
-<Sources ids={['breslin2019', 'hare2013', 'ho2024', 'wogalter2015', 'yanar2022']} />

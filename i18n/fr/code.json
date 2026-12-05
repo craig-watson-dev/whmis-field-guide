@@ -2239,5 +2239,11 @@
   },
   "seacan.print.key": {
     "message": "Corrigé"
+  },
+  "research.button": {
+    "message": "La recherche"
+  },
+  "research.sources": {
+    "message": "Sources"
   }
 }

@@ -710,3 +710,12 @@ html:has(.menu__link[aria-current='page'][href$='/docs/guide']) .breadcrumbs__it
     --ifm-line-height-base: 1.5;
   }
 }
+
+/* A citation in the text shows only while "The research" is open (see src/components/Research) */
+.research-cite {
+  display: none;
+}
+
+html[data-research='open'] .research-cite {
+  display: inline;
+}

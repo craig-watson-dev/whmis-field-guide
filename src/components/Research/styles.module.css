@@ -1,0 +1,89 @@
+.wrap {
+  margin: 1.25rem 0 1.5rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 44px;
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--fg-pill-border);
+  border-radius: var(--fg-pill-radius);
+  background: var(--fg-pill-bg);
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover {
+  border-width: 2px;
+  padding: calc(0.4rem - 1px) calc(1rem - 1px);
+}
+
+/* A small arrow that points down when closed and up when open */
+.arrow {
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-top: -0.2rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.5s;
+}
+
+.button[aria-expanded='true'] .arrow {
+  margin-top: 0.2rem;
+  transform: rotate(225deg);
+}
+
+/* The panel slides open slowly. Closed, it is hidden from the keyboard and screen readers too. */
+.panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  transition: grid-template-rows 0.7s ease, visibility 0s 0.7s;
+}
+
+.panelOpen {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition: grid-template-rows 0.7s ease, visibility 0s;
+}
+
+.inner {
+  overflow: hidden;
+}
+
+.box {
+  margin-top: 0.75rem;
+  padding: 1rem 1.25rem 0.5rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-left: 4px solid var(--fg-accent);
+  border-radius: 8px;
+}
+
+.sourcesTitle {
+  margin: 1rem 0 0.5rem;
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel,
+  .panelOpen,
+  .arrow {
+    transition: none;
+  }
+}
+
+/* On paper the button is left out. The research prints only if it was open. */
+@media print {
+  .button {
+    display: none;
+  }
+
+  .wrap:has(.panel:not(.panelOpen)) {
+    display: none;
+  }
+}
