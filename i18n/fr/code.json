@@ -267,7 +267,7 @@
     "message": "/guide-fr.pdf"
   },
   "home.pdf.label": {
-    "message": "Télécharger le guide complet (PDF)"
+    "message": "Télécharger les pages de formation et les fiches (PDF)"
   },
   "theme.SearchBar.label": {
     "message": "Rechercher"
@@ -2245,5 +2245,8 @@
   },
   "research.sources": {
     "message": "Sources"
+  },
+  "references.usedOn": {
+    "message": "Utilisé dans « {page} ». Ouvrir la recherche sur cette page."
   }
 }

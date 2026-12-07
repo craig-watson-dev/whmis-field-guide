@@ -135,6 +135,21 @@
   left: 0;
 }
 
+/* On the screen the letter on a drawing is larger, so the memory word stands out.
+   The printed record keeps the smaller letter, so it still fits on one page. */
+@media screen {
+  .figure {
+    padding: 1.5rem 0 0 1.5rem;
+  }
+
+  .letter.onImage {
+    width: 2.4rem;
+    height: 2.4rem;
+    border-radius: 6px;
+    font-size: 1.75rem;
+  }
+}
+
 .stepName {
   display: flex;
   flex-wrap: wrap;

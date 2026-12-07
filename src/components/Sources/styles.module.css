@@ -1,4 +1,67 @@
 /* APA-style hanging indent, no bullets */
-.list { list-style: none; padding-left: 2em; margin-left: 0; }
-.list li { text-indent: -2em; margin-bottom: 0.75rem; }
-.missing { color: var(--ifm-color-danger); font-weight: 700; }
+.list {
+  list-style: none;
+  padding-left: 2em;
+  margin-left: 0;
+}
+
+.list li {
+  text-indent: -2em;
+  margin-bottom: 0.75rem;
+}
+
+.missing {
+  color: var(--ifm-color-danger);
+  font-weight: 700;
+}
+
+/* The References page: a small book to the left of each reference.
+   The book opens the page where the reference is used. */
+.linked {
+  padding-left: 0;
+}
+
+.linked li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  text-indent: 0;
+}
+
+.linked .text {
+  flex: 1;
+  min-width: 0;
+  padding-left: 2em;
+  text-indent: -2em;
+}
+
+/* Drawn as a mask, like the book beside "The guide", so it takes the link colour */
+.book,
+.noBook {
+  flex: none;
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.book {
+  border-radius: 4px;
+  background-color: var(--ifm-color-primary);
+  -webkit-mask: url('/img/icons/book.svg') center / 1.6rem 1.4rem no-repeat;
+  mask: url('/img/icons/book.svg') center / 1.6rem 1.4rem no-repeat;
+}
+
+.book:hover {
+  background-color: var(--ifm-color-primary-darkest);
+}
+
+[data-theme='dark'] .book:hover {
+  background-color: var(--ifm-color-primary-lightest);
+}
+
+/* On paper there is nothing to click */
+@media print {
+  .book,
+  .noBook {
+    display: none;
+  }
+}

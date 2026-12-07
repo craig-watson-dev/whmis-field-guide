@@ -1,5 +1,7 @@
 .wrap {
   margin: 1.25rem 0 1.5rem;
+  /* A link to #research stops below the sticky bar */
+  scroll-margin-top: calc(var(--ifm-navbar-height) + var(--fg-crumb-height) + var(--fg-stripe-height) + 1rem);
 }
 
 .button {
@@ -67,6 +69,27 @@
 .sourcesTitle {
   margin: 1rem 0 0.5rem;
   font-weight: 700;
+}
+
+/* A page loaded from an address that ends in #research is drawn with the panel open,
+   before the page's script starts. Once it starts, the button takes over. */
+.wrap:target:not([data-ready]) .panel {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition: none;
+}
+
+.wrap:target:not([data-ready]) .arrow {
+  margin-top: 0.2rem;
+  transform: rotate(225deg);
+  transition: none;
+}
+
+/* Opened by a link from the References page: no slide, so the page does not move after it loads */
+.instant .panel,
+.instant .panelOpen,
+.instant .arrow {
+  transition: none;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -64,8 +64,8 @@ export default function Home(): ReactNode {
                   className={styles.pdf}
                   href={pdf}
                   download
-                  title={translate({id: 'home.pdf.label', message: 'Download the whole guide (PDF)'})}
-                  aria-label={translate({id: 'home.pdf.label', message: 'Download the whole guide (PDF)'})}>
+                  title={translate({id: 'home.pdf.label', message: 'Download the training pages and handouts (PDF)'})}
+                  aria-label={translate({id: 'home.pdf.label', message: 'Download the training pages and handouts (PDF)'})}>
                   <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
                     <path fill="currentColor" d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z" />
                   </svg>
