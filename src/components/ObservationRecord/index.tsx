@@ -89,10 +89,10 @@ export default function ObservationRecord(): ReactNode {
         setDate('');
         setRecheck('');
       }}>
-      <p className={styles.title}>
+      <h2 className={styles.title}>
         {t.title}
         {memoryWord && <span className={styles.word}>{memoryWord}</span>}
-      </p>
+      </h2>
 
       <div className={styles.fields}>
         <label>
@@ -124,7 +124,7 @@ export default function ObservationRecord(): ReactNode {
       <ol className={styles.steps}>
         {observationSteps.map((s, i) => (
           <li key={s.id}>
-            <div className={`${styles.stepBox} ${s.image ? styles.withImage : ''}`} role="group" aria-labelledby={`${formId}-${s.id}-name`}>
+            <div className={`${styles.stepBox} ${s.image ? styles.withImage : ''}`}>
               <p className={styles.stepName} id={`${formId}-${s.id}-name`}>
                 {s.letter && !s.image && (
                   <span className={styles.letter} aria-hidden="true">
@@ -140,7 +140,12 @@ export default function ObservationRecord(): ReactNode {
                 <strong>{t.look}</strong> {s.look}
               </p>
               <div className={styles.answer}>
-                <div className={styles.outcomes}>
+                {/* A real fieldset groups the three choices. Its legend is hidden from view,
+                    because the step's name is already shown above. */}
+                <fieldset className={styles.outcomes}>
+                  <legend className={styles.hidden}>
+                    {t.step} {i + 1}: {s.name}
+                  </legend>
                   {OUTCOMES.map((o) => (
                     <label key={o} className={styles.choice}>
                       <input
@@ -153,10 +158,10 @@ export default function ObservationRecord(): ReactNode {
                       <span>{t.outcome[o]}</span>
                     </label>
                   ))}
-                </div>
+                </fieldset>
                 <label className={styles.notes}>
                   <span className={styles.label}>{t.notes}</span>
-                  <input type="text" />
+                  <input type="text" aria-label={`${t.notes}: ${t.step} ${i + 1}`} />
                 </label>
               </div>
               {/* Decoration only: the step's name beside it says what it is.

@@ -463,7 +463,7 @@ export default function ProofToolbox(): ReactNode {
         <div className={styles.columns}>
           <div className={styles.kit}>
             <div className={styles.handle} aria-hidden="true" />
-            <p className={styles.kitTitle} id="proof-kit-title">
+            <p className={styles.kitTitle} id="proof-kit-title" role="heading" aria-level={2}>
               {t.kit_title}
             </p>
             <div className={styles.grid} role="group" aria-labelledby="proof-kit-title">

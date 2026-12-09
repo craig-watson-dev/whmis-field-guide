@@ -62,16 +62,17 @@ We aimed for WCAG 2.2 Level AA. The site has:
 - **Large touch targets:** buttons in the tools are big enough to tap with a gloved or unsteady hand.
 - **Status messages** that screen readers announce, instead of pop-ups that vanish.
 - **Plain language,** with acronyms spelled out the first time they appear on a page.
+- **Checked with WAVE:** all 20 English pages were tested with the WAVE accessibility tool on December 9, 2026. It found no errors and no contrast errors. Three alerts remain, and each is a link to a PDF: the download button on the home page, and one reference whose source is a PDF.
 
-What is not done: the site has not been tested with a screen reader by someone who uses one, and the French was translated by AI and not checked by a fluent speaker.
+What is not done: the site has not been tested with a screen reader by someone who uses one, and the PDF has not been checked for screen reader use.
 
 Found a problem? Tell any member of the team using the blog links above.
 
 ## How this site was built
 
+- **[Claude](https://claude.ai):** the AI assistant used to build the site. See [AI use](./ai/ai-use.mdx) for what it did and did not do.
 - **[Docusaurus](https://docusaurus.io):** the open-source tool that turns our written pages into this website.
 - **[Netlify](https://www.netlify.com):** hosts the site.
 - **[GitHub](https://github.com):** stores the site's files and their history.
 - **[docusaurus-search-local](https://github.com/easyops-cn/docusaurus-search-local):** the open-source search box. It searches in your browser and sends nothing to a server.
 - **[Puppeteer](https://pptr.dev) and [pdf-lib](https://pdf-lib.js.org):** the open-source tools that create the PDFs.
-- **[Claude](https://claude.ai):** the AI assistant used to build the site. See [AI use](./ai/ai-use.mdx) for what it did and did not do.

@@ -75,7 +75,8 @@ function HowLinks({item}: {item: RecheckItem}): ReactNode {
   );
 }
 
-function Details({item, t}: {item: RecheckItem; t: Strings}): ReactNode {
+// "plain" is for the printed copy: the tool names are text, because a link is no use on paper.
+function Details({item, t, plain}: {item: RecheckItem; t: Strings; plain?: boolean}): ReactNode {
   return (
     <dl className={styles.details}>
       <div>
@@ -85,7 +86,7 @@ function Details({item, t}: {item: RecheckItem; t: Strings}): ReactNode {
       <div>
         <dt>{t.how}</dt>
         <dd>
-          <HowLinks item={item} />
+          {plain ? item.how.map(howPlain).join(', ') : <HowLinks item={item} />}
         </dd>
       </div>
       <div>
@@ -376,7 +377,7 @@ export default function RecheckTool(): ReactNode {
           <section key={item.id} className={styles.printItem}>
             <h3>{item.name}</h3>
             <p>{item.desc}</p>
-            <Details item={item} t={t} />
+            <Details item={item} t={t} plain />
           </section>
         ))}
       </div>

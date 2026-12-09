@@ -719,3 +719,12 @@ html:has(.menu__link[aria-current='page'][href$='/docs/guide']) .breadcrumbs__it
 html[data-research='open'] .research-cite {
   display: inline;
 }
+
+/* The theme adds a hidden "#" link after each heading, shown only on hover.
+   Accessibility checkers report it as invisible text, and a screen reader reads
+   an extra "Direct link to..." after every heading. The "On this page" list
+   already links to each heading, so the hidden links are turned off. */
+.hash-link {
+  display: none;
+}
+
