@@ -15,7 +15,8 @@
     "typecheck": "tsc",
     "pdf": "node scripts/make-pdf.mjs",
     "pdf:en": "node scripts/make-pdf.mjs en",
-    "pdf:fr": "node scripts/make-pdf.mjs fr"
+    "pdf:fr": "node scripts/make-pdf.mjs fr",
+    "screens": "node scripts/make-screens.mjs"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.2",
@@ -33,6 +34,7 @@
     "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
     "@types/react": "^19.0.0",
+    "docx": "^9.16.2",
     "pdf-lib": "^1.17.1",
     "puppeteer-core": "^26.0.0",
     "typescript": "~6.0.2"
