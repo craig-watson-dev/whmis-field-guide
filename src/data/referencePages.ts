@@ -29,6 +29,7 @@ export const referencePages: Record<string, string> = {
   stefaniak2021: 'guide/plan-the-learning',
 
   // Teach and practise
+  archer2018: 'guide/teach-and-practise',
   burke2006: 'guide/teach-and-practise',
   cast2024: 'guide/teach-and-practise',
   nielsen2023: 'guide/teach-and-practise',

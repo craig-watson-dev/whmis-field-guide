@@ -13,6 +13,16 @@ const link = (url: string): ReactNode => <a href={url}>{url}</a>;
 
 export const references: Reference[] = [
   {
+    id: 'archer2018',
+    text: (
+      <>
+        Archer, K. K. (2018). Do multiple homework attempts increase student learning? A
+        quantitative study. <em>The American Economist, 63</em>(2), 260–269.{' '}
+        {link('https://doi.org/10.1177/0569434518774790')}
+      </>
+    ),
+  },
+  {
     id: 'biggs1996',
     text: (
       <>
