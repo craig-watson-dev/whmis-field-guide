@@ -2222,6 +2222,9 @@
   "observation.legend": {
     "message": "Notez chaque étape : Conforme, Encadrer (corriger sur-le-champ) ou Reformer (revérifier avant une date fixée)."
   },
+  "observation.stop": {
+    "message": "Si le travail est dangereux, arrêtez-le d'abord et notez ensuite."
+  },  
   "observation.action": {
     "message": "Mesure corrective"
   },

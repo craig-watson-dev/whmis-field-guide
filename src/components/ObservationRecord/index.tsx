@@ -53,6 +53,10 @@ export default function ObservationRecord(): ReactNode {
       id: 'observation.legend',
       message: 'Score each step: Meets, Coach (fix it on the spot) or Retrain (re-check by a set date).',
     }),
+    stop: translate({
+      id: 'observation.stop',
+      message: 'If the work is unsafe, stop it first and score after.',
+    }),    
     action: translate({id: 'observation.action', message: 'Corrective action'}),
     recheck: translate({id: 'observation.recheck', message: 'Re-check by'}),
     tally: translate({id: 'observation.tally', message: 'Tally'}),
@@ -120,6 +124,10 @@ export default function ObservationRecord(): ReactNode {
       </div>
 
       <p className={styles.legend}>{t.legend}</p>
+
+      <p className={styles.legend}>
+        <strong>{t.stop}</strong>
+      </p>
 
       <ol className={styles.steps}>
         {observationSteps.map((s, i) => (
