@@ -518,16 +518,40 @@
   font-size: 0.8rem;
 }
 
-/* A fold card: solid line to cut, dotted line to fold. Three fit on a page. */
+/* A fold card: dotted line to fold. Three fit on a page. */
 .printCard {
+  position: relative;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  min-height: 2.75in;
-  margin-bottom: 0.12in;
+  min-height: 2.5in;
+  margin-bottom: 0.36in;
   border: 1.5px solid #000;
   font-size: 0.74rem;
   line-height: 1.35;
   break-inside: avoid;
+}
+
+/* Cut line with scissors in the gap under each card. */
+.printCard::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.19in;
+  border-top: 1.5px dashed #000;
+}
+
+.printCard::before {
+  content: '\2702\FE0E';
+  position: absolute;
+  left: 0.25in;
+  bottom: -0.19in;
+  transform: translateY(50%);
+  padding: 0 0.06in;
+  background: #fff;
+  font-size: 14pt;
+  line-height: 1;
+  z-index: 1;
 }
 
 .printFront,

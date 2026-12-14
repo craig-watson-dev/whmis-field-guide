@@ -246,22 +246,70 @@
   .grid {
     display: none;
   }
-  /* One page to post: two columns of five. */
+  
+  /* One page to post or cut up: two columns of five, with cut lines. */
   .printList {
+    position: relative;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 0 1.25rem;
+    gap: 0;
     font-size: 0.78rem;
     line-height: 1.35;
   }
+
   .printCard {
+    position: relative;
     display: flex;
     gap: 0.7rem;
     align-items: flex-start;
-    padding: 0.55rem 0;
-    border-bottom: 1px solid #999;
+    padding: 0.8rem 0.7rem;
+    border-bottom: 1.5px dashed #000;
     break-inside: avoid;
   }
+
+  /* Left column: the dashed line down the middle. */
+  .printCard:nth-child(odd) {
+    padding-left: 0;
+    border-right: 1.5px dashed #000;
+  }
+  
+  .printCard:nth-child(even) {
+    padding-right: 0;
+  }
+
+  /* A cut line across the top of the first row. */
+  .printCard:nth-child(-n + 2) {
+    border-top: 1.5px dashed #000;
+  }
+
+  /* Scissors on each line across. */
+  .printCard:nth-child(odd)::before {
+    content: '\2702\FE0E';
+    position: absolute;
+    left: 0.25in;
+    bottom: 0;
+    transform: translateY(50%);
+    padding: 0 0.06in;
+    background: #fff;
+    font-size: 12pt;
+    line-height: 1;
+    z-index: 1;
+  }
+
+  /* Scissors on the line down the middle, pointing down. */
+  .printList::before {
+    content: '\2702\FE0E';
+    position: absolute;
+    left: 50%;
+    top: 0.35in;
+    transform: translate(-50%, -50%) rotate(90deg);
+    padding: 0 0.06in;
+    background: #fff;
+    font-size: 12pt;
+    line-height: 1;
+    z-index: 1;
+  }
+
   .printCard .name {
     margin-bottom: 0.1rem;
     font-size: 1rem;
