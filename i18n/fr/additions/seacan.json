@@ -39,7 +39,7 @@
     "message": "Il manque le nouvel époxy dans le cartable de FDS"
   },
   "seacan.binder.use": {
-    "message": "Faites une « Course à la FDS » pour le nouveau produit à la prochaine TBT."
+    "message": "Faites une « Chasse à la FDS » pour le nouveau produit à la prochaine TBT."
   },
   "seacan.binder.why": {
     "message": "Si quelqu'un est exposé, les renseignements sur les premiers soins et l'EPI ne sont pas là où les équipes iront les chercher."
@@ -285,7 +285,7 @@
     "message": "Contenant qui fuit"
   },
   "seacan.leak.use": {
-    "message": "Utilisez-le pour une « Course à la FDS » : trouvez la section 6 et dites comment nettoyer ceci."
+    "message": "Utilisez-le pour une « Chasse à la FDS » : trouvez la section 6 et dites comment nettoyer ceci."
   },
   "seacan.leak.why": {
     "message": "Une fuite répand un liquide et des vapeurs inflammables, et quelqu'un finira par y mettre la main. Il faut s'occuper du contenant et nettoyer le déversement."

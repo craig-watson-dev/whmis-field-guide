@@ -636,10 +636,10 @@
     "message": "Ne peut pas lire les étiquettes : jumelez-le à un collègue et revérifiez demain."
   },
   "proof.sdsRace.name": {
-    "message": "Course à la FDS"
+    "message": "Chasse à la FDS"
   },
   "proof.sdsRace.what": {
-    "message": "Nommez un produit du chantier et chronométrez le temps que met le travailleur à trouver sa FDS et à pointer les sections sur les premiers soins et l'EPI."
+    "message": "Nommez un produit du chantier et demandez au travailleur de trouver sa FDS et de pointer les sections sur les premiers soins et l'EPI."
   },
   "proof.sdsRace.step1": {
     "message": "Nommez un produit que l'équipe utilise cette semaine."
@@ -648,10 +648,10 @@
     "message": "Le travailleur trouve la FDS (cartable ou application) et pointe la section 4 (premiers soins) et la section 8 (EPI)."
   },
   "proof.sdsRace.step3": {
-    "message": "Faites-en un défi d'équipe à la TBT pour garder le ton léger."
+    "message": "Faites-le à tour de rôle à la TBT pour garder le ton léger."
   },
   "proof.sdsRace.meets": {
-    "message": "Trouve la fiche et les deux sections en moins de deux minutes."
+    "message": "Trouve la FDS et les deux sections sans aide."
   },
   "proof.sdsRace.coach": {
     "message": "Trouve la FDS, mais pas les sections : montrez où elles sont."
@@ -1644,7 +1644,7 @@
     "message": "Si quelqu'un est exposé, les renseignements sur les premiers soins et l'EPI ne sont pas là où les équipes iront les chercher."
   },
   "seacan.binder.use": {
-    "message": "Faites une « Course à la FDS » pour le nouveau produit à la prochaine TBT."
+    "message": "Faites une « Chasse à la FDS » pour le nouveau produit à la prochaine TBT."
   },
   "seacan.binder.hint": {
     "message": "Vérifiez si chaque produit a ses documents là où ils devraient être."
@@ -1860,7 +1860,7 @@
     "message": "Contenant qui fuit"
   },
   "seacan.leak.use": {
-    "message": "Utilisez-le pour une « Course à la FDS » : trouvez la section 6 et dites comment nettoyer ceci."
+    "message": "Utilisez-le pour une « Chasse à la FDS » : trouvez la section 6 et dites comment nettoyer ceci."
   },
   "seacan.leak.why": {
     "message": "Une fuite répand un liquide et des vapeurs inflammables, et quelqu'un finira par y mettre la main. Il faut s'occuper du contenant et nettoyer le déversement."

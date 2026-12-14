@@ -97,6 +97,17 @@ export const references: Reference[] = [
     ),
   },
   {
+    id: 'gernsbacher2020',
+    text: (
+      <>
+        Gernsbacher, M. A., Soicher, R. N., & Becker-Blease, K. A. (2020). Four empirically based
+        reasons not to administer time-limited tests.{' '}
+        <em>Translational Issues in Psychological Science, 6</em>(2), 175–190.{' '}
+        {link('https://doi.org/10.1037/tps0000232')}
+      </>
+    ),
+  },
+  {
     id: 'hare2013',
     text: (
       <>

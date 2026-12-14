@@ -18,6 +18,7 @@ export const referencePages: Record<string, string> = {
 
   // Check the learning
   dibiase2022: 'guide/check-the-learning',
+  gernsbacher2020: 'guide/check-the-learning',  
   hillary2021: 'guide/check-the-learning',
   stanfordctl: 'guide/check-the-learning',
   whmisorg: 'guide/check-the-learning',
