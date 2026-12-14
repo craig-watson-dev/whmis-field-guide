@@ -149,6 +149,63 @@ html {
   }
 }
 
+/* Check the learning: example tiles. Two across, one on narrow screens. */
+.smart-examples {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.smart-example {
+  display: flex;
+  flex-direction: column;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  break-inside: avoid;
+}
+
+.smart-example h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.1rem;
+}
+
+.smart-example p {
+  margin: 0 0 0.6rem;
+}
+
+.smart-example ul {
+  margin: 0 0 0.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+.smart-example li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 0 0 0.45rem;
+}
+
+.smart-example .smart-letter {
+  flex: none;
+  margin-right: 0;
+}
+
+/* The score sits at the bottom of the tile, so a row of tiles lines up. */
+.smart-example .smart-score {
+  margin: auto 0 0;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--ifm-color-emphasis-300);
+}
+
+@media (max-width: 768px) {
+  .smart-examples {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Hide a page from the left sidebar without removing it */
 .sidebar-hidden {
   display: none;
