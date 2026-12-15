@@ -615,7 +615,7 @@
     "message": "Chasse aux étiquettes"
   },
   "proof.labelHunt.what": {
-    "message": "Le travailleur trouve trois produits dans le conteneur maritime ou la zone de travail et explique chaque pictogramme à voix haute : quel est le danger et quel EPI il exige."
+    "message": "Le travailleur trouve trois produits dans le conteneur maritime ou la zone de travail et dit à voix haute quel danger montre chaque pictogramme."
   },
   "proof.labelHunt.step1": {
     "message": "Choisissez trois vrais produits de votre chantier, dont un qui porte une étiquette du lieu de travail."
@@ -624,10 +624,10 @@
     "message": "Demandez au travailleur de pointer chaque pictogramme et de dire ce qu'il signifie dans ses propres mots."
   },
   "proof.labelHunt.step3": {
-    "message": "Laissez-le répondre en pointant l'EPI, ou avec l'aide d'un collègue qui parle sa langue."
+    "message": "Laissez-le répondre en pointant, ou avec l'aide d'un collègue qui parle sa langue."
   },
   "proof.labelHunt.meets": {
-    "message": "Nomme le danger et l'EPI pour les trois."
+    "message": "Nomme le danger pour les trois."
   },
   "proof.labelHunt.coach": {
     "message": "En réussit deux sur trois : encadrez sur-le-champ."
