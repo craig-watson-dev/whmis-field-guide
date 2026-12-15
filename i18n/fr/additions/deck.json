@@ -159,13 +159,13 @@
     "message": "Il y a deux dangers : un incendie ou une explosion causés par les produits inflammables, et l'accumulation de monoxyde de carbone dans un espace fermé."
   },
   "deck.heater.step2": {
-    "message": "Éteignez l'appareil si vous pouvez le faire sans danger, et ouvrez les portes pour aérer."
+    "message": "Faites d'abord sortir tout le monde à l'air frais. Ne restez pas à l'intérieur pour éteindre l'appareil ou aérer l'espace."
   },
   "deck.heater.step3": {
-    "message": "Si quelqu'un a mal à la tête, des étourdissements ou des nausées, faites sortir tout le monde à l'air frais et demandez les premiers soins. Ce sont des signes possibles d'une intoxication au monoxyde de carbone."
+    "message": "Si quelqu'un a mal à la tête, des étourdissements ou des nausées, demandez les premiers soins et suivez la procédure d'urgence de votre chantier. Ce sont des signes possibles d'une intoxication au monoxyde de carbone. Ne retournez pas à l'intérieur."
   },
   "deck.heater.step4": {
-    "message": "Les appareils de chauffage n'ont pas leur place dans un entreposage fermé. Suivez les règles de votre chantier et avisez votre contremaître pour que ce soit corrigé pour toute l'équipe."
+    "message": "Avisez votre contremaître tout de suite. Les appareils de chauffage n'ont pas leur place dans un entreposage fermé, et l'espace doit être rendu sécuritaire avant que quiconque y retourne."
   },
   "deck.heater.debrief": {
     "message": "À part le feu, quel est l'autre danger d'un appareil de chauffage dans un espace fermé?"

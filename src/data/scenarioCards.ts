@@ -71,9 +71,9 @@ export const scenarioCards: ScenarioCard[] = [
     scenario: translate({id: 'deck.heater.scenario', message: "It's minus 25. Someone has a propane heater running inside the closed sea can, right beside the solvent cans."}),
     steps: [
       translate({id: 'deck.heater.step1', message: "This is two dangers: fire or explosion from the flammables, and carbon monoxide building up in an enclosed space."}),
-      translate({id: 'deck.heater.step2', message: "Shut off the heater if it's safe to do so, and open the doors to ventilate."}),
-      translate({id: 'deck.heater.step3', message: "If anyone has a headache, dizziness or nausea, get everyone out into fresh air and call for first aid. Those can be signs of carbon monoxide."}),
-      translate({id: 'deck.heater.step4', message: "Heaters don't belong in enclosed storage. Follow your site's rules and tell your foreman so it's fixed for the whole crew."}),
+      translate({id: 'deck.heater.step2', message: "Get everyone out into fresh air first. Do not stay inside to shut off the heater or air the space out."}),
+      translate({id: 'deck.heater.step3', message: "If anyone has a headache, dizziness or nausea, call for first aid and follow your site's emergency procedure. Those can be signs of carbon monoxide. Do not go back in."}),
+      translate({id: 'deck.heater.step4', message: "Tell your foreman right away. Heaters don't belong in enclosed storage, and the space has to be made safe before anyone goes back in."}),
     ],
     debrief: translate({id: 'deck.heater.debrief', message: "Besides fire, what's the other danger of running a heater in an enclosed space?"}),
   },
