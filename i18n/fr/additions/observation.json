@@ -41,6 +41,9 @@
   "observation.note": {
     "message": "Fiche d'une observation sur le chantier, conservée par l'employeur. Elle n'est ni délivrée ni approuvée par un organisme gouvernemental."
   },
+  "observation.privacy": {
+    "message": "Ce site ne conserve ni n'envoie rien de ce que vous inscrivez."
+  },  
   "observation.pair": {
     "message": "{label} : {value}"
   },

@@ -74,6 +74,10 @@ export default function ObservationRecord(): ReactNode {
       message:
         'A record of one observation on site, kept by the employer. It is not issued or endorsed by a government body.',
     }),
+    privacy: translate({
+      id: 'observation.privacy',
+      message: 'This site does not keep or send anything you enter.',
+    }),
   };
 
   /* "Label: value". French puts a space before the colon, so the pattern is translated too. */
@@ -221,6 +225,7 @@ export default function ObservationRecord(): ReactNode {
       </div>
 
       <p className={styles.note}>{t.note}</p>
+      <p className={`${styles.note} print-hide`}>{t.privacy}</p>
 
       <button type="reset" className={`${styles.clear} print-hide`}>
         {t.clear}
