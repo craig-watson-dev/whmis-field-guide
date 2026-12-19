@@ -89,7 +89,6 @@ const config: Config = {
       items: [
         {to: '/docs/guide', label: 'The guide', position: 'left', activeBaseRegex: '/docs/(guide|references)'},
         {to: '/docs/resources', label: 'Toolkit', position: 'left'},
-        {to: '/docs/ai', label: 'AI', position: 'left', activeBaseRegex: '/docs/ai(-review|-use)?/?$'},
         {to: '/docs/about', label: 'About', position: 'right'},
         {type: 'localeDropdown', position: 'right'},
       ],
@@ -107,8 +106,6 @@ const config: Config = {
         {
           title: 'The project',
           items: [
-            {label: 'AI review', to: '/docs/ai-review'},
-            {label: 'AI use', to: '/docs/ai-use'},
             {label: 'About', to: '/docs/about'},
           ],
         },

@@ -472,14 +472,6 @@ main [class*='generatedIndexPage']>header h1 {
   background-image: url('/img/icons/sds.svg');
 }
 
-.theme-doc-card-container[href$='/ai-review'] .theme-doc-card-icon {
-  background-image: url('/img/icons/ai-review.svg');
-}
-
-.theme-doc-card-container[href$='/ai-use'] .theme-doc-card-icon {
-  background-image: url('/img/icons/ai-use.svg');
-}
-
 .theme-doc-card-description,
 .theme-doc-card-container .text--truncate {
   white-space: normal;
@@ -729,6 +721,41 @@ html:has(.menu__link[aria-current='page'][href$='/docs/guide']) .breadcrumbs__it
 .menu__list-item--collapsed .menu__link[href$='/docs/guide']::after {
   transform: none;
 }
+
+/* A small toolbox after "Toolkit" in the top menu, the left menu and the breadcrumb.
+   Drawn as a mask, like the book, so it takes the colour of the text beside it. */
+.navbar__link[href$='/docs/resources']::after,
+.menu__link[href$='/docs/resources']::after,
+.breadcrumbs__link[href$='/docs/resources']::after,
+html:has(.menu__link[aria-current='page'][href$='/docs/resources']) .breadcrumbs__item--active .breadcrumbs__link::after {
+  content: '';
+  display: inline-block;
+  flex: none;
+  margin-left: 0.75em;
+  width: 1.6em;
+  height: 1.4em;
+  vertical-align: -0.35em;
+  background-color: currentColor;
+  -webkit-mask: url('/img/icons/toolbox-outline.svg') center / contain no-repeat;
+  mask: url('/img/icons/toolbox-outline.svg') center / contain no-repeat;
+}
+
+/* Keep the toolbox upright when the menu group is closed. */
+.menu__list-item--collapsed .menu__link[href$='/docs/resources']::after {
+  transform: none;
+}
+
+/* Top menu: keep each icon close to its own word, and leave a gap before the next link. */
+.navbar__link[href$='/docs/guide']::after,
+.navbar__link[href$='/docs/resources']::after {
+  margin-left: 0.4em;
+}
+
+.navbar__link[href$='/docs/guide'],
+.navbar__link[href$='/docs/resources'] {
+  margin-right: 1rem;
+}
+
 /* Toolkit pages print the handout only: the page title and anything marked "handout".
    "print-only" is for a line that belongs on paper but not on the screen. */
 @media screen {
