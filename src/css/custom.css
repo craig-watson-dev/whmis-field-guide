@@ -751,6 +751,32 @@ html:has(.menu__link[aria-current='page'][href$='/docs/resources']) .breadcrumbs
   margin-left: 0.4em;
 }
 
+/* The same two icons, used inside a page (the menu table on the About page). */
+.menu-cell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6em;
+  white-space: nowrap;
+}
+
+.menu-icon {
+  flex: none;
+  width: 1.6em;
+  height: 1.4em;
+  background-color: currentColor;
+}
+
+.menu-icon--book {
+  -webkit-mask: url('/img/icons/book.svg') center / contain no-repeat;
+  mask: url('/img/icons/book.svg') center / contain no-repeat;
+}
+
+.menu-icon--toolbox {
+  -webkit-mask: url('/img/icons/toolbox-outline.svg') center / contain no-repeat;
+  mask: url('/img/icons/toolbox-outline.svg') center / contain no-repeat;
+}
+
 .navbar__link[href$='/docs/guide'],
 .navbar__link[href$='/docs/resources'] {
   margin-right: 1rem;
