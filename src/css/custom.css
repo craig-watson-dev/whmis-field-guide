@@ -142,6 +142,19 @@ html {
   line-height: 1;
 }
 
+/* On the screen the five SMART steps use the same large letter as the Observation checklist.
+   Print keeps the smaller letter. */
+@media screen {
+  .smart-steps .smart-letter {
+    width: 2.4rem;
+    height: 2.4rem;
+    margin-right: 0.5rem;
+    border-radius: 6px;
+    font-size: 1.75rem;
+    vertical-align: middle;
+  }
+}
+
 @media (max-width: 600px) {
   .smart-steps img {
     width: 64px;
