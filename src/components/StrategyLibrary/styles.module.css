@@ -1,9 +1,0 @@
-.search { display: grid; gap: 0.3rem; font-weight: 600; margin-bottom: 1rem; max-width: 32rem; }
-.search input { font: inherit; padding: 0.55rem 0.75rem; border: 1px solid var(--ifm-color-emphasis-400); border-radius: 6px; background: var(--ifm-background-color); color: var(--ifm-font-color-base); }
-.filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem; }
-.count { color: var(--ifm-color-emphasis-700); font-size: 0.9rem; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
-.card { border: 1px solid var(--ifm-color-emphasis-300); border-top: 4px solid var(--fg-accent); box-shadow: none; }
-.card h3 { margin: 0; font-size: 1.1rem; }
-.source { font-size: 0.85rem; color: var(--ifm-color-emphasis-700); }
-.tagRow { display: flex; flex-wrap: wrap; gap: 0.35rem; }

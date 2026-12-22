@@ -10,23 +10,6 @@ import styles from './index.module.css';
 import IconHome from '@theme/Icon/Home';
 import Acronym from '@site/src/components/Acronym';
 
-// Each page is linked ONCE on the home page. The top menu is the only repeat.
-// The fuller "how the guide is organized" table is on the About page.
-const tools = [
-  {
-    title: 'Teaching tips',
-    what: 'Short tips you can filter by topic.',
-    when: 'You are looking for one idea to try.',
-    to: '/docs/strategies',
-  },
-  {
-    title: 'Checklists',
-    what: 'One-page lists to tick off or print.',
-    when: 'You are about to run a session.',
-    to: '/docs/checklists',
-  },
-];
-
 export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
   // The resource as one PDF: the training pages and the Toolkit handouts. Made with "npm run pdf".
@@ -112,23 +95,6 @@ export default function Home(): ReactNode {
                   </Link>
                 ))}
               </div>
-
-              {/* Hidden until the team agrees to the tools
-              <Heading as="h2" className={styles.groupTitle}>
-                Or use one of our tools
-              </Heading>
-              <div className={styles.grid3}>
-                {tools.map((t) => (
-                  <Link key={t.title} to={t.to} className={`${styles.card} ${styles.tool}`}>
-                    <span className={styles.cardTitle}>{t.title}</span>
-                    <span>{t.what}</span>
-                    <span>
-                      <strong>Use it when:</strong> {t.when}
-                    </span>
-                  </Link>
-                ))}
-              </div>
-              */}
             </div>
           </div>
         </main>

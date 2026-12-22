@@ -85,19 +85,6 @@ html {
   margin-bottom: auto;
 }
 
-/* Placeholder text marker used in the demo pages */
-.placeholder {
-  border-left: 4px dashed var(--ifm-color-emphasis-400);
-  padding: 0.25rem 0 0.25rem 1rem;
-  color: var(--ifm-color-emphasis-700);
-  font-style: italic;
-}
-
-/* Placeholder wording inside a tip or caution box */
-.placeholder-inline {
-  font-style: italic;
-}
-
 /* The five SMART steps on "Check the learning": drawing on the left, words on the right */
 .smart-steps {
   margin: 1rem 0 1.5rem;
@@ -217,11 +204,6 @@ html {
   .smart-examples {
     grid-template-columns: 1fr;
   }
-}
-
-/* Hide a page from the left sidebar without removing it */
-.sidebar-hidden {
-  display: none;
 }
 
 /* Footer: keep the link columns together on the left */
@@ -453,10 +435,6 @@ main [class*='generatedIndexPage']>header h1 {
   background-image: url('/img/icons/pictograms.svg');
 }
 
-.theme-doc-card-container[href$='/certificate'] .theme-doc-card-icon {
-  background-image: url('/img/icons/certificate.svg');
-}
-
 .theme-doc-card-container[href$='/sea-can'] .theme-doc-card-icon {
   background-image: url('/img/icons/seacan.svg');
 }
@@ -537,30 +515,6 @@ main [class*='generatedIndexPage']>header h1 {
   }
 }
 
-/* Certificate page: print the certificate alone, on one landscape page */
-@page certificate {
-  size: letter landscape;
-  margin: 0.5in;
-}
-
-@media print {
-  #__docusaurus:has(.certificate-sheet) {
-    page: certificate;
-    min-height: 0;
-  }
-
-  #__docusaurus:has(.certificate-sheet) :is(.footer, .pagination-nav, .theme-doc-footer),
-  .theme-doc-markdown:has(.certificate-sheet)> :not(.certificate-sheet) {
-    display: none;
-  }
-
-  #__docusaurus:has(.certificate-sheet) :is(main, .container, article, [class*='docMainContainer']) {
-    padding: 0 !important;
-    margin: 0 !important;
-    max-width: none !important;
-  }
-}
-
 /* "Written for Canadian worksites" line */
 .canada-line {
   display: flex;
@@ -581,23 +535,6 @@ main [class*='generatedIndexPage']>header h1 {
 .theme-doc-markdown li a,
 .theme-admonition a {
   text-decoration: underline;
-}
-
-/* Accessibility: decision badges meet AA contrast */
-.badge--success {
-  background-color: #1a6b2a;
-  border-color: #1a6b2a;
-}
-
-.badge--warning {
-  background-color: #f2a900;
-  border-color: #f2a900;
-  color: #1b1b1d;
-}
-
-.badge--danger {
-  background-color: #b3261e;
-  border-color: #b3261e;
 }
 
 /* Previous and Next buttons use the tile fade. Next is the mirror image. */
